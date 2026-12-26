@@ -10,7 +10,7 @@
   },
   {
    "id": "o2",
-   "text": "Bilgiyi Skier'a teslim et",
+   "text": "Bilgiyi teslim et",
    "details": []
   },
   {
@@ -20,9 +20,9 @@
   },
   {
    "id": "o4",
-   "text": "Eşyaları Skier'a teslim et",
+   "text": "Eşyayı teslim et",
    "details": []
   }
  ],
- "guide": "Bu görevde bir secure folder alman ve bir Dorm room 220 key teslim etmen gerekiyor. Aranan klasör, Customs'un batı tarafındaki bir tren vagonunda. Vagonun içinde birden çok çıkma noktası var. Klasörü aldıktan sonra haritadan başarıyla exfil yapman gerekir.\n\n▸ Birinci nokta\nVagonun kuzeybatı köşesinde, tuğla paletinin altında.\n\n▸ İkinci nokta\nVagonun güneydoğu köşesinde, bir paletin altında.\n\n▸ Üçüncü nokta\nVagonun kuzeydoğu köşesinde, duvar ile bir palet arasında."
+ "guide": "Bu görevde Customs'ta bir secure folder alman ve Skier için bir Dorm room 220 key edinmen gerekiyor. Aranan klasör, Customs'un batı tarafındaki bir tren vagonunda. Vagonun içinde birden çok çıkma noktası var.\n\n▸ Birinci nokta\nVagonun kuzeybatı köşesinde, tuğla paletinin altında.\n\n▸ İkinci nokta\nVagonun güneydoğu köşesinde, bir paletin altında.\n\n▸ Üçüncü nokta\nVagonun kuzeydoğu köşesinde, duvar ile bir palet arasında."
 }

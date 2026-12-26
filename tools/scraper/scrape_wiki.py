@@ -7,6 +7,7 @@ Only stdlib. Raw wikitext is cached under tools/scraper/cache/ so re-runs are of
     python tools/scraper/scrape_wiki.py --refresh  # re-download everything
 """
 import argparse
+import difflib
 import json
 import re
 import sys
@@ -390,6 +391,33 @@ def prereq_closure(by_id, start):
     return seen
 
 
+def keep_objective_ids(tasks, previous_path):
+    """Objective ids are numbered in wiki order (o1, o2…), but the saved progress ("questId/o20") and the
+    translations (tools/translations) are keyed by them: an objective the wiki inserts in the middle would
+    shift every later one. So an objective that was already there keeps its old id (same text, or a text
+    edit in the same place) and a new one gets the next unused number; the list keeps the wiki's order."""
+    if not previous_path.exists():
+        return
+    old = {t["id"]: t["objectives"] for t in json.loads(previous_path.read_text(encoding="utf-8"))}
+    for t in tasks:
+        before, now = old.get(t["id"]), t["objectives"]
+        if not before:
+            continue
+        ids = [None] * len(now)
+        ops = difflib.SequenceMatcher(None, [o["text"] for o in before], [o["text"] for o in now],
+                                      autojunk=False).get_opcodes()
+        for op, i1, i2, j1, j2 in ops:
+            if op in ("equal", "replace"):  # a replace pairs up in place: reworded objectives
+                for k in range(min(i2 - i1, j2 - j1)):
+                    ids[j1 + k] = before[i1 + k]["id"]
+        taken = {o["id"] for o in before}
+        nxt = max((int(i[1:]) for i in taken if re.fullmatch(r"o\d+", i)), default=0) + 1
+        for k, o in enumerate(now):
+            if ids[k] is None:
+                ids[k], nxt = f"o{nxt}", nxt + 1
+            o["id"] = ids[k]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--refresh", action="store_true")
@@ -483,6 +511,7 @@ def main():
                 target["prerequisites"].append(t["id"])
 
     OUT.mkdir(exist_ok=True)
+    keep_objective_ids(tasks, OUT / "tasks_en.json")
     (OUT / "tasks_en.json").write_text(json.dumps(tasks, ensure_ascii=False, indent=1), encoding="utf-8")
     meta_path = OUT / "meta.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}

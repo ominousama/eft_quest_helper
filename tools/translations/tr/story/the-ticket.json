@@ -20,6 +20,7 @@
   {"id": "o16", "text": "Lightkeeper ile konuş", "details": []},
   {"id": "o17", "text": "Zırhlı çantanın kilidini aç", "details": []},
   {"id": "o18", "text": "\"Ticket\"ı ele geçir", "details": []},
+  {"id": "o86", "text": "Mechanic ile sadakat seviyesi 2'ye (LL2) ulaş", "details": []},
   {"id": "o19", "text": "Mechanic'ten yardım iste", "details": []},
   {"id": "o20", "text": "Deneysel sinyal karıştırıcıyı (Experimental signal jammer) edin", "details": [
    "(İsteğe bağlı) The Lab'e erişim sağla",

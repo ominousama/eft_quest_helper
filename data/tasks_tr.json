@@ -1752,7 +1752,7 @@
   "objectives": [
    {
     "id": "o1",
-    "text": "Yorgunluk (Fatigue) durumunu kazan ve 8 dakika boyunca koru",
+    "text": "Yorgunluk (Fatigue) durumunu kazan (bacak dayanıklılığını tüketerek) ve 8 dakika boyunca koru",
     "details": []
    }
   ],
@@ -1775,12 +1775,12 @@
    },
    {
     "id": "o2",
-    "text": "3 paket Gunpowder \"Kite\" ele geçir ve belirtilen yere sakla",
+    "text": "Herhangi 3 Gunpowder'ı belirtilen yere sakla",
     "details": []
    }
   ],
   "notes": null,
-  "guide": "Gereken oda Factory'deki \"Breach Room\". Orada gece 3x Gunpowder \"Kite\" yerleştir.\n\"Breach Room\", üçüncü kattaki ofis ile kilitli oda arasındaki oda. Her Gunpowder \"Kite\"ı yerleştirmek 30 saniye sürer, yani toplam 90 saniye. Scav'lar ara ara koridordan geçtiği için yerleştirirken Breach Room'un kapısını kapatman önerilir. Görevi hiç ya da çok az dirençle bitirmek istiyorsan eşyaları yerleştirirken seni koruyacak bir takımla gitmen önerilir. Görevi bitirmek için başarıyla exfil yapman gerekmez.",
+  "guide": "Bu görevde gece Factory'de, ofis bölümünün üçüncü katındaki breach odasına herhangi 3 Gunpowder saklaman gerekiyor.",
   "sources": {
    "name": "tarkov.dev",
    "objectives": "manual",
@@ -2235,6 +2235,11 @@
    {
     "id": "o3",
     "text": "Konteyneri teslim et",
+    "details": []
+   },
+   {
+    "id": "o4",
+    "text": "Streets of Tarkov'da 10 Scav öldür",
     "details": []
    }
   ],
@@ -3602,7 +3607,7 @@
    },
    {
     "id": "o2",
-    "text": "Bilgiyi Skier'a teslim et",
+    "text": "Bilgiyi teslim et",
     "details": []
    },
    {
@@ -3612,12 +3617,12 @@
    },
    {
     "id": "o4",
-    "text": "Eşyaları Skier'a teslim et",
+    "text": "Eşyayı teslim et",
     "details": []
    }
   ],
   "notes": null,
-  "guide": "Bu görevde bir secure folder alman ve bir Dorm room 220 key teslim etmen gerekiyor. Aranan klasör, Customs'un batı tarafındaki bir tren vagonunda. Vagonun içinde birden çok çıkma noktası var. Klasörü aldıktan sonra haritadan başarıyla exfil yapman gerekir.\n\n▸ Birinci nokta\nVagonun kuzeybatı köşesinde, tuğla paletinin altında.\n\n▸ İkinci nokta\nVagonun güneydoğu köşesinde, bir paletin altında.\n\n▸ Üçüncü nokta\nVagonun kuzeydoğu köşesinde, duvar ile bir palet arasında.",
+  "guide": "Bu görevde Customs'ta bir secure folder alman ve Skier için bir Dorm room 220 key edinmen gerekiyor. Aranan klasör, Customs'un batı tarafındaki bir tren vagonunda. Vagonun içinde birden çok çıkma noktası var.\n\n▸ Birinci nokta\nVagonun kuzeybatı köşesinde, tuğla paletinin altında.\n\n▸ İkinci nokta\nVagonun güneydoğu köşesinde, bir paletin altında.\n\n▸ Üçüncü nokta\nVagonun kuzeydoğu köşesinde, duvar ile bir palet arasında.",
   "sources": {
    "name": "tarkov.dev",
    "objectives": "manual",
@@ -4236,12 +4241,12 @@
   "objectives": [
    {
     "id": "o1",
-    "text": "Streets of Tarkov'da TerraGroup ofisinde gizli bileşeni bul ve ele geçir",
+    "text": "Streets of Tarkov'da TerraGroup ofisinde kırmızı şişeyi bul ve ele geçir",
     "details": []
    },
    {
     "id": "o2",
-    "text": "Kimyasal katkıyı teslim et",
+    "text": "Bulunan eşyayı teslim et",
     "details": []
    }
   ],
@@ -4328,7 +4333,7 @@
   "objectives": [
    {
     "id": "o1",
-    "text": "Streets of Tarkov'da Klimov Caddesi'ndeki herhangi bir ATM'yi MS2000 Marker ile işaretle",
+    "text": "Streets of Tarkov'da Klimov Caddesi'ndeki Unity Credit Bank'ın içindeki herhangi bir ATM'yi MS2000 Marker ile işaretle",
     "details": [
      "(İsteğe bağlı) Streets of Tarkov'da Klimov Alışveriş Merkezi'ndeki birinci ATM'yi bul",
      "(İsteğe bağlı) Streets of Tarkov'da Klimov Alışveriş Merkezi'ndeki ikinci ATM'yi bul",
@@ -4344,7 +4349,7 @@
    }
   ],
   "notes": null,
-  "guide": "Bu görevde Streets of Tarkov'daki Cardinal apartman kompleksinin \"Unity Credit Bank\" şubesinin içindeki bir ATM'yi MS2000 Marker ile işaretlemen gerekiyor.",
+  "guide": "Bu görevde Streets of Tarkov'daki Cardinal apartman kompleksinin \"Unity Credit Bank\" şubesinin içindeki belirli bir ATM'yi MS2000 Marker ile işaretlemen gerekiyor.",
   "sources": {
    "name": "tarkov.dev",
    "objectives": "manual",
@@ -6553,16 +6558,16 @@
   }
  },
  {
-  "id": "gunsmith-master-part-2",
+  "id": "gunsmith-as-val",
   "name": null,
   "objectives": [
    {
     "id": "o1",
-    "text": "Tamamlamak için bir R11 RSASS'i istenilen özelliklere göre modifiye et"
+    "text": "Tamamlamak için AS VAL istenilen özelliklere göre modifiye et"
    }
   ],
   "notes": null,
-  "guide": "RSASS özellikleri:\n* 60 dayanıklılık\n* 17 ya da daha yüksek ergonomi\n* 300 ya da daha düşük geri tepme\n* 1.500 ya da daha yüksek nişan mesafesi\n* 6,7 kg ya da daha hafif\n* Bir susturucu",
+  "guide": "AS VAL özellikleri:\n* 60 dayanıklılık\n* 27 ya da daha yüksek ergonomi\n* 220 ya da daha düşük geri tepme\n* En az 30 kapasiteli bir şarjör\n* AR-15 FAB Defense GL-SHOCK buttstock\n* L3Harris AN/PEQ-15 tactical device (Tan)\n* NSPU-M 3.5x dovetail night vision scope",
   "sources": {
    "objectives": "tarkov.dev",
    "guide": "manual"
@@ -6586,16 +6591,16 @@
   }
  },
  {
-  "id": "gunsmith-as-val",
+  "id": "gunsmith-master-part-2",
   "name": null,
   "objectives": [
    {
     "id": "o1",
-    "text": "Tamamlamak için AS VAL istenilen özelliklere göre modifiye et"
+    "text": "Tamamlamak için bir R11 RSASS'i istenilen özelliklere göre modifiye et"
    }
   ],
   "notes": null,
-  "guide": "AS VAL özellikleri:\n* 60 dayanıklılık\n* 27 ya da daha yüksek ergonomi\n* 220 ya da daha düşük geri tepme\n* En az 30 kapasiteli bir şarjör\n* AR-15 FAB Defense GL-SHOCK buttstock\n* L3Harris AN/PEQ-15 tactical device (Tan)\n* NSPU-M 3.5x dovetail night vision scope",
+  "guide": "RSASS özellikleri:\n* 60 dayanıklılık\n* 17 ya da daha yüksek ergonomi\n* 300 ya da daha düşük geri tepme\n* 1.500 ya da daha yüksek nişan mesafesi\n* 6,7 kg ya da daha hafif\n* Bir susturucu",
   "sources": {
    "objectives": "tarkov.dev",
    "guide": "manual"
@@ -6753,22 +6758,6 @@
   }
  },
  {
-  "id": "gunsmith-master-part-13",
-  "name": null,
-  "objectives": [
-   {
-    "id": "o1",
-    "text": "Bir PKP makineli tüfeğini verilen spesifikasyonlara uyacak şekilde değiştirin"
-   }
-  ],
-  "notes": null,
-  "guide": "PKP makineli tüfek özellikleri:\n*60 dayanıklılık\n*10'dan yüksek ergonomi\n*950 ya da daha düşük geri tepme\n*Herhangi bir taktik cihaz (örneğin NcSTAR Tactical Blue Laser)\n*PK Zenit B-50 handguard\n*PK Zenit PT-2 \"Klassika\" stock\n*PK Zenit DTK-1P 7.62x54R muzzle brake\n*NPZ USP-1 Tyulpan 4x scope\n*PK 7.62x54R 100-round box",
-  "sources": {
-   "objectives": "tarkov.dev",
-   "guide": "manual"
-  }
- },
- {
   "id": "gunsmith-master-part-12",
   "name": null,
   "objectives": [
@@ -6792,6 +6781,22 @@
   "guide": "PP-19-01 özellikleri:\n* 60 dayanıklılık\n* 49'dan yüksek ergonomi\n* 400 ya da daha düşük geri tepme\n* En az 30 kapasiteli bir şarjör\n* Aimpoint Micro T-1 reflex sight\n* Aimpoint Micro Spacer High\n* Zenit RK-6 tactical foregrip\n* AK Zenit RK-3 pistol grip (Black)\n* AK Zenit PT-3 \"Klassika\" stock\n* L3Harris AN/PEQ-15 tactical device (Tan)\n* Zenit Klesch-2P flashlight with laser\n* PP-19-01 Vityaz 9x19 sound suppressor\n\nT-5000M özellikleri:\n* 60 dayanıklılık\n* 18'den yüksek ergonomi\n* Bir şarjör\n* Bir susturucu\n* Nightforce ATACR 7-35x56 34mm riflescope\n* Harris S-BRM 6-9\" Bipod\n\nGlock 17 özellikleri:\n* 60 dayanıklılık\n* Glock 9x19 Double Diamond 114mm threaded barrel\n* Glock 9x19 Double Diamond thread protector\n* Glock Pachmayr Tactical Grip Glove\n* Zenit Klesch-2P flashlight with laser\n* Glock 9x19 Magpul PMAG GL9 21-round magazine",
   "sources": {
    "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
+  "id": "gunsmith-master-part-13",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Bir PKP makineli tüfeğini verilen spesifikasyonlara uyacak şekilde değiştirin"
+   }
+  ],
+  "notes": null,
+  "guide": "PKP makineli tüfek özellikleri:\n*60 dayanıklılık\n*10'dan yüksek ergonomi\n*950 ya da daha düşük geri tepme\n*Herhangi bir taktik cihaz (örneğin NcSTAR Tactical Blue Laser)\n*PK Zenit B-50 handguard\n*PK Zenit PT-2 \"Klassika\" stock\n*PK Zenit DTK-1P 7.62x54R muzzle brake\n*NPZ USP-1 Tyulpan 4x scope\n*PK 7.62x54R 100-round box",
+  "sources": {
+   "objectives": "tarkov.dev",
    "guide": "manual"
   }
  },
@@ -7499,7 +7504,7 @@
    }
   ],
   "notes": null,
-  "guide": "Oyun menüsüne dönmek hedefi tamamlar.",
+  "guide": "Raidden exfil yaparak ya da ölerek çık.",
   "sources": {
    "objectives": "manual",
    "guide": "manual"
@@ -7558,7 +7563,7 @@
    }
   ],
   "notes": null,
-  "guide": "Bu görev, önceki To the Light - Clip Their Wings görevi tamamlanınca kendiliğinden kabul edilir. Yapman gereken tek şey raidden çıkınca görevi tamamlamak.",
+  "guide": "Raidden exfil yaparak ya da ölerek çık.",
   "sources": {
    "objectives": "manual",
    "guide": "manual"
@@ -10674,7 +10679,7 @@
    }
   ],
   "notes": null,
-  "guide": "Bu görevde Reshala'nın korumalarından 3'ünü öldürmen ve raidde bulunmuş (FIR) zırhlarından 1'ini teslim etmen gerekiyor. Şunlardan herhangi birini teslim edebilirsin:\n* 6B43 Zabralo-Sh body armor (EMR)\n* BNTI Gzhel-K body armor\n* BNTI Zhuk body armor (EMR)\n* BNTI Zhuk body armor (EMR)\n* FORT Defender-2 body armor\n* FORT Redut-M body armor\n* NPP KlASS Korund-VM body armor (Black)",
+  "guide": "Bu görevde Reshala'nın korumalarından 3'ünü öldürmen ve raidde bulunmuş (FIR) zırhlarından 1'ini teslim etmen gerekiyor. Şunlardan herhangi birini teslim edebilirsin:\n* 6B43 Zabralo-Sh body armor (EMR)\n* BNTI Gzhel-K body armor\n* BNTI Kirasa-N body armor\n* BNTI Zhuk body armor (EMR)\n* FORT Defender-2 body armor\n* FORT Redut-M body armor\n* NPP KlASS Korund-VM body armor (Black)",
   "sources": {
    "name": "tarkov.dev",
    "objectives": "manual",
@@ -10994,7 +10999,7 @@
    }
   ],
   "notes": null,
-  "guide": "Bu görevde black pawn ve white pawn kışla binalarının çevresinde 10 Scav öldürmen gerekiyor. Bilerek \"tagged and cursed\" etkisini almak, görev alanına Scav çekmeye yardımcı olabilir.",
+  "guide": "Bu görevde Reserve'deki ana kışla binalarının çevresinde 10 Scav öldürmen gerekiyor.",
   "sources": {
    "name": "tarkov.dev",
    "objectives": "manual",
@@ -11370,12 +11375,12 @@
   "objectives": [
    {
     "id": "o1",
-    "text": "Factory'de tuzak teli (tripwire) kurmak için iyi bir yer bul",
+    "text": "Factory'de breach odasında tuzak teli (tripwire) kurmak için iyi bir yer bul",
     "details": []
    },
    {
     "id": "o2",
-    "text": "Customs'ta tuzak teli (tripwire) kurmak için iyi bir yer bul",
+    "text": "Customs'ta üç katlı yatakhanenin merdivenlerinde tuzak teli (tripwire) kurmak için iyi bir yer bul",
     "details": []
    }
   ],
@@ -13472,7 +13477,7 @@
    }
   ],
   "notes": null,
-  "guide": "Bu görev önce tamamlanırsa Lightkeeper'ın Order From Outside görevi kendiliğinden başarısız olur.\n\nGörevi kabul etmeden önce elde ettiğin bir 6-STEN-140-M military battery'yi teslim etmek istiyorsan, \"Bul\" hedefinin tetiklenmesi için onu envanterinde başka bir slota taşıman gerekir.\n\nHata: Görevi kabul edip aynı raidde akü teslim etmek şu an yerel PvE oyun modu raidlerinde çalışmıyor.",
+  "guide": "Bu görev önce tamamlanırsa Lightkeeper'ın Order From Outside görevi kendiliğinden başarısız olur.\n\nGörevi kabul etmeden önce elde ettiğin bir 6-STEN-140-M military battery'yi teslim etmek istiyorsan, \"Bul\" hedefinin tetiklenmesi için onu envanterinde başka bir slota taşıman gerekir.",
   "sources": {
    "objectives": "manual",
    "guide": "manual"
@@ -13521,7 +13526,7 @@
    }
   ],
   "notes": null,
-  "guide": "Bu görevde Woods'taki RPG cephane sandıklarına 3 VOG-25 Khattabka improvised hand grenade saklaman gerekiyor.\n\nHata: Görevi kabul edip aynı raidde bombaları saklamak şu an yerel PvE oyun modu raidlerinde çalışmıyor.",
+  "guide": "Bu görevde Woods'taki RPG cephane sandıklarına 3 VOG-25 Khattabka improvised hand grenade saklaman gerekiyor.",
   "sources": {
    "objectives": "manual",
    "guide": "manual"
@@ -14868,6 +14873,11 @@
    {
     "id": "o18",
     "text": "\"Ticket\"ı ele geçir",
+    "details": []
+   },
+   {
+    "id": "o86",
+    "text": "Mechanic ile sadakat seviyesi 2'ye (LL2) ulaş",
     "details": []
    },
    {
@@ -16226,6 +16236,14 @@
   "sources": {}
  },
  {
+  "id": "close-combat",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
   "id": "cocktail-tasting",
   "name": null,
   "objectives": [],
@@ -16267,6 +16285,14 @@
  },
  {
   "id": "compromise",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "confirmed-kill",
   "name": null,
   "objectives": [],
   "notes": null,
@@ -16715,6 +16741,14 @@
  },
  {
   "id": "forgotten-oaths",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "forgotten-treasure",
   "name": null,
   "objectives": [],
   "notes": null,
@@ -17500,6 +17534,14 @@
   "sources": {}
  },
  {
+  "id": "kaleidoscope",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
   "id": "keep-them-in-line",
   "name": null,
   "objectives": [
@@ -18261,6 +18303,14 @@
  },
  {
   "id": "supply-and-demand",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "swapping-weapons",
   "name": null,
   "objectives": [],
   "notes": null,

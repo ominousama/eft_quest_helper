@@ -3,7 +3,7 @@
  "objectives": [
   {
    "id": "o1",
-   "text": "Streets of Tarkov'da Klimov Caddesi'ndeki herhangi bir ATM'yi MS2000 Marker ile işaretle",
+   "text": "Streets of Tarkov'da Klimov Caddesi'ndeki Unity Credit Bank'ın içindeki herhangi bir ATM'yi MS2000 Marker ile işaretle",
    "details": [
     "(İsteğe bağlı) Streets of Tarkov'da Klimov Alışveriş Merkezi'ndeki birinci ATM'yi bul",
     "(İsteğe bağlı) Streets of Tarkov'da Klimov Alışveriş Merkezi'ndeki ikinci ATM'yi bul",
@@ -18,5 +18,5 @@
    ]
   }
  ],
- "guide": "Bu görevde Streets of Tarkov'daki Cardinal apartman kompleksinin \"Unity Credit Bank\" şubesinin içindeki bir ATM'yi MS2000 Marker ile işaretlemen gerekiyor."
+ "guide": "Bu görevde Streets of Tarkov'daki Cardinal apartman kompleksinin \"Unity Credit Bank\" şubesinin içindeki belirli bir ATM'yi MS2000 Marker ile işaretlemen gerekiyor."
 }
