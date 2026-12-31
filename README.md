@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ugurturna/eft_quest_helper/releases/latest">
-    <img src="https://img.shields.io/github/v/release/ugurturna/eft_quest_helper?style=for-the-badge&label=Download&color=2ea44f&logo=windows&logoColor=white" alt="Download the latest release">
+  <a href="https://github.com/ominousama/eft_quest_helper/releases/latest">
+    <img src="https://img.shields.io/github/v/release/ominousama/eft_quest_helper?style=for-the-badge&label=Download&color=2ea44f&logo=windows&logoColor=white" alt="Download the latest release">
   </a><br>
-  <a href="https://github.com/ugurturna/eft_quest_helper/releases/latest">https://github.com/ugurturna/eft_quest_helper/releases/latest</a><br>
-  🌐 <b>Website:</b> <a href="https://ugurturna.github.io/eft_quest_helper/">https://ugurturna.github.io/eft_quest_helper/</a>
+  <a href="https://github.com/ominousama/eft_quest_helper/releases/latest">https://github.com/ominousama/eft_quest_helper/releases/latest</a><br>
+  🌐 <b>Website:</b> <a href="https://ominousama.github.io/eft_quest_helper/">https://ominousama.github.io/eft_quest_helper/</a>
 </p>
 
 ---
@@ -239,7 +239,7 @@ Hover an item in your stash or a loot container and press <kbd>Ctrl</kbd>+<kbd>S
 
 ## Download & run
 
-**Download the latest release (recommended):** [Releases](https://github.com/ugurturna/eft_quest_helper/releases/latest) → `TarkovQuestTracker-vX.Y.Z-win-x64.zip`
+**Download the latest release (recommended):** [Releases](https://github.com/ominousama/eft_quest_helper/releases/latest) → `TarkovQuestTracker-vX.Y.Z-win-x64.zip`
 
 Extract the zip anywhere and run `TarkovQuestTracker.exe`. Nothing to install: .NET is included. Keep the `data` folder next to the exe; it holds the quest data, the item icons and your progress.
 

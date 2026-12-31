@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ugurturna/eft_quest_helper/releases/latest">
-    <img src="https://img.shields.io/github/v/release/ugurturna/eft_quest_helper?style=for-the-badge&label=Download&color=2ea44f&logo=windows&logoColor=white" alt="Скачать последнюю версию">
+  <a href="https://github.com/ominousama/eft_quest_helper/releases/latest">
+    <img src="https://img.shields.io/github/v/release/ominousama/eft_quest_helper?style=for-the-badge&label=Download&color=2ea44f&logo=windows&logoColor=white" alt="Скачать последнюю версию">
   </a><br>
-  <a href="https://github.com/ugurturna/eft_quest_helper/releases/latest">https://github.com/ugurturna/eft_quest_helper/releases/latest</a><br>
-  🌐 <b>Веб-сайт:</b> <a href="https://ugurturna.github.io/eft_quest_helper/">https://ugurturna.github.io/eft_quest_helper/</a>
+  <a href="https://github.com/ominousama/eft_quest_helper/releases/latest">https://github.com/ominousama/eft_quest_helper/releases/latest</a><br>
+  🌐 <b>Веб-сайт:</b> <a href="https://ominousama.github.io/eft_quest_helper/">https://ominousama.github.io/eft_quest_helper/</a>
 </p>
 
 ---
@@ -227,7 +227,7 @@
 
 ## Скачать и запустить
 
-**Скачать последний релиз (рекомендуется):** [Релизы](https://github.com/ugurturna/eft_quest_helper/releases/latest) → `TarkovQuestTracker-vX.Y.Z-win-x64.zip`
+**Скачать последний релиз (рекомендуется):** [Релизы](https://github.com/ominousama/eft_quest_helper/releases/latest) → `TarkovQuestTracker-vX.Y.Z-win-x64.zip`
 
 Распакуйте zip в любую папку и запустите `TarkovQuestTracker.exe`. Ничего устанавливать не нужно: .NET уже включён. Папка `data` должна лежать рядом с exe — в ней данные заданий, иконки предметов и ваш прогресс.
 

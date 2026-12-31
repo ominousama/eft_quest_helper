@@ -16,7 +16,7 @@ public sealed record ReleaseInfo(Version Version, string Tag, string Notes, stri
 /// </summary>
 public sealed class AppUpdater(string installDir)
 {
-    public const string Repo = "ugurturna/eft_quest_helper";
+    public const string Repo = "ominousama/eft_quest_helper";
     const string LatestUrl = $"https://api.github.com/repos/{Repo}/releases/latest";
     public const string ReleasesPage = $"https://github.com/{Repo}/releases/latest";
     const string OldSuffix = ".old";

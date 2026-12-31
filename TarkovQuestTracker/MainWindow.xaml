@@ -1813,10 +1813,10 @@
                                     </TextBlock>
                                     <TextBlock Text="{DynamicResource s.help.about.desc}" Style="{StaticResource HelpText}" Margin="0,6,0,0" />
                                     <TextBlock Text="{DynamicResource s.help.about.data}" Style="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,6,0,6" />
-                                    <TextBlock Margin="0,2,0,0"><Hyperlink NavigateUri="https://ugurturna.github.io/eft_quest_helper/" RequestNavigate="Link_RequestNavigate" Foreground="{StaticResource AccentBrush}"><Run Text="{DynamicResource s.help.about.site}" /></Hyperlink></TextBlock>
-                                    <TextBlock Margin="0,2,0,0"><Hyperlink NavigateUri="https://github.com/ugurturna/eft_quest_helper" RequestNavigate="Link_RequestNavigate" Foreground="{StaticResource AccentBrush}"><Run Text="{DynamicResource s.help.about.github}" /></Hyperlink></TextBlock>
-                                    <TextBlock Margin="0,2,0,0"><Hyperlink NavigateUri="https://github.com/ugurturna/eft_quest_helper/releases" RequestNavigate="Link_RequestNavigate" Foreground="{StaticResource AccentBrush}"><Run Text="{DynamicResource s.help.about.releases}" /></Hyperlink></TextBlock>
-                                    <TextBlock Margin="0,2,0,0"><Hyperlink NavigateUri="https://github.com/ugurturna/eft_quest_helper/issues" RequestNavigate="Link_RequestNavigate" Foreground="{StaticResource AccentBrush}"><Run Text="{DynamicResource s.help.about.issues}" /></Hyperlink></TextBlock>
+                                    <TextBlock Margin="0,2,0,0"><Hyperlink NavigateUri="https://ominousama.github.io/eft_quest_helper/" RequestNavigate="Link_RequestNavigate" Foreground="{StaticResource AccentBrush}"><Run Text="{DynamicResource s.help.about.site}" /></Hyperlink></TextBlock>
+                                    <TextBlock Margin="0,2,0,0"><Hyperlink NavigateUri="https://github.com/ominousama/eft_quest_helper" RequestNavigate="Link_RequestNavigate" Foreground="{StaticResource AccentBrush}"><Run Text="{DynamicResource s.help.about.github}" /></Hyperlink></TextBlock>
+                                    <TextBlock Margin="0,2,0,0"><Hyperlink NavigateUri="https://github.com/ominousama/eft_quest_helper/releases" RequestNavigate="Link_RequestNavigate" Foreground="{StaticResource AccentBrush}"><Run Text="{DynamicResource s.help.about.releases}" /></Hyperlink></TextBlock>
+                                    <TextBlock Margin="0,2,0,0"><Hyperlink NavigateUri="https://github.com/ominousama/eft_quest_helper/issues" RequestNavigate="Link_RequestNavigate" Foreground="{StaticResource AccentBrush}"><Run Text="{DynamicResource s.help.about.issues}" /></Hyperlink></TextBlock>
                                 </StackPanel>
                             </Border>
 

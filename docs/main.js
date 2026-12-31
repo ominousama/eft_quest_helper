@@ -1243,7 +1243,7 @@ const translations = {
 let currentLang = 'en';
 
 // "{v}" in the texts; replaced by the latest GitHub release tag once it is known
-const REPO = 'ugurturna/eft_quest_helper';
+const REPO = 'ominousama/eft_quest_helper';
 let version = (document.querySelector('[data-version]') || {}).textContent || '';
 
 function storage(key, value) {

@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ugurturna/eft_quest_helper/releases/latest">
-    <img src="https://img.shields.io/github/v/release/ugurturna/eft_quest_helper?style=for-the-badge&label=%C4%B0ndir&color=2ea44f&logo=windows&logoColor=white" alt="Son sürümü indir">
+  <a href="https://github.com/ominousama/eft_quest_helper/releases/latest">
+    <img src="https://img.shields.io/github/v/release/ominousama/eft_quest_helper?style=for-the-badge&label=%C4%B0ndir&color=2ea44f&logo=windows&logoColor=white" alt="Son sürümü indir">
   </a><br>
-  <a href="https://github.com/ugurturna/eft_quest_helper/releases/latest">https://github.com/ugurturna/eft_quest_helper/releases/latest</a><br>
-  🌐 <b>Web Sitesi:</b> <a href="https://ugurturna.github.io/eft_quest_helper/">https://ugurturna.github.io/eft_quest_helper/</a>
+  <a href="https://github.com/ominousama/eft_quest_helper/releases/latest">https://github.com/ominousama/eft_quest_helper/releases/latest</a><br>
+  🌐 <b>Web Sitesi:</b> <a href="https://ominousama.github.io/eft_quest_helper/">https://ominousama.github.io/eft_quest_helper/</a>
 </p>
 
 ---
@@ -227,7 +227,7 @@ Oyundayken bir item'ın kaça gittiğini görmek için tarayıcıya alt-tab yapm
 
 ## İndir & çalıştır
 
-**Son sürümü indir (önerilen):** [Sürümler](https://github.com/ugurturna/eft_quest_helper/releases/latest) → `TarkovQuestTracker-vX.Y.Z-win-x64.zip`
+**Son sürümü indir (önerilen):** [Sürümler](https://github.com/ominousama/eft_quest_helper/releases/latest) → `TarkovQuestTracker-vX.Y.Z-win-x64.zip`
 
 Zip'i istediğin yere çıkar ve `TarkovQuestTracker.exe`'yi çalıştır. Kurulum yok, .NET içinde geliyor. `data` klasörünü exe'nin yanında tut; görev verisi, item ikonları ve ilerlemen orada.
 
