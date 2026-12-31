@@ -162,8 +162,6 @@ public sealed partial class MainViewModel : ObservableObject
     ];
     public IReadOnlyList<Option> KappaGroupings { get; } =
         [Option.Localized("map", "k.byMap"), Option.Localized("loyalty", "k.byLoyalty")];
-    /// <summary>Key "" = all traders.</summary>
-    public ObservableCollection<Option> Traders { get; } = [];
     public string DataInfo { get; private set; } = "";
 
     [ObservableProperty] private string _language = "en";
@@ -182,7 +180,8 @@ public sealed partial class MainViewModel : ObservableObject
     void OnLocChanged()
     {
         if (_loading || _repo == null) return;  // a data load follows and builds everything anyway
-        foreach (var o in Filters.Concat(Categories).Concat(Traders).Concat(Loyalties).Concat(KappaGroupings)) o.Relabel();
+        foreach (var o in Filters.Concat(Categories).Concat(Loyalties).Concat(KappaGroupings)) o.Relabel();
+        foreach (var t in Traders) t.Relabel();
         foreach (var o in _containerGroups ?? []) o.RefreshLabel();
         DataInfo = BuildDataInfo();
         OnPropertyChanged(nameof(DataInfo));
@@ -240,7 +239,8 @@ public sealed partial class MainViewModel : ObservableObject
         Replace(Languages, _repo.Languages.Select(l => Option.Fixed(l, Loc.LanguageName(l))));
         Language = _repo.Language;
         Replace(Traders, _repo.Quests.Select(q => q.Trader).Distinct().Order()
-                              .Select(t => Option.Fixed(t, t)).Prepend(Option.Localized("", "traders.all")));
+                              .Select(t => Option.Fixed(t, t)).Prepend(Option.Localized("", "traders.all"))
+                              .Select(o => new TraderTileVm(o)));
         TraderFilter = "";
         DataInfo = BuildDataInfo();
         OnPropertyChanged(nameof(DataInfo));
@@ -269,8 +269,8 @@ public sealed partial class MainViewModel : ObservableObject
     [ObservableProperty] private string _filter = "all";
     [ObservableProperty] private string _traderFilter = "";
     [ObservableProperty] private string _loyaltyFilter = "";
-    // story chapters by default; the full list is paged
-    [ObservableProperty] private string _categoryFilter = "story";
+    // trader quests by default (the story has its own page); the full list is paged
+    [ObservableProperty] private string _categoryFilter = "side";
 
     /// <summary>The page of results currently shown; more are appended while scrolling (<see cref="LoadMoreResults"/>).</summary>
     public BulkObservableCollection<QuestRow> SearchResults { get; } = [];
@@ -307,7 +307,13 @@ public sealed partial class MainViewModel : ObservableObject
     partial void OnFilterChanged(string value) => RefreshSearch();
     partial void OnTraderFilterChanged(string value) => RefreshSearch();
     partial void OnLoyaltyFilterChanged(string value) => RefreshSearch();
-    partial void OnCategoryFilterChanged(string value) => RefreshSearch();
+    partial void OnCategoryFilterChanged(string value)
+    {
+        // the picked trader has no quests of this type: its tile is gone, so all traders again (refreshes the list too)
+        if (!_loading && _repo != null && !string.IsNullOrEmpty(TraderFilter) && !_repo.Quests.Any(q => InCategory(q) && WithTrader(q)))
+            TraderFilter = "";
+        else RefreshSearch();
+    }
 
     void RefreshSearch()
     {
@@ -316,10 +322,9 @@ public sealed partial class MainViewModel : ObservableObject
         IEnumerable<Quest> source = !searching
             ? _repo.Quests.OrderBy(q => q.Trader).ThenBy(q => q.MinLevel ?? 0).ThenBy(q => q.Name)
             : _search.Search(SearchText, 100);
-        if (!string.IsNullOrEmpty(TraderFilter)) source = source.Where(q => q.Trader == TraderFilter);
-        if (!string.IsNullOrEmpty(LoyaltyFilter)) source = source.Where(q => q.TraderLoyalty == LoyaltyFilter);
+        source = source.Where(WithTrader).Where(WithLoyalty);
         // a typed name finds the quest whatever its type: a side quest still shows while "Event" is picked
-        if (!searching && !string.IsNullOrEmpty(CategoryFilter)) source = source.Where(q => q.Category == CategoryFilter);
+        if (!searching) source = source.Where(InCategory);
         var rows = source.Select(Row);
         rows = Filter switch
         {
@@ -335,6 +340,7 @@ public sealed partial class MainViewModel : ObservableObject
         _allResults = rows.ToList();
         SearchResults.ReplaceAll(_allResults.Take(shown));
         OnPropertyChanged(nameof(SearchTotal));
+        RefreshQuestStats();
     }
 
     QuestRow Row(Quest q)

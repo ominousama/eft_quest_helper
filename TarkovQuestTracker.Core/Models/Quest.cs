@@ -1,4 +1,6 @@
+using System.Globalization;
 using System.Text.Json.Serialization;
+using System.Text.RegularExpressions;
 
 namespace TarkovQuestTracker.Core.Models;
 
@@ -62,6 +64,14 @@ public sealed class Quest
     /// <summary>"LL2" (trader loyalty level the quest needs, from the wiki), empty when unknown.</summary>
     [JsonIgnore] public string LoyaltyText => string.IsNullOrEmpty(TraderLoyalty) ? "" : $"LL{TraderLoyalty}";
 
+    // quest table columns; "–" when the quest has none
+    [JsonIgnore] public string LevelCell => MinLevel is > 1 ? MinLevel.Value.ToString(CultureInfo.InvariantCulture) : Rewards.None;
+    /// <summary>Reputation with the quest's own trader.</summary>
+    [JsonIgnore] public string RepCell => Rewards.Rep.Find(r => r.Trader == Trader)?.ValueText ?? Rewards.None;
+    [JsonIgnore] public string XpCell => Rewards.Xp > 0 ? Rewards.Xp.ToString("N0", CultureInfo.InvariantCulture) : Rewards.None;
+    [JsonIgnore] public string MoneyCell => Rewards.MoneyText;
+    [JsonIgnore] public bool HasGuide => DisplayGuide.Length > 0 || DisplayNotes.Length > 0;
+
     public override string ToString() => DisplayName;
 }
 
@@ -96,17 +106,37 @@ public sealed class RequiredItem
     public override string ToString() => $"{Count}× {Name}{(Fir ? " (FIR)" : "")} - {Requirement}";
 }
 
-public sealed class Rewards
+public sealed partial class Rewards
 {
+    internal const string None = "–";
+
     public int Xp { get; set; }
     public List<RepReward> Rep { get; set; } = [];
     public List<string> Items { get; set; } = [];
+
+    [GeneratedRegex(@"^(\d[\d,]*) (Roubles|Dollars|Euros)$")]
+    private static partial Regex Money();
+
+    /// <summary>"₽165,000": the first plain money reward. Unknown or mode-dependent amounts are only in <see cref="Items"/>.</summary>
+    [JsonIgnore] public string MoneyText =>
+        Items.Select(i => Money().Match(i)).FirstOrDefault(m => m.Success) is { } m
+            ? (m.Groups[2].Value switch { "Dollars" => "$", "Euros" => "€", _ => "₽" }) + m.Groups[1].Value
+            : None;
+
+    /// <summary>"10,000 EXP · +0.25 Mechanic", empty when the quest gives neither.</summary>
+    [JsonIgnore] public string Summary => string.Join(" · ",
+        Rep.Select(r => $"{r.ValueText} {r.Trader}")
+           .Prepend(Xp > 0 ? Xp.ToString("N0", CultureInfo.InvariantCulture) + " EXP" : "")
+           .Where(s => s.Length > 0));
+    [JsonIgnore] public bool HasAny => Items.Count > 0 || Summary.Length > 0;
 }
 
 public sealed class RepReward
 {
     public string Trader { get; set; } = "";
     public double Value { get; set; }
+    /// <summary>"+0.25", "-0.1"</summary>
+    [JsonIgnore] public string ValueText => Value.ToString("+0.##;-0.##;0", CultureInfo.InvariantCulture);
 }
 
 /// <summary>Fields that differ in a game mode (currently only "pve").</summary>

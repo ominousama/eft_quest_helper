@@ -31,6 +31,20 @@
     <!-- search -->
     <sys:String x:Key="s.search.tip">İngilizce veya Türkçe ara: punisher 3, punişır, cezalandırıcı...</sys:String>
     <sys:String x:Key="s.questCount">görev</sys:String>
+    <sys:String x:Key="s.q.sub">Her trader için ilerlemen ve görevlerin kazandırdıkları</sys:String>
+    <sys:String x:Key="s.q.hint">Görev ara: punisher 3, collector...</sys:String>
+    <sys:String x:Key="s.q.done">TAMAMLANAN</sys:String>
+    <sys:String x:Key="s.q.av">YAPILABİLİR</sys:String>
+    <sys:String x:Key="s.q.ac">AKTİF</sys:String>
+    <sys:String x:Key="s.q.ka">KAPPA</sys:String>
+    <sys:String x:Key="s.q.tip">Bu görevleri listelemek için tıkla, hepsi için tekrar tıkla</sys:String>
+    <sys:String x:Key="s.q.q">GÖREV</sys:String>
+    <sys:String x:Key="s.q.lv">SEVİYE</sys:String>
+    <sys:String x:Key="s.q.rep">İTİBAR</sys:String>
+    <sys:String x:Key="s.q.xp">XP</sys:String>
+    <sys:String x:Key="s.q.mo">PARA</sys:String>
+    <sys:String x:Key="s.q.st">DURUM</sys:String>
+    <sys:String x:Key="s.q.none">Bu filtrelere uyan görev yok.</sys:String>
 
     <!-- planner -->
     <sys:String x:Key="s.planner.ask">Hangi görevi yapmak istiyorsun?</sys:String>

@@ -24,11 +24,58 @@
         <SolidColorBrush x:Key="DecisionBrush" Color="#D9605A" />
         <SolidColorBrush x:Key="OptionalBrush" Color="#C98BB9" />
 
+        <!-- the Fluent theme paints checked / focused controls in the Windows accent colour: use the app's own instead -->
+        <SolidColorBrush x:Key="AccentFillColorDefaultBrush" Color="#C2AE72" />
+        <SolidColorBrush x:Key="AccentTextFillColorPrimaryBrush" Color="#C2AE72" />
+        <SolidColorBrush x:Key="AccentTextFillColorSecondaryBrush" Color="#C2AE72" />
+        <SolidColorBrush x:Key="AccentTextFillColorTertiaryBrush" Color="#C2AE72" />
+        <SolidColorBrush x:Key="AccentButtonBackground" Color="#C2AE72" />
+        <SolidColorBrush x:Key="TextControlElevationBorderFocusedBrush" Color="#C2AE72" />
+        <SolidColorBrush x:Key="TextControlBorderBrushFocused" Color="#C2AE72" />
+        <SolidColorBrush x:Key="TextControlFocusedBorderBrush" Color="#C2AE72" />
+        <SolidColorBrush x:Key="TextControlSelectionHighlightColor" Color="#C2AE72" />
+        <SolidColorBrush x:Key="AccentFillColorSelectedTextBackgroundBrush" Color="#C2AE72" />
+        <SolidColorBrush x:Key="ComboBoxBorderBrushFocused" Color="#C2AE72" />
+        <SolidColorBrush x:Key="ComboBoxItemPillFillBrush" Color="#C2AE72" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillChecked" Color="#C2AE72" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundStrokeChecked" Color="#C2AE72" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillIndeterminate" Color="#C2AE72" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundStrokeIndeterminate" Color="#C2AE72" />
+        <SolidColorBrush x:Key="RadioButtonOuterEllipseCheckedFill" Color="#C2AE72" />
+        <SolidColorBrush x:Key="RadioButtonOuterEllipseCheckedStroke" Color="#C2AE72" />
+        <SolidColorBrush x:Key="SliderThumbBackground" Color="#C2AE72" />
+        <SolidColorBrush x:Key="ProgressBarForeground" Color="#C2AE72" />
+        <SolidColorBrush x:Key="ToggleButtonBackgroundChecked" Color="#C2AE72" />
+        <SolidColorBrush x:Key="ListViewItemPillFillBrush" Color="#C2AE72" />
+        <SolidColorBrush x:Key="HyperlinkForeground" Color="#C2AE72" />
+        <SolidColorBrush x:Key="HyperlinkForegroundPointerOver" Color="#C2AE72" />
+        <SolidColorBrush x:Key="AccentFillColorSecondaryBrush" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="AccentFillColorTertiaryBrush" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="AccentButtonBackgroundPointerOver" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="AccentButtonBackgroundPressed" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillCheckedPointerOver" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundStrokeCheckedPointerOver" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillCheckedPressed" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundStrokeCheckedPressed" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillIndeterminatePointerOver" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundStrokeIndeterminatePointerOver" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundFillIndeterminatePressed" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="CheckBoxCheckBackgroundStrokeIndeterminatePressed" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="RadioButtonCheckOuterEllipseCheckedFillPointerOver" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="RadioButtonOuterEllipseCheckedStrokePointerOver" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="RadioButtonCheckOuterEllipseCheckedFillPressed" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="RadioButtonCheckOuterEllipseCheckedStrokePressed" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="SliderThumbBackgroundPointerOver" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="ToggleButtonBackgroundCheckedPointerOver" Color="#C2AE72" Opacity="0.85" />
+        <SolidColorBrush x:Key="ToggleButtonBackgroundCheckedPressed" Color="#C2AE72" Opacity="0.85" />
+
         <BooleanToVisibilityConverter x:Key="BoolToVis" />
         <local:InvertBoolConverter x:Key="InvertBool" />
         <local:TraderImageConverter x:Key="TraderImage" />
         <local:InitialConverter x:Key="Initial" />
         <local:ItemIconConverter x:Key="ItemIcon" />
+        <local:HasContentConverter x:Key="HasContent" />
+        <local:MinWidthConverter x:Key="MinWidth" />
 
         <!-- small item icon in front of an objective; hidden when the objective has no item -->
         <Style x:Key="ObjectiveIcon" TargetType="Image">

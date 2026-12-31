@@ -86,3 +86,24 @@ public sealed class InvertBoolConverter : IValueConverter
 
     public object ConvertBack(object value, Type targetType, object? parameter, CultureInfo culture) => value is false;
 }
+
+/// <summary>Hides a section with nothing in it: 0, false, "" or null → collapsed.</summary>
+public sealed class HasContentConverter : IValueConverter
+{
+    public object Convert(object value, Type targetType, object? parameter, CultureInfo culture) =>
+        value is null or 0 or false or "" ? Visibility.Collapsed : Visibility.Visible;
+
+    public object ConvertBack(object value, Type targetType, object? parameter, CultureInfo culture) =>
+        throw new NotSupportedException();
+}
+
+/// <summary>Shows a column only while the list is at least this wide (parameter, in DIPs).</summary>
+public sealed class MinWidthConverter : IValueConverter
+{
+    public object Convert(object value, Type targetType, object? parameter, CultureInfo culture) =>
+        value is double width && width >= double.Parse((string)parameter!, CultureInfo.InvariantCulture)
+            ? Visibility.Visible : Visibility.Collapsed;
+
+    public object ConvertBack(object value, Type targetType, object? parameter, CultureInfo culture) =>
+        throw new NotSupportedException();
+}

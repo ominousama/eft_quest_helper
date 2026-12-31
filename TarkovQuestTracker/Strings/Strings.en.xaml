@@ -31,6 +31,20 @@
     <!-- search -->
     <sys:String x:Key="s.search.tip">Search in English or Turkish: punisher 3, cezalandırıcı...</sys:String>
     <sys:String x:Key="s.questCount">quests</sys:String>
+    <sys:String x:Key="s.q.sub">Your progress with every trader, and what each quest pays</sys:String>
+    <sys:String x:Key="s.q.hint">Search quests: punisher 3, collector...</sys:String>
+    <sys:String x:Key="s.q.done">COMPLETED</sys:String>
+    <sys:String x:Key="s.q.av">AVAILABLE</sys:String>
+    <sys:String x:Key="s.q.ac">ACTIVE</sys:String>
+    <sys:String x:Key="s.q.ka">KAPPA</sys:String>
+    <sys:String x:Key="s.q.tip">Click to list these quests, click again for all</sys:String>
+    <sys:String x:Key="s.q.q">QUEST</sys:String>
+    <sys:String x:Key="s.q.lv">LEVEL</sys:String>
+    <sys:String x:Key="s.q.rep">REP</sys:String>
+    <sys:String x:Key="s.q.xp">XP</sys:String>
+    <sys:String x:Key="s.q.mo">MONEY</sys:String>
+    <sys:String x:Key="s.q.st">STATUS</sys:String>
+    <sys:String x:Key="s.q.none">No quest matches these filters.</sys:String>
 
     <!-- planner -->
     <sys:String x:Key="s.planner.ask">Which quest do you want to do?</sys:String>
