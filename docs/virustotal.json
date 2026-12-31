@@ -1,22 +1,22 @@
 {
-  "version": "v0.17.0",
-  "scannedAt": "2026-12-31T11:57:41Z",
+  "version": "v0.18.0",
+  "scannedAt": "2026-12-31T21:46:15Z",
   "files": [
     {
-      "name": "TarkovQuestTracker-v0.17.0-win-x64.zip",
-      "sha256": "959424224f730f030120c95ddb49d5f18591d5d5af050470566925ba9230dc55",
+      "name": "TarkovQuestTracker.exe",
+      "sha256": "8a00d7487f990f178501718b38959db5a7b1c9d8acb689087679d60a3913d5d8",
       "malicious": 0,
       "suspicious": 0,
-      "engines": 65,
-      "url": "https://www.virustotal.com/gui/file/959424224f730f030120c95ddb49d5f18591d5d5af050470566925ba9230dc55"
+      "engines": 68,
+      "url": "https://www.virustotal.com/gui/file/8a00d7487f990f178501718b38959db5a7b1c9d8acb689087679d60a3913d5d8"
     },
     {
-      "name": "TarkovQuestTracker.exe",
-      "sha256": "622f6e9fda377b64f2dd4bd4954ca76cb8a9cb3d0ef8383b01f338c63444b5b5",
+      "name": "TarkovQuestTracker-v0.18.0-win-x64.zip",
+      "sha256": "833447dbfe6ab980a8ebd370883527f2bd12833d873d53d8b6fa09d964e75eb2",
       "malicious": 0,
       "suspicious": 0,
-      "engines": 67,
-      "url": "https://www.virustotal.com/gui/file/622f6e9fda377b64f2dd4bd4954ca76cb8a9cb3d0ef8383b01f338c63444b5b5"
+      "engines": 64,
+      "url": "https://www.virustotal.com/gui/file/833447dbfe6ab980a8ebd370883527f2bd12833d873d53d8b6fa09d964e75eb2"
     }
   ]
 }
