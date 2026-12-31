@@ -17,7 +17,7 @@ public sealed partial class MainViewModel
     int _btrRouteIndex;
 
     /// <summary>data/btr.json, by the map names the quests use.</summary>
-    public IReadOnlyDictionary<string, BtrMap> BtrData => _btrMaps ??= BtrRepository.Load(_dataDir);
+    public IReadOnlyDictionary<string, BtrMap> BtrData => _btrMaps ??= BtrRepository.Load(_questDir);
 
     /// <summary>The raid's BTR; null out of a raid or on a map without one.</summary>
     public BtrTracker? Btr => _btr;

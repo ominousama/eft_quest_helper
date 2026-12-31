@@ -1,0 +1,31 @@
+﻿{
+ "id": "lay-the-cable",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Interchange'te Customs transit noktasındaki Ural kamyonunun yanındaki masalara herhangi bir enerji eşyası (energy element) sakla",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Interchange'te ULTRA AVM'nin güneyindeki UNTAR kampının depo alanına herhangi bir enerji eşyası (energy element) sakla",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "Customs'ta UN Checkpoint extract'ına herhangi bir enerji eşyası (energy element) sakla",
+   "details": []
+  },
+  {
+   "id": "o4",
+   "text": "Customs'ta yeni benzinliğin üstündeki UNTAR gözlem noktasının kulübesine herhangi bir enerji eşyası (energy element) sakla",
+   "details": []
+  },
+  {
+   "id": "o5",
+   "text": "UNTAR görevlilerine saldırma",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde hiçbir UNTAR askerine saldırmadan Interchange ve Customs'taki belirtilen yerlere toplam 4 enerji eşyası (energy element) saklaman gerekir. UNTAR askerlerine saldırırsan görev başarısız olur ve otomatik olarak yeniden başlar."
+}

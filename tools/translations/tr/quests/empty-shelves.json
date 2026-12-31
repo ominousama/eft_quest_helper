@@ -1,0 +1,11 @@
+﻿{
+ "id": "empty-shelves",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Raidde bulunmuş herhangi 10 ilaç eşyası teslim et",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde Therapist'e raidde bulunmuş herhangi 10 ilaç ya da tıbbi malzeme teslim etmen gerekir. Stimulant'lar kabul edilmez."
+}

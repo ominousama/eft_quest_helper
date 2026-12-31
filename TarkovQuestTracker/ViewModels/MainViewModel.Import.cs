@@ -104,7 +104,7 @@ public sealed partial class MainViewModel
 
     RaidDetector CreateDetector()
     {
-        var detector = new RaidDetector(() => _extracts ??= ExtractMatcher.Load(_dataDir));
+        var detector = new RaidDetector(() => _extracts ??= ExtractMatcher.Load(_questDir));
         detector.Sighted += OnRaidSighted;
         detector.Glimpsed += () => OverlayPeek?.Invoke();
         return detector;

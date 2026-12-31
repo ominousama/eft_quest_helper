@@ -15,6 +15,8 @@ public sealed class Quest
     public string? EventName { get; set; }
     /// <summary>Events only: false when the wiki marks the event as historical (no longer doable).</summary>
     public bool? EventActive { get; set; }
+    /// <summary>"Season 2: UNTAR Control": only seasonal PvP characters get the quest; null for every other quest.</summary>
+    public string? Season { get; set; }
     public List<string> Map { get; set; } = [];
     public int? MinLevel { get; set; }
     public string? TraderLoyalty { get; set; }
@@ -53,6 +55,8 @@ public sealed class Quest
 
     [JsonIgnore] public bool IsKappa => KappaRequired == true;
     [JsonIgnore] public bool IsPastEvent => Category == "event" && EventActive == false;
+    /// <summary>"Season 2" of <see cref="Season"/>, empty for quests outside the seasonal mode.</summary>
+    [JsonIgnore] public string SeasonLabel => Season?.Split(':')[0].Trim() ?? "";
     [JsonIgnore] public string MapText => Map.Count == 0 ? "-" : string.Join(", ", Map);
     [JsonIgnore] public string LevelText => MinLevel is > 1 ? $"Lv {MinLevel}" : "";
     /// <summary>"LL2" (trader loyalty level the quest needs, from the wiki), empty when unknown.</summary>

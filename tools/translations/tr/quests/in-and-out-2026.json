@@ -1,0 +1,20 @@
+﻿{
+ "id": "in-and-out-2026",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Reserve'de PSP Warehouse'ların arasındaki dolaplara bir RB-PSP1 key ya da RB-PSP2 key sakla",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Reserve'de PSV2 Warehouse yakınındaki sarı forklifte bir RB-PSV1 key ya da RB-PSV2 key sakla",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "Reserve'de hayatta kal ve Exit to Woods üzerinden extract et",
+   "details": []
+  }
+ ]
+}

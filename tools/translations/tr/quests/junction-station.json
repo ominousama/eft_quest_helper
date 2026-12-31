@@ -1,0 +1,16 @@
+﻿{
+ "id": "junction-station",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Eşyayı raidde bul: NODE-3 logistics hub invoices",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Bulunan eşyaları teslim et",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde tesisin bodrumunda, araştırma tesisine inen merdivenlerin yanındaki lokomotifte çıkan bir belgeyi bulman gerekir. Birden fazla çıkma noktası vardır."
+}

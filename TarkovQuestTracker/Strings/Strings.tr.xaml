@@ -247,6 +247,7 @@
     <sys:String x:Key="s.wiki.desc">Yukarıdaki 4 scripti sırayla çalıştırır (Python 3 gerekir), bitince yeni veriyi yükler. İlerlemen silinmez.</sys:String>
     <sys:String x:Key="s.wiki.unavailable">Scriptler bulunamadı: bu buton sadece uygulama proje klasöründen (tools/scraper ile birlikte) çalışırken kullanılabilir.</sys:String>
     <sys:String x:Key="t.wikiUpdated">Wiki'den güncellendi, veri yeniden yüklendi ({0} dosya kopyalandı).</sys:String>
+    <sys:String x:Key="t.questsUpdated">Yeni görev verisi indirildi, görevler güncel.</sys:String>
     <sys:String x:Key="t.wikiFailed">Wiki güncellemesi başarısız oldu - Ayarlar'daki çıktıya bak.</sys:String>
     <sys:String x:Key="t.wikiCancelled">Wiki güncellemesi durduruldu.</sys:String>
     <!-- shortcuts -->

@@ -247,6 +247,7 @@
     <sys:String x:Key="s.wiki.desc">Runs the 4 scripts above in order (needs Python 3) and loads the new data when done. Your progress is kept.</sys:String>
     <sys:String x:Key="s.wiki.unavailable">Scripts not found: this button only works when the app runs from the project folder (with tools/scraper).</sys:String>
     <sys:String x:Key="t.wikiUpdated">Updated from the wiki, data reloaded ({0} files copied).</sys:String>
+    <sys:String x:Key="t.questsUpdated">New quest data was downloaded, the quests are up to date.</sys:String>
     <sys:String x:Key="t.wikiFailed">Wiki update failed - see the output in Settings.</sys:String>
     <sys:String x:Key="t.wikiCancelled">Wiki update stopped.</sys:String>
     <!-- shortcuts -->

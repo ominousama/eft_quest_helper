@@ -1,0 +1,10 @@
+﻿{
+ "id": "stolen-presents",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "GunGame modunda yakın dövüş silahlarıyla 3 düşman öldür",
+   "details": []
+  }
+ ]
+}

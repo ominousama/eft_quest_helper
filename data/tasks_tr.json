@@ -3319,6 +3319,31 @@
     "id": "o44",
     "text": "Raidde bulunmuş eşyayı teslim et: WZ Wallet",
     "details": []
+   },
+   {
+    "id": "o45",
+    "text": "Raidde bulunmuş eşyayı teslim et: Grenade girl poster",
+    "details": []
+   },
+   {
+    "id": "o46",
+    "text": "Raidde bulunmuş eşyayı teslim et: Killa fangirl poster",
+    "details": []
+   },
+   {
+    "id": "o47",
+    "text": "Raidde bulunmuş eşyayı teslim et: Unusual leather rig poster",
+    "details": []
+   },
+   {
+    "id": "o48",
+    "text": "Raidde bulunmuş eşyayı teslim et: Valkyrie poster",
+    "details": []
+   },
+   {
+    "id": "o49",
+    "text": "Raidde bulunmuş eşyayı teslim et: Vvedenskaya poster",
+    "details": []
    }
   ],
   "notes": "* 1.1.0.0 yamasından önce bu görev The Kappa Path başarımını veriyordu.\n\n* Aşağıdaki bilmeceden bulunan video klipler, daha sonra Battlestate Games'in çektiği ve YouTube'da ücretsiz izlenebilen \"Raid\" filminde yer aldı.\n\n===Bilmece===\n19 Nisan 2019'a kadar bu görevin adı \"A049 C026 0101PD\" idi. Diyalog ve ödül metninde gizlenmiş bir bilmece vardı.\n\n=====Eski açıklama=====\n417420696e7465726368616e676520776520776572652061742062617 \n368207a797877767574737271706f6e6d6c6b6a6968676665646362612 \n07072797a317574733871356f6e6d6c6b6a336867666534633261 \n\n\n36742074683120316e61206f6620387420366c6c2c20326f75206d7573 \n742035386c6c207468312035386c6c3620616e64205572416743652044 \n45726f5252694d\n\n=====Eski ödül metni=====\n=EjNyQzY2MzMjZjM3kjNyIjY2YjM - 3 \n==Qdy5yaqBybx1G \n31IqhWZ4lGI1hnagwSdytmagYXZgUnZxhXagEH \n31IklHI2JWdph2al9GIiFXdsVHagUmagU3cxJmZg \n31IWc5NXdmlGIxBSa5BSdoVHeqpgZpNGdgQ3Y \n31gMnZvlWZnBybgI2dgQnezdmZpNWbgInY3RHI \n316p3drBSaj1GIscmYvt2ZgYHa3tGI1J2d692cyBiZ \n31zhGdvpgcyVWdnBSZiBichJGIsgXeupGIypnYlB \n31yciBSZiVmcjpncgEXeoJWdmBiZjJ3ZmBCbh5m \n31egomY1pgC0tGe1BCazFGZ3dXa4xGIjBHboBS \n31dkByZ0FnYqNGI0dXaKAiZlJ3b6hWYgcmZlZ3cg \n31IXdnByciBiYqdGIoJGbgcWd0hmYl9GIyFmdzNnT - 2 \n==AdpBiZvBCd19GI \nmxWZzJXdvlHIlRXY09mcgwCbsV2dgMXYgI \nXZi1WduBiblRHI09mcgMXag4WZlRncphGd - 1 \nrebmun eslaf si neetriht taht si hturt dnoces ,6 dna 4 fo mus eht ees \nuoy esab eht ta ,si hturt tsriF\n\n====Görev açıklamasının çözümü====\nBilmecenin çözümü görev açıklamasıyla başlar: hex kodlu metnin ilk paragrafı At interchange we were at bash zyxwvutsrqponmlkjihgfedcba pryz1uts8q5onmlkj3hgfe4c2a, ikincisi 6t th1 1na of 8t 6ll, 2ou must 58ll th1 58ll6 and UrAgCe DEroRRiM metnine denk gelir. Ortaya çıkan ilk paragraf Atbash ile şifrelenmiş bir metin olduğunu gösterir; zyxwvutsrqponmlkjihgfedcba pryz1uts8q5onmlkj3hgfe4c2a metni abcdefghijklmnopqrstuvwxyz kiba1fgh8j5lmnopq3stuv4x2z'ye denk gelir, yani açık bir yerine koyma düzeni. Bu yerine koyma düzenini kullanarak görev açıklamasındaki ikinci paragrafı 6t the end of it 6ll, you must kill the kill6 olarak çevirebiliriz; bu ipucu, UrAgCe ve DEroRRiM metinleriyle birlikte ileride işe yarayacak.\n\n====Görev ödül metninin çözümü====\nGörev ödül metnine uygulanacak ilk işlem, ister DEroRRiM metninden (aynalanınca MiRRorED) ister metnin yapısından, açık görünüyor: bütün metin bloğunu basitçe aynalamak. Aynalamadan sonra First truth is, at the base you see the sum of 4 and 6, second truth is that thirteen is false number paragrafı ortaya çıkar; bu da bundan sonraki bütün bulgularda 13 sayısının atılması gerektiğini ve tabanın insanların kullandığı 10 yerine 64 olacağını anlatır. Böylece kullanılmış metni çıkarıp, 13 sayısını silip metni Base64'ten çözünce şu metni görürüz: thirteen is rot ten number as well, rotate yourself out of it; bu da rot13 şifresinin kullanıldığını gösterir. Kullandığımız metni bir kez daha çıkarıp rot13 çözünce şu satırları görürüz: Affine brought you two of the first numbers ile birlikte vjg pwodgt qh uycp ykvjjqnfu hkxg ve how many steps should emperor of rome walk, one or three ile birlikte bgufs efbmjoh xjui txbot, zpv xjmm gjoe zpvstfmg jo b trvbsf pg gpvs / wkhuh lv d vshfldo sodfh wr uhyhdo brxuvhoi lq d vkdsh ri wxeh, wkh vkruw zdb wx.eh; bunlar sırasıyla Affine ve Caesar şifrelerini gösterir. Affine ile şifrelenmiş metni a = 1; b = 2 değerleriyle çözünce the number of swan withholds five elde edilir; Caesar ile şifrelenmiş metinleri sırasıyla 1 ve 3 kaydırmayla çözünce after dealing with swans, you will find yourself in a square of four / there is a special place to reveal yourself in a shape of tube, the short way tu.be elde edilir; iki ipucu da ileride işe yarar.\n\n====Hepsini birleştirmek====\nDevam etmek için görev ödül metninin kalanıyla başlıyoruz: 266b2269726c336c4261, şimdilik çözmememiz gereken hex kodlu bir metin. the number of swan withholds five ipucu, 2'nin (kuğuya benzeyen bir rakam) 5 ile değiştirilmesi gerektiğini gösterir; bunu hex metnimizde yapıp sonunda square of four ipucunun gösterdiği şekilde çözünce VkUiul3lEa elde edilir. Elde edilen metne dikkatle bakınca içinde killa kelimesinin olduğunu görürüz; 6t the end of it 6ll, you must kill the kill6 ipucu bunu metinden çıkarmamızı söyler. Bunu yapınca sonunda VUu3E metni ortaya çıkar; bu metin daha önce elde edilen UrAgCe metninin sonuna eklenip there is a special place to reveal yourself in a shape of tube, the short way tu.be ipucunun gösterdiği gibi bir YouTube kısa linkine eklenince bir YouTube videosu açılır.\n\n====Pastebin====\nİlk YouTube videosu bulunduktan yaklaşık bir hafta sonra video açıklamasında bir Pastebin linki ortaya çıktı. Çözüm sürecini anlatmayı kolaylaştırmak için belgeyi her paragraf için bir tane olmak üzere 4 bölüme ayıracağız ve süreçteki 1. adımı gösterdiği için sonuncusundan başlayacağız.\n\n=====4. paragraf=====\nParagraf Base64 kodlu, ama çözmeden önce + karakterleri arasında kalan bütün karakterlerin silinmesi ve içeriklerinin bir kenara ayrılıp 524f543437 metninin oluşturulması gerekir; bu da onaltılık sistemde ROT47'ye denk gelir. Garip karakterler silinince File119111====T10p2 ...Be advised, we've got... (transmission interrupted)====end of file metni ortaya çıkar. \"Dosya numarasını\" not alabiliriz; gerisi süs metni.\n\n=====3. paragraf=====\nÖnceki ROT47 ipucunu kullanarak bu paragrafı çözebiliriz: Base64 çözümünden sonra ROT47 çözümü uygulamak gereken içeriği verir, ama biraz bozuk halde. Bu bozukluğu gidermek için orijinal metindeki her 22. karakterin (hepsi 0) silinmesi gerekir; böylece File108070107==== T10p1 Overseer, this is team 8 unit 13 Foreman callsign. We got ambushed, requesting backup.... ====end of file ortaya çıkar. Önceki paragraf gibi, dosya numarası dışındaki bütün metni yok sayabiliriz.\n\n=====2. paragraf=====\nBu paragrafı ters çevirince m1560red})>/|:\\ metninin (aslında t3bahpl4{()}der0651m) aykırı olduğunu ve ileride ipucu olacağını görürüz, bu yüzden onu çıkarabiliriz. Paragrafın kalanı (hâlâ ters haliyle) basitçe Base64'ten çözülünce File086078121==== OVRp2 ...Possible locals ambush. ====end of file bulunur. Önceki paragraflardaki gibi dosya numarasını tut, gerisini yok say.\n\n=====1. paragraf=====\nÖnceki paragraflardaki gibi basit bir Base64 çözümüyle başlıyoruz. Şimdi m1560red})>/|:\\ ipucunu alıp önemli sayıları yok sayarak yerine koyma alfabesi olarak kullanabiliriz; bu da File082056117==== OVRp1 team 10, recon detail, moving to polikhim 1-12. backup call from team 8, unknown detail.... ====end of file metnini verir; yine dosya numarası dışında yok sayılabilir.\n\n====Final====\nBütün dosya numaraları birleştirilince 082056117086078121108070107119111 elde edilir. Karakterleri gruplayıp karşılık gelen ASCII karakterlerini alınca son YouTube videosuna götüren R8uVNylFkwo elde edilir. Videonun açıklamasında birkaç oyun anahtarı vardı.",
@@ -8252,7 +8277,7 @@
  },
  {
   "id": "make-amends",
-  "name": null,
+  "name": "Düzeltmek",
   "objectives": [
    {
     "id": "o1",
@@ -8279,7 +8304,8 @@
   "guide": "Zryachiy'yi öldürürsen bu görev başarısız olur ve ona erişimini kaybedersin.\n\nV3 flash drive'ın Lighthouse'taki siyah (güneydeki) dağ evinde birden çok çıkma noktası var. Aldıktan sonra vericiyi Hideout'taki 2. seviye Intelligence Center'da yeniden programlaman gerekir. Bütün süreç boyunca elektrik gerekir, yoksa işlem yarıda kesilir. Programlama bitince verici tamamen çalışır hale gelir ve deniz feneri yarımadasına giden köprüyü koruyan Claymore'ları ve Zryachiy'yi atlatmak için kullanılabilir; böylece deniz feneri binasını ziyaret edip Lightkeeper'la tanışabilirsin.\n\nNot: Lobide kurulan grubundaki herkesin kodlanmış vericisi yoksa verici \"blocked\" (engelli) durumda olur ve köprüden geçilemez.\n\n▸ Birinci katta birinci/ikinci nokta\n\n▸ Bodrumda üçüncü nokta\n\n▸ Tenis kortunda dördüncü nokta",
   "sources": {
    "objectives": "manual",
-   "guide": "manual"
+   "guide": "manual",
+   "name": "tarkov.dev"
   }
  },
  {
@@ -8328,11 +8354,6 @@
    {
     "id": "o5",
     "text": "Interchange'te TOP BRAND mağazasını bul",
-    "details": []
-   },
-   {
-    "id": "o6",
-    "text": "Haritadan sağ çık (Survive and extract)",
     "details": []
    }
   ],
@@ -9839,6 +9860,43 @@
   }
  },
  {
+  "id": "no-one-walks-away-from-this-business",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Customs'ta Trailer Park extract'ını MS2000 Marker ile işaretle",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Shoreline'da Road to Customs extract'ını MS2000 Marker ile işaretle",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "GPS ile işaretlenmiş Ragman'in çantasını bul ve al",
+    "details": []
+   },
+   {
+    "id": "o4",
+    "text": "Çantayı teslim et",
+    "details": []
+   },
+   {
+    "id": "o5",
+    "text": "Shoreline'da 10 Scav öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "▸ Customs hedefi\n\"Trailer Park\" extract'ını MS2000 Marker ile işaretle.\n\n▸ Shoreline hedefleri\n\"UN Checkpoint\" extract'ını MS2000 Marker ile işaretle.\n\nKilitli kulübeden Ragman'in mallarının olduğu çantayı al. İçeri girmek için Cottage back door key gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
   "id": "new-beginning-prestige-1",
   "name": "New Beginning",
   "objectives": [
@@ -11202,31 +11260,16 @@
    },
    {
     "id": "o4",
-    "text": "Woods'ta yakın dövüş silahlarıyla 10 Scav öldür",
-    "details": []
-   },
-   {
-    "id": "o5",
     "text": "Shoreline'da yakın dövüş silahlarıyla 10 Scav öldür",
     "details": []
    },
    {
-    "id": "o6",
-    "text": "Interchange'te yakın dövüş silahlarıyla 10 Scav öldür",
-    "details": []
-   },
-   {
-    "id": "o7",
-    "text": "Customs'ta yakın dövüş silahlarıyla 10 Scav öldür",
-    "details": []
-   },
-   {
-    "id": "o8",
+    "id": "o5",
     "text": "Reserve'de yakın dövüş silahlarıyla 10 Scav öldür",
     "details": []
    },
    {
-    "id": "o9",
+    "id": "o6",
     "text": "Ground Zero'da yakın dövüş silahlarıyla 10 Scav öldür",
     "details": []
    }
@@ -15094,17 +15137,17 @@
     "details": []
    },
    {
-    "id": "o56",
-    "text": "Woods'ta Friendship Bridge (Co-Op) üzerinden extract et",
+    "id": "o87",
+    "text": "Interchange'te tek raidde 5 PMC öldür",
     "details": []
    },
    {
-    "id": "o57",
-    "text": "Reserve'de Scav Lands (Co-Op) üzerinden extract et",
+    "id": "o88",
+    "text": "Shoreline'da tek raidde 5 PMC öldür",
     "details": []
    },
    {
-    "id": "o58",
+    "id": "o89",
     "text": "BTR Driver ile 0.4 itibara ulaş",
     "details": []
    },
@@ -15774,6 +15817,14 @@
   "guide": "▸ Ground Zero'dan kaç\nEğitim raidini \"Skyside\" iş merkezinin arkasındaki \"Klimov Street\" extract noktasından çıkarak bitir. Eğitim boyunca kontroller ve oyun mekanikleri hakkında pek çok ipucu gösterilir, ancak raidi bitirmek için hiçbirini uygulaman gerekmez.\n\n▸ Therapist ile konuş\nMenüdeki trader ekranından Therapist'i ziyaret et ve diyalog seçeneği çıktığında 250.000 Ruble teslim et.\nÖdül: Streets of Tarkov harita seçiminde açılır.\n\n▸ Ragman – Interchange\nInterchange'den \"Survived\" ya da \"Run-Through\" durumuyla extract et veya haritaya 3 kez gir.\nÖdül: Skier trader olarak açılır, Customs harita seçiminde açılır.\n\n▸ Skier – Customs\nCustoms'tan \"Survived\" ya da \"Run-Through\" durumuyla extract et veya haritaya 3 kez gir.\nÖdül: Mechanic trader olarak açılır, Factory harita seçiminde açılır.\n\n▸ Mechanic – Factory\nFactory'den \"Survived\" ya da \"Run-Through\" durumuyla extract et veya haritaya 3 kez gir.\nÖdül: Prapor trader olarak açılır, Woods harita seçiminde açılır.\n\n▸ Skier – Woods\nWoods'ta herhangi 3 hedefi öldür ve \"Survived\" ya da \"Run-Through\" durumuyla extract et veya haritaya 3 kez gir. Öldürmelerin \"hayatta kal\" hedefiyle aynı raidde olması gerekmez.\nÖdül: Peacekeeper trader olarak açılır, Shoreline harita seçiminde açılır.\n\n▸ Terminal\nSonraki birkaç hedef için Shoreline'ın güneydoğu köşesine git ve Terminal'in önündeki gözetleme kulesindeki interkomu kullan.\nTerminal duvarına fazla yaklaşma; oradaki muhafızlar herkese ateş açar. Onları öldürmeye çalışma, ölümcül bir isabetle karşılık verirler. Uzaklaşman söylendikten sonra interkomu tekrar tekrar kullanmak da muhafızlar tarafından vurulmana yol açar.\n\n▸ Prapor – Reserve\nShoreline'dan \"Survived\" ya da \"Run-Through\" durumuyla extract et veya haritaya 3 kez gir. Ardından menüdeki trader ekranından Prapor'u ziyaret et ve diyalog seçeneği çıktığında 5 künye teslim et. Künyeler ölü PMC'lerden alınabilir (senin öldürmüş olman gerekmez).\nÖdül: Reserve harita seçiminde açılır.\n\n▸ Mechanic – Lighthouse\nMenüdeki trader ekranından Mechanic'i ziyaret et ve diyalog seçeneği çıktığında 8.000 Dolar teslim et. Dolar, Peacekeeper'dan Ruble ile satın alınabilir.\nÖdül: Lighthouse harita seçiminde açılır.\n\n▸ Gizli TerraGroup tesisi: The Lab\nThe Lab'e girmek için şu iki geçişten biri kullanılmalı:\n• Streets of Tarkov → The Lab: Kozmonot duvar resmi olan Klimova 16A binasının önündeki yeraltı girişi. TerraGroup Labs access keycard gerekir. Geçişler raid başladıktan 1 dakika sonra kullanılabilir.\n• Factory → The Lab: Yeraltındaki su basmış bölgeye bağlanan kanalizasyon tünelinde. TerraGroup Labs access keycard gerekir. Geçişler raid başladıktan 1 dakika sonra kullanılabilir.\n\n▸ Üst yönetim ofislerini ara\nİkinci kattaki laboratuvar müdürü ofisi (O21).\n\n▸ Sunucu odasını ara\nBirinci katta, hangarın yanında.\n\n▸ Kanalizasyondan kaçış yolunu bul\nBodrumdaki \"Sewage Conduit\" extract noktasında. Bu hedef için extract'in aktif edilmesi ya da raidden sağ çıkman gerekmez.\n\nÖdüller:\n• The Lab harita seçiminde açılır\n• Pathfinder başarımı açılır"
  },
  {
+  "id": "for-the-good-of-the-chosen",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
   "id": "a-key-to-salvation",
   "name": null,
   "objectives": [],
@@ -15804,6 +15855,32 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "a-package-for-good-people",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "SilencerCo Hybrid 46 susturucu, Walther MRS reflex nişangah ve siyah Magpul RVG foregrip takılı bir HK G36 topla ve teslim et",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Herhangi bir UNTAR kaskı teslim et",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Herhangi bir UNTAR vücut zırhı teslim et",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
  },
  {
   "id": "a-simple-task-in-a-difficult-place",
@@ -16044,6 +16121,14 @@
   "sources": {}
  },
  {
+  "id": "break-the-chain",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
   "id": "break-through",
   "name": null,
   "objectives": [],
@@ -16092,6 +16177,14 @@
   "sources": {}
  },
  {
+  "id": "cast-the-net",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
   "id": "casus-belli",
   "name": null,
   "objectives": [],
@@ -16124,12 +16217,28 @@
   "sources": {}
  },
  {
-  "id": "cheer-up",
+  "id": "cheer-up-2024",
   "name": null,
   "objectives": [],
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "cheer-up-2026",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Christmas Tree seviye 1",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
  },
  {
   "id": "chilly",
@@ -16148,12 +16257,53 @@
   "sources": {}
  },
  {
-  "id": "christmas-dinner",
+  "id": "christmas-dinner-2024",
   "name": null,
   "objectives": [],
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "christmas-dinner-2026",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Raidde bulunmuş eşyaları teslim et: 5 Salty Dog beef sausage (sezon modunda 2)",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Raidde bulunmuş eşyaları teslim et: 5 Can of green peas (sezon modunda 2)",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Raidde bulunmuş eşyaları teslim et: 5 Jar of DevilDog mayo (sezon modunda 1)",
+    "details": []
+   },
+   {
+    "id": "o4",
+    "text": "Raidde bulunmuş eşyaları teslim et: 1 Bottle of Tarkovskaya vodka (sezon modunda 1)",
+    "details": []
+   },
+   {
+    "id": "o5",
+    "text": "Raidde bulunmuş eşyaları teslim et: 1 Bottle of Dan Jackiel whiskey (sezon modunda 1)",
+    "details": []
+   },
+   {
+    "id": "o6",
+    "text": "Raidde bulunmuş eşyaları teslim et: 3 Jar of pickles (sezon modunda 1)",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
  },
  {
   "id": "christmas-time-finale",
@@ -16300,6 +16450,14 @@
   "sources": {}
  },
  {
+  "id": "consequences-of-our-decisions",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
   "id": "conservation-area",
   "name": null,
   "objectives": [],
@@ -16372,6 +16530,23 @@
   "sources": {}
  },
  {
+  "id": "decapitate-the-hydra",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Herhangi 3 boss'u bul ve etkisiz hale getir",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde herhangi 3 boss öldürmen gerekir; Santa Claus sayılmaz.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
   "id": "decryption-hurdles-part-1",
   "name": null,
   "objectives": [],
@@ -16389,6 +16564,22 @@
  },
  {
   "id": "decryption-hurdles-part-3",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "desperate-assault",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "digital-puzzle",
   "name": null,
   "objectives": [],
   "notes": null,
@@ -16522,6 +16713,23 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "empty-shelves",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Raidde bulunmuş herhangi 10 ilaç eşyası teslim et",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde Therapist'e raidde bulunmuş herhangi 10 ilaç ya da tıbbi malzeme teslim etmen gerekir. Stimulant'lar kabul edilmez.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
  },
  {
   "id": "enough-drinks-for-that-one",
@@ -16668,6 +16876,14 @@
   "sources": {}
  },
  {
+  "id": "final-stretch",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
   "id": "find-the-source",
   "name": null,
   "objectives": [],
@@ -16709,6 +16925,14 @@
  },
  {
   "id": "fog-of-war",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "forbidden-knowledge",
   "name": null,
   "objectives": [],
   "notes": null,
@@ -16820,6 +17044,52 @@
   "sources": {}
  },
  {
+  "id": "full-disclosure",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav silahı bul",
+    "details": [
+     "Silahları teslim et"
+    ]
+   },
+   {
+    "id": "o2",
+    "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav vücut zırhı bul",
+    "details": [
+     "Vücut zırhlarını teslim et"
+    ]
+   },
+   {
+    "id": "o3",
+    "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav sırt çantası bul",
+    "details": [
+     "Sırt çantalarını teslim et"
+    ]
+   },
+   {
+    "id": "o4",
+    "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav chest rig ya da plate carrier bul",
+    "details": [
+     "Chest rig ya da plate carrier'ları teslim et"
+    ]
+   },
+   {
+    "id": "o5",
+    "text": "Raidde 10 yüz maskesi bul",
+    "details": [
+     "Yüz maskelerini teslim et"
+    ]
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
+ },
+ {
   "id": "game-review-part-1",
   "name": null,
   "objectives": [],
@@ -16858,6 +17128,52 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "gift-list",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "GunGame modunda nişancı tüfekleriyle (marksman rifle) 15 düşman öldür",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "GunGame modunda makineli tüfeklerle 15 düşman öldür",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "GunGame modunda taarruz tüfekleriyle (assault rifle) 15 düşman öldür",
+    "details": []
+   },
+   {
+    "id": "o4",
+    "text": "GunGame modunda taarruz karabinalarıyla (assault carbine) 15 düşman öldür",
+    "details": []
+   },
+   {
+    "id": "o5",
+    "text": "GunGame modunda SMG'lerle 15 düşman öldür",
+    "details": []
+   },
+   {
+    "id": "o6",
+    "text": "GunGame modunda tabancalarla 15 düşman öldür",
+    "details": []
+   },
+   {
+    "id": "o7",
+    "text": "GunGame modunda pompalı tüfeklerle 15 düşman öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
  },
  {
   "id": "global-threat",
@@ -17382,6 +17698,27 @@
   }
  },
  {
+  "id": "headliner",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "GunGame modunda kafadan vuruşla 75 düşman öldür",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "GunGame modunda 150 düşman öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
+ },
+ {
   "id": "healer",
   "name": null,
   "objectives": [],
@@ -17430,12 +17767,36 @@
   "sources": {}
  },
  {
-  "id": "holiday-beyond-the-means",
+  "id": "historical-prospects",
   "name": null,
   "objectives": [],
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "holiday-beyond-the-means-2024",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "holiday-beyond-the-means-2026",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Ded Moroz ya da Santa kıyafetiyle (şapka ve sakal) 10 PMC öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
  },
  {
   "id": "home-comfort",
@@ -17470,12 +17831,44 @@
   "sources": {}
  },
  {
-  "id": "illegal-logging",
+  "id": "illegal-logging-2024",
   "name": null,
   "objectives": [],
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "illegal-logging-2026",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Woods'ta 22:00 - 10:00 arasında ormanlık alanda 5 Scav öldür",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Shoreline'da 22:00 - 10:00 arasında ormanlık alanda 5 Scav öldür",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Lighthouse'ta 22:00 - 10:00 arasında ormanlık alanda 5 Scav öldür",
+    "details": []
+   },
+   {
+    "id": "o4",
+    "text": "Customs'ta 22:00 - 10:00 arasında ormanlık alanda 5 Scav öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Ağaçlarla kaplı tüm alanlar öldürmeler için sayılır.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
  },
  {
   "id": "illusion-of-mercy",
@@ -17502,7 +17895,41 @@
   "sources": {}
  },
  {
-  "id": "in-and-out",
+  "id": "in-and-out-2024",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "in-and-out-2026",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Reserve'de PSP Warehouse'ların arasındaki dolaplara bir RB-PSP1 key ya da RB-PSP2 key sakla",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Reserve'de PSV2 Warehouse yakınındaki sarı forklifte bir RB-PSV1 key ya da RB-PSV2 key sakla",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Reserve'de hayatta kal ve Exit to Woods üzerinden extract et",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
+ },
+ {
+  "id": "in-the-name-of-humanity",
   "name": null,
   "objectives": [],
   "notes": null,
@@ -17532,6 +17959,28 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "junction-station",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Eşyayı raidde bul: NODE-3 logistics hub invoices",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Bulunan eşyaları teslim et",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde tesisin bodrumunda, araştırma tesisine inen merdivenlerin yanındaki lokomotifte çıkan bir belgeyi bulman gerekir. Birden fazla çıkma noktası vardır.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
  },
  {
   "id": "kaleidoscope",
@@ -17590,6 +18039,14 @@
   "sources": {}
  },
  {
+  "id": "key-to-understanding",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
   "id": "khorovod",
   "name": null,
   "objectives": [],
@@ -17615,6 +18072,14 @@
  },
  {
   "id": "knivesout-part-3",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "know-your-enemy",
   "name": null,
   "objectives": [],
   "notes": null,
@@ -17652,6 +18117,43 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "lay-the-cable",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Interchange'te Customs transit noktasındaki Ural kamyonunun yanındaki masalara herhangi bir enerji eşyası (energy element) sakla",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Interchange'te ULTRA AVM'nin güneyindeki UNTAR kampının depo alanına herhangi bir enerji eşyası (energy element) sakla",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Customs'ta UN Checkpoint extract'ına herhangi bir enerji eşyası (energy element) sakla",
+    "details": []
+   },
+   {
+    "id": "o4",
+    "text": "Customs'ta yeni benzinliğin üstündeki UNTAR gözlem noktasının kulübesine herhangi bir enerji eşyası (energy element) sakla",
+    "details": []
+   },
+   {
+    "id": "o5",
+    "text": "UNTAR görevlilerine saldırma",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde hiçbir UNTAR askerine saldırmadan Interchange ve Customs'taki belirtilen yerlere toplam 4 enerji eşyası (energy element) saklaman gerekir. UNTAR askerlerine saldırırsan görev başarısız olur ve otomatik olarak yeniden başlar.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
  },
  {
   "id": "let-the-blades-do-the-talking",
@@ -17886,6 +18388,22 @@
   "sources": {}
  },
  {
+  "id": "party-poppers",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "GunGame modunda nişan almadan ateş ederek (point fire) 50 düşman öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
+ },
+ {
   "id": "party-preparations",
   "name": null,
   "objectives": [],
@@ -17902,6 +18420,30 @@
   "sources": {}
  },
  {
+  "id": "peace-begins-with-me",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Ground Zero, Interchange, Streets of Tarkov, Customs, Woods, Shoreline ya da Lighthouse'ta 5 Scav öldür",
+    "details": [
+     "(İsteğe bağlı) UNTAR radio satın al ve kuşan"
+    ]
+   },
+   {
+    "id": "o2",
+    "text": "UNTAR görevlilerine saldırma",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Hiçbir UNTAR askerine saldırmadan Ground Zero, Interchange, Streets of Tarkov, Customs, Woods, Shoreline ya da Lighthouse'ta 5 Scav öldür. UNTAR askerlerine saldırırsan görev başarısız olur ve otomatik olarak yeniden başlar.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
   "id": "pecunia-non-olet",
   "name": null,
   "objectives": [],
@@ -17916,6 +18458,22 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "photo-op",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "GunGame modunda en az 4. ol",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
  },
  {
   "id": "poisoning",
@@ -17943,6 +18501,14 @@
  },
  {
   "id": "pressured-by-circumstances",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "price-for-information",
   "name": null,
   "objectives": [],
   "notes": null,
@@ -18054,7 +18620,78 @@
   "sources": {}
  },
  {
+  "id": "rerouting",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Woods'ta UNTAR mobil biriminin istihbarat raporlarını bul ve al",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Eşyayı teslim et",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Woods'ta herhangi 10 hedef öldür",
+    "details": []
+   },
+   {
+    "id": "o4",
+    "text": "UNTAR görevlilerine saldırma",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde Scav radyo kulesinde UNTAR mobile unit intelligence belgesini bulman ve UNTAR üyelerine saldırmadan herhangi 10 hedef öldürmen gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
+  "id": "reshaping-the-market",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Eşyayı teslim et: Expeditionary fuel tank (%100 dolu)",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Eşyayı teslim et: Metal fuel tank (%100 dolu)",
+    "details": []
+   }
+  ],
+  "notes": "Bu bir topluluk hedefi görevidir.",
+  "guide": "İlk topluluk hedefi 8.000.000 litre yakıt. Expeditionary fuel tank 3 litre, Metal fuel tank 5 litre katkı sağlar.\n\nBu hedefe ulaşılınca Flea Market sezon modundaki tüm oyunculara açılır. Ticaret ağı kademeli olarak devreye girer: başta kişisel ilan limiti en düşük seviyede olur, ilanların süresi daha çabuk dolar ve komisyonlar daha yüksektir. Yakıt teslim edildikçe bu koşullar iyileşir; oyuncu etkinliğine göre PvP ve PvE modlarından bile avantajlı hale gelebilir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual",
+   "notes": "manual"
+  }
+ },
+ {
   "id": "restocking-supplies",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "reverse-gear",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "riding-the-wave",
   "name": null,
   "objectives": [],
   "notes": null,
@@ -18068,6 +18705,28 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "risk-management",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Eşyayı raidde bul: 2 NODE-3 facility server",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Bulunan eşyaları teslim et",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde TerraGroup araştırma tesisinin içinde sunucular bulman gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
  },
  {
   "id": "risks-of-small-business",
@@ -18158,6 +18817,14 @@
   "sources": {}
  },
  {
+  "id": "sheep-in-wolfs-clothing",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
   "id": "shell-game",
   "name": null,
   "objectives": [],
@@ -18180,6 +18847,22 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "shortage-winter-drops-2027",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Raidde bulunmuş herhangi 7 sırt çantası teslim et",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
  },
  {
   "id": "side-hustle",
@@ -18212,6 +18895,22 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "snowball",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "GunGame modunda tek canda 3 düşman öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
  },
  {
   "id": "spinning-the-drums",
@@ -18254,6 +18953,30 @@
   "sources": {}
  },
  {
+  "id": "star-on-top",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "GunGame modunda 1. ol",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
+ },
+ {
+  "id": "stay-clear-of-blast-zone",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
   "id": "stay-frosty",
   "name": null,
   "objectives": [],
@@ -18286,12 +19009,50 @@
   "sources": {}
  },
  {
+  "id": "stolen-presents",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "GunGame modunda yakın dövüş silahlarıyla 3 düşman öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
+ },
+ {
   "id": "stop-the-fight",
   "name": null,
   "objectives": [],
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "strategic-reserve-reconnaissance",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Eşyayı raidde bul: 3 Tunnel map",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Bulunan eşyaları teslim et",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde End of the Line'da çıkan birden fazla Tunnel map bulman gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
  },
  {
   "id": "straw",
@@ -18308,6 +19069,40 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "supply-disruptions",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Herhangi 5 adet 5.45x39, 7.62x39 ya da 7.62x54R mermi paketi teslim et",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde Prapor'a 5.45x39mm, 7.62x39mm ya da 7.62x54mmR kalibrelerinden herhangi beş kağıt mermi paketi teslim etmen gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
+  "id": "suspicious-med-history",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Raidde bulunmuş eşyayı teslim et: 6 NODE-3 patient medical records",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde End of the Line'da çıkan belgeleri bulman gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
  },
  {
   "id": "swapping-weapons",
@@ -18366,6 +19161,22 @@
   "sources": {}
  },
  {
+  "id": "the-collector",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "GunGame modunda APOK Tactical Wasteland Gladius taşıyan bir düşmanı öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
+ },
+ {
   "id": "the-final-scene",
   "name": null,
   "objectives": [],
@@ -18380,6 +19191,246 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "the-guiding-hand-blind-ones",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Woods, Lighthouse ya da Reserve'de ölmeden 2 PMC öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde Woods, Lighthouse ya da Reserve'de ölmeden 2 PMC öldürmen gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
+  "id": "the-guiding-hand-failed-retreat",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Reserve'de Woods transit bölgesini araştır",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Reserve'de birinci nöbetçi kışlasını araştır",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Reserve'de ikinci nöbetçi kışlasını araştır",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde Reserve'deki Woods transit'ini ve nöbetçi kışlalarını araştırman gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
+  "id": "the-guiding-hand-in-beasts-skin",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Povodyr'ın üç sınavını da tamamla",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde şu 3 görevi tamamlaman gerekir:\n* The Guiding Hand - The Mark\n* The Guiding Hand - Master of The Dark\n* The Guiding Hand - Blind Ones",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
+  "id": "the-guiding-hand-invitation",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Woods'tan End of the Line'a giden transit'i kullan",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Sembolleri takip et ve Boris'i bul",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Boris'in son mesajını bul",
+    "details": [
+     "(İsteğe bağlı) Povodyr'ın esirlerini tuttuğu yeri araştır",
+     "(İsteğe bağlı) Povodyr'ın işkence odasını araştır"
+    ]
+   },
+   {
+    "id": "o4",
+    "text": "Dağın altındaki tesis hakkındaki Rostekhnadzor raporunu bul ve al",
+    "details": [
+     "(İsteğe bağlı) Sığınağa doğrudan erişim sağlayan bir tünel haritası bul ve al"
+    ]
+   },
+   {
+    "id": "o5",
+    "text": "Raporu teslim et",
+    "details": []
+   },
+   {
+    "id": "o6",
+    "text": "Tesis hakkındaki TerraGroup iç verilerini bul ve al",
+    "details": []
+   },
+   {
+    "id": "o7",
+    "text": "Verileri teslim et",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde End of the Line'a giden transit'i ve harita içindeki çeşitli belgeleri bulman gerekir.\n\n▸ Boris'in son mesajı\nTren istasyonu kontrol odasının altındaki küçük odada, bir paletin üzerinde.\n\n▸ Dağın altındaki tesis hakkındaki Rostekhnadzor raporu\nTren istasyonu kontrol odasının içinde, devrilmiş bir masanın altında.\n\n▸ Tesis hakkındaki TerraGroup iç verileri\nTren istasyonu kontrol odasının içinde, çekmecelerin üstünde.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
+  "id": "the-guiding-hand-master-of-the-dark",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Woods'ta 22:00 - 06:00 arasında herhangi 3 hedef öldür",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Interchange'te 22:00 - 06:00 arasında herhangi 3 hedef öldür",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Lighthouse'ta 22:00 - 06:00 arasında herhangi 3 hedef öldür",
+    "details": []
+   },
+   {
+    "id": "o4",
+    "text": "Customs'ta 22:00 - 06:00 arasında herhangi 3 hedef öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
+ },
+ {
+  "id": "the-guiding-hand-price-of-scientific-discovery",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Povodyr'ın 5 takipçisini öldür",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "End of the Line'da laboratuvar lobisini ara",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "End of the Line'da laboratuvar kontrol noktasını ara",
+    "details": []
+   },
+   {
+    "id": "o4",
+    "text": "End of the Line'da laboratuvar ameliyathanesini ara",
+    "details": []
+   },
+   {
+    "id": "o5",
+    "text": "Belgelerin nerede olabileceğine dair bir ipucu bul ve al",
+    "details": []
+   },
+   {
+    "id": "o6",
+    "text": "Bulunan ipucunu teslim et",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde End of the Line'da Povodyr'ın 5 takipçisini öldürmen, laboratuvarda 3 farklı yeri ziyaret etmen ve teslim edilecek bir not bulman gerekir.\n\n▸ Belgelerin yerine dair ipucu\nNot, Operating Room (R8) içindeki ölü bilim insanının elinde.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
+  "id": "the-guiding-hand-the-mark",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Lighthouse'ta Mountain Pass çıkışının yanındaki kum torbalarına bir Killer's knife sakla",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Reserve'de Cliff Descent çıkışının yanındaki kırmızı kum kutusuna bir Killer's knife sakla",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Shoreline'da Climber's Trail çıkışının yanındaki ladin ağacına bir Killer's knife sakla",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde Lighthouse, Reserve ve Shoreline'a birer Killer's knife saklaman gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
+  "id": "the-guiding-hand-trails",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Lighthouse ile Shoreline arasındaki geçiş bölgelerinde Povodyr'ın izlerini bul",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Lighthouse ile Woods arasındaki geçiş bölgelerinde Povodyr'ın izlerini bul",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Customs ile Reserve arasındaki geçiş bölgelerinde Povodyr'ın izlerini bul",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde Lighthouse, Woods ve Customs'ta Povodyr'ın 3 notunu alıp okuman gerekir.\n\n▸ Lighthouse'tan Shoreline'a transit\n\n▸ Woods'tan Lighthouse'a transit\n\n▸ Customs'tan Reserve'e transit",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
  },
  {
   "id": "the-old-fashioned-way",
@@ -18598,6 +19649,14 @@
   "sources": {}
  },
  {
+  "id": "timeout",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
   "id": "to-the-tree",
   "name": null,
   "objectives": [],
@@ -18646,6 +19705,47 @@
   "sources": {}
  },
  {
+  "id": "unanswered-calls",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "undesirable-elements",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "5.56x45 kalibre silah kullanarak 30 Scav öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde 5.56x45mm NATO kalibresi kullanan herhangi bir silahla 30 Scav öldürmen gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
+  "id": "uninvited-guests-part-1",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
+  "id": "uninvited-guests-part-2",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
   "id": "unsurpassed-skill",
   "name": null,
   "objectives": [],
@@ -18660,6 +19760,22 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "unwrap-on-the-run",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "GunGame modunda 5 kez 10 saniye içinde 2 düşman öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
  },
  {
   "id": "virtue",
@@ -18686,6 +19802,22 @@
   "sources": {}
  },
  {
+  "id": "weapons-program-premiere",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "GunGame modunda bir maç oyna",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
+ },
+ {
   "id": "weather-the-blizzard",
   "name": null,
   "objectives": [],
@@ -18702,12 +19834,36 @@
   "sources": {}
  },
  {
+  "id": "whats-in-the-bag",
+  "name": null,
+  "objectives": [],
+  "notes": null,
+  "guide": null,
+  "sources": {}
+ },
+ {
   "id": "whats-your-evidence",
   "name": null,
   "objectives": [],
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "whos-in-charge-here",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Kaban'ı bul ve etkisiz hale getir",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
  },
  {
   "id": "wild-wild-woods",
@@ -18788,6 +19944,22 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "winter-stockpile",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Raidde bulunmuş herhangi 5 konserve yiyecek teslim et",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
  },
  {
   "id": "wolfs-grip-consequences",

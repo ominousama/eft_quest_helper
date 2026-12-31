@@ -1,0 +1,10 @@
+﻿{
+ "id": "winter-stockpile",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Raidde bulunmuş herhangi 5 konserve yiyecek teslim et",
+   "details": []
+  }
+ ]
+}

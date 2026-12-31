@@ -1,0 +1,11 @@
+﻿{
+ "id": "undesirable-elements",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "5.56x45 kalibre silah kullanarak 30 Scav öldür",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde 5.56x45mm NATO kalibresi kullanan herhangi bir silahla 30 Scav öldürmen gerekir."
+}

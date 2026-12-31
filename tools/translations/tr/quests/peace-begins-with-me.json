@@ -1,0 +1,18 @@
+﻿{
+ "id": "peace-begins-with-me",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Ground Zero, Interchange, Streets of Tarkov, Customs, Woods, Shoreline ya da Lighthouse'ta 5 Scav öldür",
+   "details": [
+    "(İsteğe bağlı) UNTAR radio satın al ve kuşan"
+   ]
+  },
+  {
+   "id": "o2",
+   "text": "UNTAR görevlilerine saldırma",
+   "details": []
+  }
+ ],
+ "guide": "Hiçbir UNTAR askerine saldırmadan Ground Zero, Interchange, Streets of Tarkov, Customs, Woods, Shoreline ya da Lighthouse'ta 5 Scav öldür. UNTAR askerlerine saldırırsan görev başarısız olur ve otomatik olarak yeniden başlar."
+}

@@ -1,0 +1,10 @@
+﻿{
+ "id": "the-collector",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "GunGame modunda APOK Tactical Wasteland Gladius taşıyan bir düşmanı öldür",
+   "details": []
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+﻿{
+ "id": "decapitate-the-hydra",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Herhangi 3 boss'u bul ve etkisiz hale getir",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde herhangi 3 boss öldürmen gerekir; Santa Claus sayılmaz."
+}

@@ -1,0 +1,10 @@
+﻿{
+ "id": "weapons-program-premiere",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "GunGame modunda bir maç oyna",
+   "details": []
+  }
+ ]
+}

@@ -28,7 +28,8 @@ public sealed partial class QuestRepository
     public GameMode Mode { get; private set; }
 
     /// <summary>Past (historical) events are never loaded: they can't be done any more.</summary>
-    public static QuestRepository Load(string dataDir, string language, GameMode mode)
+    /// <param name="iconDirs">More folders to look for item icons in, after <paramref name="dataDir"/>\icons.</param>
+    public static QuestRepository Load(string dataDir, string language, GameMode mode, IReadOnlyList<string>? iconDirs = null)
     {
         var repo = new QuestRepository { Mode = mode };
         var all = Read<List<Quest>>(Path.Combine(dataDir, "tasks_en.json")) ?? [];
@@ -77,7 +78,7 @@ public sealed partial class QuestRepository
             }
         }
 
-        LoadItemNeeds(dataDir, quests, modeKey, repo.Language);
+        LoadItemNeeds(dataDir, quests, modeKey, repo.Language, [Path.Combine(dataDir, "icons"), .. iconDirs ?? []]);
         repo.Quests = quests;
         repo.ById = quests.ToDictionary(q => q.Id);
         return repo;
@@ -96,11 +97,10 @@ public sealed partial class QuestRepository
         .Select(g => g.First() with { Count = g.Sum(n => n.Count) })
         .ToList();
 
-    static void LoadItemNeeds(string dataDir, List<Quest> quests, string modeKey, string language)
+    static void LoadItemNeeds(string dataDir, List<Quest> quests, string modeKey, string language, IReadOnlyList<string> iconDirs)
     {
         var data = Read<QuestItemData>(Path.Combine(dataDir, "quest_items.json"));
         if (data == null || !data.Modes.TryGetValue(modeKey, out var byQuest)) return;
-        var iconDir = Path.Combine(dataDir, "icons");
         string Pick(Dictionary<string, string>? names, string id) =>
             names?.GetValueOrDefault(language) ?? names?.GetValueOrDefault("en") ?? id;
 
@@ -108,10 +108,10 @@ public sealed partial class QuestRepository
         {
             var id = o.Items[0];
             var info = data.Items.GetValueOrDefault(id);
-            var icon = Path.Combine(iconDir, id + ".png");
+            var icon = iconDirs.Select(d => Path.Combine(d, id + ".png")).FirstOrDefault(File.Exists);
             return new ItemNeed(id, Pick(info?.Name, id), Pick(info?.Short, id), o.Count, o.Fir,
                 o.Items.Skip(1).Select(a => Pick(data.Items.GetValueOrDefault(a)?.Name, a)).ToList(),
-                File.Exists(icon) ? icon : null) { AlternativeIds = o.Items.Skip(1).ToList() };
+                icon) { AlternativeIds = o.Items.Skip(1).ToList() };
         }
 
         foreach (var q in quests)

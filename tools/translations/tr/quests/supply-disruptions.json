@@ -1,0 +1,11 @@
+﻿{
+ "id": "supply-disruptions",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Herhangi 5 adet 5.45x39, 7.62x39 ya da 7.62x54R mermi paketi teslim et",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde Prapor'a 5.45x39mm, 7.62x39mm ya da 7.62x54mmR kalibrelerinden herhangi beş kağıt mermi paketi teslim etmen gerekir."
+}

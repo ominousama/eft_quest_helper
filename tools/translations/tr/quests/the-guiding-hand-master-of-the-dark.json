@@ -1,0 +1,25 @@
+﻿{
+ "id": "the-guiding-hand-master-of-the-dark",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Woods'ta 22:00 - 06:00 arasında herhangi 3 hedef öldür",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Interchange'te 22:00 - 06:00 arasında herhangi 3 hedef öldür",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "Lighthouse'ta 22:00 - 06:00 arasında herhangi 3 hedef öldür",
+   "details": []
+  },
+  {
+   "id": "o4",
+   "text": "Customs'ta 22:00 - 06:00 arasında herhangi 3 hedef öldür",
+   "details": []
+  }
+ ]
+}

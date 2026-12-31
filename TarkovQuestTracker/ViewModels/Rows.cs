@@ -40,10 +40,11 @@ public sealed class QuestRow(Quest quest, QuestStatus status, bool isGoal)
         _ => Loc.T("st.locked"),
     };
 
-    /// <summary>"STORY" / "EVENT" (UI language), empty for side quests.</summary>
+    /// <summary>"STORY" / "EVENT" (UI language) or "SEASON 2", empty for side quests.</summary>
     public string CategoryBadge => Quest.Category switch
     {
         "story" => Loc.T("badge.story"),
+        "event" when Quest.SeasonLabel != "" => Quest.SeasonLabel.ToUpperInvariant(),
         "event" => Loc.T("badge.event"),
         _ => "",
     };

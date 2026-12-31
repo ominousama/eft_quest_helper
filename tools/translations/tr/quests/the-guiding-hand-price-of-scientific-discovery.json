@@ -1,0 +1,36 @@
+﻿{
+ "id": "the-guiding-hand-price-of-scientific-discovery",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Povodyr'ın 5 takipçisini öldür",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "End of the Line'da laboratuvar lobisini ara",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "End of the Line'da laboratuvar kontrol noktasını ara",
+   "details": []
+  },
+  {
+   "id": "o4",
+   "text": "End of the Line'da laboratuvar ameliyathanesini ara",
+   "details": []
+  },
+  {
+   "id": "o5",
+   "text": "Belgelerin nerede olabileceğine dair bir ipucu bul ve al",
+   "details": []
+  },
+  {
+   "id": "o6",
+   "text": "Bulunan ipucunu teslim et",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde End of the Line'da Povodyr'ın 5 takipçisini öldürmen, laboratuvarda 3 farklı yeri ziyaret etmen ve teslim edilecek bir not bulman gerekir.\n\n▸ Belgelerin yerine dair ipucu\nNot, Operating Room (R8) içindeki ölü bilim insanının elinde."
+}

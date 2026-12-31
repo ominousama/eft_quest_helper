@@ -1,0 +1,11 @@
+﻿{
+ "id": "the-guiding-hand-blind-ones",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Woods, Lighthouse ya da Reserve'de ölmeden 2 PMC öldür",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde Woods, Lighthouse ya da Reserve'de ölmeden 2 PMC öldürmen gerekir."
+}

@@ -1,0 +1,11 @@
+﻿{
+ "id": "the-guiding-hand-in-beasts-skin",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Povodyr'ın üç sınavını da tamamla",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde şu 3 görevi tamamlaman gerekir:\n* The Guiding Hand - The Mark\n* The Guiding Hand - Master of The Dark\n* The Guiding Hand - Blind Ones"
+}

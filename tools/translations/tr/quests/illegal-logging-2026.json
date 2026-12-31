@@ -1,0 +1,26 @@
+﻿{
+ "id": "illegal-logging-2026",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Woods'ta 22:00 - 10:00 arasında ormanlık alanda 5 Scav öldür",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Shoreline'da 22:00 - 10:00 arasında ormanlık alanda 5 Scav öldür",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "Lighthouse'ta 22:00 - 10:00 arasında ormanlık alanda 5 Scav öldür",
+   "details": []
+  },
+  {
+   "id": "o4",
+   "text": "Customs'ta 22:00 - 10:00 arasında ormanlık alanda 5 Scav öldür",
+   "details": []
+  }
+ ],
+ "guide": "Ağaçlarla kaplı tüm alanlar öldürmeler için sayılır."
+}

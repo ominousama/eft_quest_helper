@@ -152,7 +152,7 @@ def main():
             del t["modeOverrides"]["pve"]
 
     dangling = [(t["id"], p) for t in tasks for p in t["prerequisites"] if p not in by_id]
-    (DATA / "tasks_en.json").write_text(json.dumps(tasks, ensure_ascii=False, indent=1), encoding="utf-8")
+    (DATA / "tasks_en.json").write_text(json.dumps(tasks, ensure_ascii=False), encoding="utf-8")
 
     report = ["# Merge report: fandom wiki + tarkov.dev", "",
               f"- wiki tasks: {len(tasks)}",

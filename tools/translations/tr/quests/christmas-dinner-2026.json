@@ -1,0 +1,35 @@
+﻿{
+ "id": "christmas-dinner-2026",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Raidde bulunmuş eşyaları teslim et: 5 Salty Dog beef sausage (sezon modunda 2)",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Raidde bulunmuş eşyaları teslim et: 5 Can of green peas (sezon modunda 2)",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "Raidde bulunmuş eşyaları teslim et: 5 Jar of DevilDog mayo (sezon modunda 1)",
+   "details": []
+  },
+  {
+   "id": "o4",
+   "text": "Raidde bulunmuş eşyaları teslim et: 1 Bottle of Tarkovskaya vodka (sezon modunda 1)",
+   "details": []
+  },
+  {
+   "id": "o5",
+   "text": "Raidde bulunmuş eşyaları teslim et: 1 Bottle of Dan Jackiel whiskey (sezon modunda 1)",
+   "details": []
+  },
+  {
+   "id": "o6",
+   "text": "Raidde bulunmuş eşyaları teslim et: 3 Jar of pickles (sezon modunda 1)",
+   "details": []
+  }
+ ]
+}

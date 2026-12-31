@@ -1,0 +1,10 @@
+﻿{
+ "id": "photo-op",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "GunGame modunda en az 4. ol",
+   "details": []
+  }
+ ]
+}

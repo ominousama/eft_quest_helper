@@ -96,6 +96,8 @@ public partial class App : Application
         // the newest map data (spawns, loot, exfils), then the map pictures for the GPS map: in the background,
         // missing ones downloaded and changed ones fetched again; any failure keeps the maps there are
         _ = PrepareMapsAsync(vm);
+        // new quests, events and translations, without waiting for a new app version
+        _ = vm.RefreshQuestDataAsync();
         vm.RestartRequested += () =>
         {
             // the new exe waits for this process to exit (hotkeys, files) before it starts

@@ -1,0 +1,16 @@
+﻿{
+ "id": "strategic-reserve-reconnaissance",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Eşyayı raidde bul: 3 Tunnel map",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Bulunan eşyaları teslim et",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde End of the Line'da çıkan birden fazla Tunnel map bulman gerekir."
+}

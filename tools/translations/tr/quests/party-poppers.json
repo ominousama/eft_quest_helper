@@ -1,0 +1,10 @@
+﻿{
+ "id": "party-poppers",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "GunGame modunda nişan almadan ateş ederek (point fire) 50 düşman öldür",
+   "details": []
+  }
+ ]
+}

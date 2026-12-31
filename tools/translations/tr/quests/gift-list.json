@@ -1,0 +1,40 @@
+﻿{
+ "id": "gift-list",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "GunGame modunda nişancı tüfekleriyle (marksman rifle) 15 düşman öldür",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "GunGame modunda makineli tüfeklerle 15 düşman öldür",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "GunGame modunda taarruz tüfekleriyle (assault rifle) 15 düşman öldür",
+   "details": []
+  },
+  {
+   "id": "o4",
+   "text": "GunGame modunda taarruz karabinalarıyla (assault carbine) 15 düşman öldür",
+   "details": []
+  },
+  {
+   "id": "o5",
+   "text": "GunGame modunda SMG'lerle 15 düşman öldür",
+   "details": []
+  },
+  {
+   "id": "o6",
+   "text": "GunGame modunda tabancalarla 15 düşman öldür",
+   "details": []
+  },
+  {
+   "id": "o7",
+   "text": "GunGame modunda pompalı tüfeklerle 15 düşman öldür",
+   "details": []
+  }
+ ]
+}

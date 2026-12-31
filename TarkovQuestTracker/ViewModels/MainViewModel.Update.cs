@@ -45,6 +45,21 @@ public sealed partial class MainViewModel
         }
     }
 
+    /// <summary>
+    /// App start, in the background: the newest quests (seasons, events, translations) from the repository, without a new
+    /// app version. Not when running from the source folder: there the project's own data files are the newest.
+    /// </summary>
+    public async Task RefreshQuestDataAsync()
+    {
+        if (!CanSelfUpdate || !await Task.Run(() => _questData.RefreshAsync())) return;
+        _questDir = await Task.Run(_questData.BestDir);
+        _extracts = null;
+        _btrMaps = null;
+        SaveProgress();
+        LoadData();
+        Toast = Loc.T("t.questsUpdated");
+    }
+
     /// <summary>Start-up check (silent, only when enabled) or the Settings button (reports "up to date" / errors).</summary>
     public async Task CheckUpdatesAsync(bool manual)
     {

@@ -1,0 +1,17 @@
+﻿{
+ "id": "reshaping-the-market",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Eşyayı teslim et: Expeditionary fuel tank (%100 dolu)",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Eşyayı teslim et: Metal fuel tank (%100 dolu)",
+   "details": []
+  }
+ ],
+ "guide": "İlk topluluk hedefi 8.000.000 litre yakıt. Expeditionary fuel tank 3 litre, Metal fuel tank 5 litre katkı sağlar.\n\nBu hedefe ulaşılınca Flea Market sezon modundaki tüm oyunculara açılır. Ticaret ağı kademeli olarak devreye girer: başta kişisel ilan limiti en düşük seviyede olur, ilanların süresi daha çabuk dolar ve komisyonlar daha yüksektir. Yakıt teslim edildikçe bu koşullar iyileşir; oyuncu etkinliğine göre PvP ve PvE modlarından bile avantajlı hale gelebilir.",
+ "notes": "Bu bir topluluk hedefi görevidir."
+}

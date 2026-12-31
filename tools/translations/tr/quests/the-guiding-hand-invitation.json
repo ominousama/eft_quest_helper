@@ -1,0 +1,46 @@
+﻿{
+ "id": "the-guiding-hand-invitation",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Woods'tan End of the Line'a giden transit'i kullan",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Sembolleri takip et ve Boris'i bul",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "Boris'in son mesajını bul",
+   "details": [
+    "(İsteğe bağlı) Povodyr'ın esirlerini tuttuğu yeri araştır",
+    "(İsteğe bağlı) Povodyr'ın işkence odasını araştır"
+   ]
+  },
+  {
+   "id": "o4",
+   "text": "Dağın altındaki tesis hakkındaki Rostekhnadzor raporunu bul ve al",
+   "details": [
+    "(İsteğe bağlı) Sığınağa doğrudan erişim sağlayan bir tünel haritası bul ve al"
+   ]
+  },
+  {
+   "id": "o5",
+   "text": "Raporu teslim et",
+   "details": []
+  },
+  {
+   "id": "o6",
+   "text": "Tesis hakkındaki TerraGroup iç verilerini bul ve al",
+   "details": []
+  },
+  {
+   "id": "o7",
+   "text": "Verileri teslim et",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde End of the Line'a giden transit'i ve harita içindeki çeşitli belgeleri bulman gerekir.\n\n▸ Boris'in son mesajı\nTren istasyonu kontrol odasının altındaki küçük odada, bir paletin üzerinde.\n\n▸ Dağın altındaki tesis hakkındaki Rostekhnadzor raporu\nTren istasyonu kontrol odasının içinde, devrilmiş bir masanın altında.\n\n▸ Tesis hakkındaki TerraGroup iç verileri\nTren istasyonu kontrol odasının içinde, çekmecelerin üstünde."
+}

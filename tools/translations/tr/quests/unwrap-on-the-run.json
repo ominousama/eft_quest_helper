@@ -1,0 +1,10 @@
+﻿{
+ "id": "unwrap-on-the-run",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "GunGame modunda 5 kez 10 saniye içinde 2 düşman öldür",
+   "details": []
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+﻿{
+ "id": "risk-management",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Eşyayı raidde bul: 2 NODE-3 facility server",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Bulunan eşyaları teslim et",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde TerraGroup araştırma tesisinin içinde sunucular bulman gerekir."
+}

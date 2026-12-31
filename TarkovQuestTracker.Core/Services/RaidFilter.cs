@@ -9,7 +9,7 @@ public static class RaidFilter
     static readonly string[] Order =
     [
         "Customs", "Woods", "Shoreline", "Interchange", "Reserve", "Lighthouse", "Streets of Tarkov",
-        "Factory", "Ground Zero", "The Lab", "The Labyrinth", "Icebreaker", "Terminal",
+        "Factory", "Ground Zero", "The Lab", "The Labyrinth", "Icebreaker", "Terminal", "End of the Line",
     ];
 
     /// <summary>The quest can be worked on there (its maps or an objective's); quests without a map count on every map.</summary>

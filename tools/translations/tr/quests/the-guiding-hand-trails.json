@@ -1,0 +1,21 @@
+﻿{
+ "id": "the-guiding-hand-trails",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Lighthouse ile Shoreline arasındaki geçiş bölgelerinde Povodyr'ın izlerini bul",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Lighthouse ile Woods arasındaki geçiş bölgelerinde Povodyr'ın izlerini bul",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "Customs ile Reserve arasındaki geçiş bölgelerinde Povodyr'ın izlerini bul",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde Lighthouse, Woods ve Customs'ta Povodyr'ın 3 notunu alıp okuman gerekir.\n\n▸ Lighthouse'tan Shoreline'a transit\n\n▸ Woods'tan Lighthouse'a transit\n\n▸ Customs'tan Reserve'e transit"
+}

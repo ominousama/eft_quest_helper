@@ -1,0 +1,31 @@
+﻿{
+ "id": "no-one-walks-away-from-this-business",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Customs'ta Trailer Park extract'ını MS2000 Marker ile işaretle",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Shoreline'da Road to Customs extract'ını MS2000 Marker ile işaretle",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "GPS ile işaretlenmiş Ragman'in çantasını bul ve al",
+   "details": []
+  },
+  {
+   "id": "o4",
+   "text": "Çantayı teslim et",
+   "details": []
+  },
+  {
+   "id": "o5",
+   "text": "Shoreline'da 10 Scav öldür",
+   "details": []
+  }
+ ],
+ "guide": "▸ Customs hedefi\n\"Trailer Park\" extract'ını MS2000 Marker ile işaretle.\n\n▸ Shoreline hedefleri\n\"UN Checkpoint\" extract'ını MS2000 Marker ile işaretle.\n\nKilitli kulübeden Ragman'in mallarının olduğu çantayı al. İçeri girmek için Cottage back door key gerekir."
+}

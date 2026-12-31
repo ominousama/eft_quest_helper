@@ -129,4 +129,20 @@ public sealed class RealDataTests
     [InlineData("The Punisher - Part 3")]
     public void Search_finds_punisher_3(string query) =>
         Assert.Equal("the-punisher-part-3", new SearchService(Repo.Quests).Search(query)[0].Id);
+
+    [Fact]
+    public void Season_2_quests_are_pvp_only_and_the_guiding_hand_is_for_everyone()
+    {
+        var pve = QuestRepository.Load(QuestRepository.FindDataDir(AppContext.BaseDirectory), "tr", GameMode.Pve);
+        foreach (var id in new[] { "peace-begins-with-me", "lay-the-cable", "rerouting", "in-and-out-2026",
+                                   "decapitate-the-hydra", "full-disclosure", "reshaping-the-market" })
+        {
+            Assert.Equal("Season 2", Repo.ById[id].SeasonLabel);
+            Assert.False(pve.ById.ContainsKey(id), id);
+        }
+        Assert.Equal("side", Repo.ById["the-guiding-hand-invitation"].Category);
+        Assert.Contains("the-guiding-hand-invitation", Repo.ById["junction-station"].Prerequisites);
+        Assert.True(pve.ById.ContainsKey("junction-station"));
+        Assert.Contains("End of the Line", RaidFilter.Maps(Repo.Quests));
+    }
 }

@@ -1,0 +1,21 @@
+﻿{
+ "id": "the-guiding-hand-failed-retreat",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Reserve'de Woods transit bölgesini araştır",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Reserve'de birinci nöbetçi kışlasını araştır",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "Reserve'de ikinci nöbetçi kışlasını araştır",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde Reserve'deki Woods transit'ini ve nöbetçi kışlalarını araştırman gerekir."
+}

@@ -1,0 +1,40 @@
+﻿{
+ "id": "full-disclosure",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav silahı bul",
+   "details": [
+    "Silahları teslim et"
+   ]
+  },
+  {
+   "id": "o2",
+   "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav vücut zırhı bul",
+   "details": [
+    "Vücut zırhlarını teslim et"
+   ]
+  },
+  {
+   "id": "o3",
+   "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav sırt çantası bul",
+   "details": [
+    "Sırt çantalarını teslim et"
+   ]
+  },
+  {
+   "id": "o4",
+   "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav chest rig ya da plate carrier bul",
+   "details": [
+    "Chest rig ya da plate carrier'ları teslim et"
+   ]
+  },
+  {
+   "id": "o5",
+   "text": "Raidde 10 yüz maskesi bul",
+   "details": [
+    "Yüz maskelerini teslim et"
+   ]
+  }
+ ]
+}

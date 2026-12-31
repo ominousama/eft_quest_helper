@@ -1,0 +1,26 @@
+﻿{
+ "id": "rerouting",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Woods'ta UNTAR mobil biriminin istihbarat raporlarını bul ve al",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Eşyayı teslim et",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "Woods'ta herhangi 10 hedef öldür",
+   "details": []
+  },
+  {
+   "id": "o4",
+   "text": "UNTAR görevlilerine saldırma",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde Scav radyo kulesinde UNTAR mobile unit intelligence belgesini bulman ve UNTAR üyelerine saldırmadan herhangi 10 hedef öldürmen gerekir."
+}

@@ -1,0 +1,10 @@
+﻿{
+ "id": "snowball",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "GunGame modunda tek canda 3 düşman öldür",
+   "details": []
+  }
+ ]
+}

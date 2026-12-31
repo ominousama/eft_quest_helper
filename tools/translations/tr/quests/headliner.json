@@ -1,0 +1,15 @@
+﻿{
+ "id": "headliner",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "GunGame modunda kafadan vuruşla 75 düşman öldür",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "GunGame modunda 150 düşman öldür",
+   "details": []
+  }
+ ]
+}

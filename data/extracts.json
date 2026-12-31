@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-26T17:27:46+00:00",
+ "fetchedAt": "2026-12-31T11:45:07+00:00",
  "source": "https://json.tarkov.dev",
  "maps": {
   "Customs": [
@@ -39,11 +39,17 @@
    "Tarkov Demir Yolu",
    "Trailer Park",
    "Treyler Parkı",
+   "UN Checkpoint",
+   "UN Dorms V-Ex",
    "Warehouse 4",
    "Yatakhane Araç Çıkışı",
    "Yönetim Kapısı",
    "ZB-1011",
    "ZB-1013"
+  ],
+  "End of the Line": [
+   "Flooded Basement",
+   "Povodyr's Path"
   ],
   "Factory": [
    "Camera Bunker Door",
@@ -66,6 +72,7 @@
   "Ground Zero": [
    "BM (UN) Barikatı",
    "Emercom Checkpoint",
+   "Meat Truck Hatch",
    "Mira Ave (Flare)",
    "Nakatani Basement Stairs",
    "Nakatani Bodrum Merdiveni",
@@ -76,7 +83,8 @@
    "Scav Checkpoint (Co-op)",
    "Scav sığınağı",
    "Tartowers Sales Office",
-   "UN Roadblock"
+   "UN Police Cordon V-Ex",
+   "UN Roadblock South"
   ],
   "Icebreaker": [
    "Helicopter"
@@ -86,14 +94,19 @@
    "Elektrik Santrali",
    "Emercom Checkpoint",
    "Emercom Kontrol Noktası",
+   "Exit to Railway",
    "Güvenli oda çıkışı",
    "Hole in the Fence",
    "Path to River (Flare)",
    "Power Station V-Ex",
+   "Power plant transformer",
    "Railway Exfil",
+   "Roadside Pipeline",
    "Saferoom Exfil",
    "Scav Camp (Co-Op)",
    "Scav campı",
+   "UN Checkpoint",
+   "UN Power Station V-Ex",
    "Çitteki delik"
   ],
   "Lighthouse": [
@@ -107,8 +120,8 @@
    "Kuzey kontrol noktası",
    "Mağaradaki Scav sığınağı",
    "Mountain Pass",
-   "Northern Checkpoint",
    "Passage by the Lake",
+   "Passage to Shoreline",
    "Path to Shoreline",
    "Sahil Yoluna giden yol",
    "Sahil Şeridi'ne giden yol",
@@ -116,6 +129,7 @@
    "Side Tunnel (Co-Op)",
    "Southern Road",
    "Southern Road Landslide",
+   "UN Checkpoint North",
    "Yan tünel",
    "Zırhlı tren",
    "İniş noktasının altındaki sığınak"
@@ -173,6 +187,8 @@
    "Svetliy Çıkmazı",
    "Tunnel",
    "Tünel",
+   "UN Checkpoint",
+   "UN Road to North V-Ex",
    "Yönetim Bodrumu",
    "İskele"
   ],
@@ -180,14 +196,13 @@
    "Avlu",
    "Basement Entrance",
    "Cardinal Apartman Kompleksi otoparkı",
-   "Cardinal Apartment Complex Parking",
+   "Cardinal Parking",
    "Catacombs'a giriş",
    "Collapsed Crane",
    "Courtyard",
    "Crash Site",
    "Damaged House",
    "Entrance to Catacombs",
-   "Expo Checkpoint",
    "Extract at the Expo",
    "Hasarlı ev",
    "Havalandırma Çıkışı",
@@ -211,6 +226,8 @@
    "Smugglers' Basement",
    "Stylobate Building Elevator",
    "Stylobate elevator",
+   "UN Expo Checkpoint",
+   "UN Primorsky V-Ex",
    "Ventilation Shaft",
    "Çökmüş Vinç"
   ],
@@ -235,6 +252,7 @@
    "The Way Up"
   ],
   "Woods": [
+   "Abandoned UN Post",
    "BM (UN) Barikatı",
    "Boat",
    "Bridge V-Ex",
@@ -247,7 +265,6 @@
    "Kuzey BM barikatı",
    "Köprü Araç Çıkışı",
    "Mountain Stash",
-   "Northern UN Roadblock",
    "Old Railway Depot",
    "Outskirts",
    "Power Line Passage (Flare)",
@@ -261,7 +278,10 @@
    "Scav House",
    "Scav sığınağı",
    "Tekne",
-   "UN Roadblock",
+   "UN Bridge V-Ex",
+   "UN Roadblock North",
+   "UN Roadblock South",
+   "Village Ford",
    "ZB-014",
    "ZB-016",
    "Ölü Adamın Yeri",

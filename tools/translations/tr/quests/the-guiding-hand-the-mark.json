@@ -1,0 +1,21 @@
+﻿{
+ "id": "the-guiding-hand-the-mark",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Lighthouse'ta Mountain Pass çıkışının yanındaki kum torbalarına bir Killer's knife sakla",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Reserve'de Cliff Descent çıkışının yanındaki kırmızı kum kutusuna bir Killer's knife sakla",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "Shoreline'da Climber's Trail çıkışının yanındaki ladin ağacına bir Killer's knife sakla",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde Lighthouse, Reserve ve Shoreline'a birer Killer's knife saklaman gerekir."
+}

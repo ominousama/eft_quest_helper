@@ -1,0 +1,11 @@
+﻿{
+ "id": "suspicious-med-history",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Raidde bulunmuş eşyayı teslim et: 6 NODE-3 patient medical records",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde End of the Line'da çıkan belgeleri bulman gerekir."
+}

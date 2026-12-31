@@ -1,0 +1,10 @@
+﻿{
+ "id": "whos-in-charge-here",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Kaban'ı bul ve etkisiz hale getir",
+   "details": []
+  }
+ ]
+}

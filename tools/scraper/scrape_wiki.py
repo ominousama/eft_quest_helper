@@ -27,7 +27,8 @@ OUT = ROOT / "data"
 TRADERS = ["Prapor", "Therapist", "Fence", "Skier", "Peacekeeper", "Mechanic",
            "Ragman", "Jaeger", "Ref", "Lightkeeper", "BTR Driver"]
 MAPS = ["Customs", "Factory", "Woods", "Shoreline", "Interchange", "Reserve", "The Lab",
-        "Lighthouse", "Streets of Tarkov", "Ground Zero", "The Labyrinth", "Terminal"]
+        "Lighthouse", "Streets of Tarkov", "Ground Zero", "The Labyrinth", "Terminal",
+        "End of the Line"]
 MAP_ALIASES = {"Daytime Factory": "Factory", "Night Factory": "Factory",
                "Labs": "The Lab", "Laboratory": "The Lab", "Streets": "Streets of Tarkov",
                "Labyrinth": "The Labyrinth"}
@@ -233,6 +234,16 @@ def event_names(refresh):
     return out
 
 
+# "Must be playing in the [[Season 2: UNTAR Control|Seasonal mode]]": only seasonal PvP characters get the quest
+SEASON = re.compile(r"must be playing in the \[\[(Season \d+[^\]|#]*)", re.I)
+
+
+def season_name(text):
+    """"Season 2: UNTAR Control" for a quest of the seasonal mode, else None."""
+    m = SEASON.search(sections(text).get("requirements", ""))
+    return m.group(1).strip() if m else None
+
+
 def page_flags(text):
     return {"event": "{{Event content" in text, "historical": "{{Historical content" in text}
 
@@ -391,11 +402,16 @@ def prereq_closure(by_id, start):
     return seen
 
 
+# how alike two texts must be to be one reworded objective
+SAME_OBJECTIVE = 0.7
+
+
 def keep_objective_ids(tasks, previous_path):
     """Objective ids are numbered in wiki order (o1, o2…), but the saved progress ("questId/o20") and the
     translations (tools/translations) are keyed by them: an objective the wiki inserts in the middle would
-    shift every later one. So an objective that was already there keeps its old id (same text, or a text
-    edit in the same place) and a new one gets the next unused number; the list keeps the wiki's order."""
+    shift every later one. So an objective that was already there keeps its old id (same text wherever it moved
+    to, or a small text edit in the same place) and a new one gets the next unused number; the list keeps the
+    wiki's order."""
     if not previous_path.exists():
         return
     old = {t["id"]: t["objectives"] for t in json.loads(previous_path.read_text(encoding="utf-8"))}
@@ -404,12 +420,26 @@ def keep_objective_ids(tasks, previous_path):
         if not before:
             continue
         ids = [None] * len(now)
+        left = list(before)  # old objectives whose id is not given away yet
+        for k, o in enumerate(now):
+            same = next((x for x in left if x["text"] == o["text"]), None)
+            if same:
+                ids[k] = same["id"]
+                left.remove(same)
         ops = difflib.SequenceMatcher(None, [o["text"] for o in before], [o["text"] for o in now],
                                       autojunk=False).get_opcodes()
         for op, i1, i2, j1, j2 in ops:
-            if op in ("equal", "replace"):  # a replace pairs up in place: reworded objectives
-                for k in range(min(i2 - i1, j2 - j1)):
-                    ids[j1 + k] = before[i1 + k]["id"]
+            if op != "replace":
+                continue
+            for k in range(j1, j2):  # reworded, not another objective that took its place
+                if ids[k] is not None:
+                    continue
+                close = [(difflib.SequenceMatcher(None, x["text"], now[k]["text"]).ratio(), -i, x)
+                         for i, x in enumerate(before[i1:i2]) if x in left]
+                ratio, _, best = max(close, key=lambda c: c[:2], default=(0, 0, None))
+                if ratio >= SAME_OBJECTIVE:
+                    ids[k] = best["id"]
+                    left.remove(best)
         taken = {o["id"] for o in before}
         nxt = max((int(i[1:]) for i in taken if re.fullmatch(r"o\d+", i)), default=0) + 1
         for k, o in enumerate(now):
@@ -437,9 +467,12 @@ def main():
     for n in others:
         if n not in pages:
             continue
-        flags = page_flags(pages[n][1])
-        if flags["event"]:
+        text = pages[n][1]
+        flags = page_flags(text)
+        if flags["event"] or season_name(text):
             entries.append((n, "", "event"))
+        elif not flags["historical"] and infobox(text).get("given by"):
+            entries.append((n, "", "side"))  # a new trader quest the Quests page's tables don't list yet
         else:
             skipped_removed.append(n)  # historical/removed quests that can no longer be done
 
@@ -457,7 +490,11 @@ def main():
         if category == "story" and not q["trader"]:
             q["trader"] = "Story"
         if category == "event":
-            q["eventName"] = events.get(name) or events.get(final)
+            season = season_name(text)
+            q["eventName"] = events.get(name) or events.get(final) or season
+            if season:
+                q["season"] = season
+                q["gameModes"] = ["pvp"]
             q["eventActive"] = not page_flags(text)["historical"] and q["eventName"] not in ENDED_EVENTS
         title_to_id[name] = title_to_id[final] = q["id"]
         raw.append(q)
@@ -479,6 +516,7 @@ def main():
             "category": q["category"],
             "eventName": q.get("eventName"),
             "eventActive": q.get("eventActive"),
+            "season": q.get("season"),      # seasonal characters only ("Season 2: UNTAR Control")
             "kappaRequired": q["kappa"],    # infobox "reqkappa"; merge.py replaces it with the Collector chain
             "lightkeeperRequired": None,
             "gameModes": q["gameModes"],
@@ -512,7 +550,7 @@ def main():
 
     OUT.mkdir(exist_ok=True)
     keep_objective_ids(tasks, OUT / "tasks_en.json")
-    (OUT / "tasks_en.json").write_text(json.dumps(tasks, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT / "tasks_en.json").write_text(json.dumps(tasks, ensure_ascii=False), encoding="utf-8")
     meta_path = OUT / "meta.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
     meta["fandom"] = {"scrapedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),

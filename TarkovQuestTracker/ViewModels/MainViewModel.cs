@@ -13,7 +13,11 @@ namespace TarkovQuestTracker.ViewModels;
 public sealed partial class MainViewModel : ObservableObject
 {
     readonly ProgressStore _store = new();
+    /// <summary>The data folder that came with the app.</summary>
     readonly string _dataDir;
+    readonly QuestDataUpdater _questData;
+    /// <summary>Where the quests are read from: the newest good download, else <see cref="_dataDir"/>.</summary>
+    string _questDir;
     QuestRepository _repo = null!;
     QuestPlanner _planner = null!;
     SearchService _search = null!;
@@ -31,6 +35,8 @@ public sealed partial class MainViewModel : ObservableObject
     public MainViewModel()
     {
         _dataDir = QuestRepository.FindDataDir(AppContext.BaseDirectory);
+        _questData = new QuestDataUpdater(_dataDir, Path.Combine(_store.Folder, "questdata"));
+        _questDir = CanSelfUpdate ? _questData.BestDir() : _dataDir;
         Flea = new FleaMarket(Path.Combine(_store.Folder, "flea"));
         Scanner = CreateScanner();
         ItemCheck = CreateItemChecker();
@@ -220,13 +226,13 @@ public sealed partial class MainViewModel : ObservableObject
     {
         _loading = true;
         var selectedId = SelectedQuest?.Id;
-        _repo = QuestRepository.Load(_dataDir, Settings.Language, Settings.Mode);
+        _repo = QuestRepository.Load(_questDir, Settings.Language, Settings.Mode, _questData.IconDirs);
         _planner = new QuestPlanner(_repo);
         _search = new SearchService(_repo.Quests);
         _matcher = null;
         Scanner.Clear();  // quests read for the previous mode / profile
-        _ticket = TicketPlanner.Load(_dataDir);
-        _story = StoryPlanner.Load(_dataDir);
+        _ticket = TicketPlanner.Load(_questDir);
+        _story = StoryPlanner.Load(_questDir);
         Progress = _store.LoadProgress(Settings.Mode);
         _undo = null;
         OnPropertyChanged(nameof(CanUndo));
@@ -249,7 +255,7 @@ public sealed partial class MainViewModel : ObservableObject
 
     string BuildDataInfo()
     {
-        var meta = Path.Combine(_dataDir, "meta.json");
+        var meta = Path.Combine(_questDir, "meta.json");
         var q = _repo.Quests;
         return Loc.F("d.info", q.Count, ModeText, q.Count(x => x.Category == "side"), q.Count(x => x.Category == "story"),
                      q.Count(x => x.Category == "event"), string.Join(", ", _repo.Languages.Select(Loc.LanguageName)))
