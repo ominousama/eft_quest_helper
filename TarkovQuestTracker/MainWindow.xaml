@@ -1241,6 +1241,10 @@
                 </TabItem>
 
                 <!-- active -->
+                <TabItem x:Name="HideoutTab" Header="{DynamicResource s.tab.hideout}" Tag="&#xE80F;">
+                    <local:HideoutPage />
+                </TabItem>
+
                 <TabItem Header="{DynamicResource s.tab.active}" Tag="&#xE768;">
                     <DockPanel Margin="0,8,0,0">
                         <DockPanel DockPanel.Dock="Top">

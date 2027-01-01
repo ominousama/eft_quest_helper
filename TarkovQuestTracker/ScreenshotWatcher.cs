@@ -17,12 +17,36 @@ namespace TarkovQuestTracker;
 /// </summary>
 public sealed class ScreenshotWatcher : IDisposable
 {
-    public static string DefaultFolder =>
-        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "Escape from Tarkov", "Screenshots");
+    /// <summary>
+    /// The game's folder in Documents. Windows' Documents may have moved to OneDrive (or back) after the game made its
+    /// folder, so the other usual places count when it is not there.
+    /// </summary>
+    public static string DefaultFolder
+    {
+        get
+        {
+            var folders = new[]
+                {
+                    Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
+                    Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Documents"),
+                    Environment.GetEnvironmentVariable("OneDrive") is { Length: > 0 } drive ? Path.Combine(drive, "Documents") : "",
+                }
+                .Where(d => d.Length > 0).Select(d => Path.Combine(d, "Escape from Tarkov", "Screenshots")).ToList();
+            return folders.FirstOrDefault(Directory.Exists) ?? folders[0];
+        }
+    }
+
+    static readonly string[] PictureTypes = [".png", ".jpg", ".jpeg", ".bmp"];
+    /// <summary>How often the folder is looked for while it is missing (the game makes it with its first screenshot).</summary>
+    static readonly TimeSpan FolderCheck = TimeSpan.FromSeconds(3);
 
     readonly Dispatcher _dispatcher = Dispatcher.CurrentDispatcher;
     FileSystemWatcher? _watcher;
     string _folder = DefaultFolder;
+    bool _isDefault = true;
+    readonly DispatcherTimer _folderTimer;
+    /// <summary>Last time the folder was seen missing; null while it is watched.</summary>
+    DateTime? _missingAt;
     bool _enabled;
     int _cleanupMinutes;
     /// <summary>Files per cleanup round (one round a minute): slow on purpose, see the class summary.</summary>
@@ -40,10 +64,18 @@ public sealed class ScreenshotWatcher : IDisposable
     {
         _cleanupTimer = new DispatcherTimer(TimeSpan.FromMinutes(1), DispatcherPriority.Background, (_, _) => Cleanup(), _dispatcher);
         _cleanupTimer.Stop();
+        _folderTimer = new DispatcherTimer(FolderCheck, DispatcherPriority.Background, (_, _) => CheckFolder(), _dispatcher);
+        _folderTimer.Stop();
         _dispatcher.ShutdownStarted += (_, _) => SavePending();
     }
 
     public event Action<ScreenshotPosition>? Captured;
+
+    /// <summary>A picture without a position came into the folder (menu, hideout, another program's).</summary>
+    public event Action? WithoutPosition;
+
+    /// <summary>The folder appeared or went away.</summary>
+    public event Action? FolderChanged;
 
     /// <summary>Moving a screenshot to the Recycle Bin was refused (Controlled folder access, an antivirus); cleanup stops.</summary>
     public event Action? CleanupBlocked;
@@ -54,7 +86,8 @@ public sealed class ScreenshotWatcher : IDisposable
         get => _folder;
         set
         {
-            value = string.IsNullOrWhiteSpace(value) ? DefaultFolder : value.Trim();
+            _isDefault = string.IsNullOrWhiteSpace(value) || value.Trim() == DefaultFolder;
+            value = _isDefault ? DefaultFolder : value.Trim();
             if (value == _folder) return;
             _folder = value;
             Restart();
@@ -158,17 +191,32 @@ public sealed class ScreenshotWatcher : IDisposable
         }
     }
 
-    /// <summary>Starts watching again (the folder may have been made by the game's first screenshot since).</summary>
+    /// <summary>Starts watching again; a folder that is not there yet is watched as soon as it is made.</summary>
     public void Restart()
     {
         _watcher?.Dispose();
         _watcher = null;
-        if (!_enabled || !FolderExists) return;
+        _folderTimer.IsEnabled = _enabled;
+        if (!_enabled) return;
+        if (_isDefault && !FolderExists) _folder = DefaultFolder;
+        if (!FolderExists)
+        {
+            _missingAt = DateTime.UtcNow;
+            return;
+        }
+        _missingAt = null;
         try
         {
             _watcher = new FileSystemWatcher(_folder) { NotifyFilter = NotifyFilters.FileName };
             _watcher.Created += OnFile;
             _watcher.Renamed += OnFile;
+            // the watch broke (folder deleted, a OneDrive or network drive hiccup): CheckFolder starts a new one
+            _watcher.Error += (broken, _) => _dispatcher.BeginInvoke(() =>
+            {
+                if (!ReferenceEquals(broken, _watcher)) return;
+                _watcher?.Dispose();
+                _watcher = null;
+            });
             _watcher.EnableRaisingEvents = true;
         }
         catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or ArgumentException)
@@ -177,10 +225,40 @@ public sealed class ScreenshotWatcher : IDisposable
         }
     }
 
-    void OnFile(object sender, FileSystemEventArgs e)
+    /// <summary>Folder made since (the game's first screenshot), deleted, or the watch lost: watches what there is now.</summary>
+    void CheckFolder()
     {
-        if (!ScreenshotPosition.TryParse(e.Name ?? "", out var position)) return;
-        var path = e.FullPath;
+        if (_watcher != null ? FolderExists : _missingAt != null && !FolderExists && !(_isDefault && Directory.Exists(DefaultFolder)))
+        {
+            if (_missingAt != null) _missingAt = DateTime.UtcNow;
+            return;
+        }
+        var missing = _missingAt;
+        Restart();
+        FolderChanged?.Invoke();
+        if (_watcher == null || missing is not { } since) return;
+        // the screenshot that made the folder came before the watch
+        try
+        {
+            foreach (var file in new DirectoryInfo(_folder).EnumerateFiles().Where(f => f.CreationTimeUtc >= since)
+                                                           .OrderBy(f => f.CreationTimeUtc).ToList())
+                OnFile(file.FullName);
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+        {
+        }
+    }
+
+    void OnFile(object sender, FileSystemEventArgs e) => OnFile(e.FullPath);
+
+    void OnFile(string path)
+    {
+        if (!ScreenshotPosition.TryParse(path, out var position))
+        {
+            if (PictureTypes.Contains(Path.GetExtension(path), StringComparer.OrdinalIgnoreCase))
+                _dispatcher.BeginInvoke(() => WithoutPosition?.Invoke());
+            return;
+        }
         _dispatcher.BeginInvoke(() =>
         {
             if (_cleanupMinutes > 0 && !_blocked) _pending.TryAdd(path, (DateTime.UtcNow, 0));
@@ -220,6 +298,7 @@ public sealed class ScreenshotWatcher : IDisposable
     public void Dispose()
     {
         _cleanupTimer.Stop();
+        _folderTimer.Stop();
         _watcher?.Dispose();
         _watcher = null;
     }

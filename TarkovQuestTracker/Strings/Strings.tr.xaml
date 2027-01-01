@@ -21,6 +21,16 @@
     <sys:String x:Key="s.items.search">Item ara (ör. Salewa, GPU)</sys:String>
     <sys:String x:Key="s.items.hideDone">Bitenleri gizle</sys:String>
     <sys:String x:Key="s.items.firOnly">Sadece FIR</sys:String>
+    <sys:String x:Key="s.tab.hideout">Hideout</sys:String>
+    <sys:String x:Key="h.desc">Kurduğun seviyeye tıkla; altındakiler de kurulu sayılır. En yüksek işaretli seviyeye tekrar tıklarsan geri alınır. Eşya kontrolü kartı sadece kalan miktarı gösterir. PvP ve PvE ayrı tutulur.</sys:String>
+    <sys:String x:Key="h.loading">Hideout verisi yükleniyor (tarkov.dev)…</sys:String>
+    <sys:String x:Key="h.none">Hideout verisi indirilemedi (tarkov.dev). İnternet bağlantını kontrol et, sonra bu sayfayı tekrar aç.</sys:String>
+    <sys:String x:Key="h.summary">{0} / {1} seviye kuruldu · {2} farklı eşya kaldı</sys:String>
+    <sys:String x:Key="h.next">Seviye {0} için:</sys:String>
+    <sys:String x:Key="h.nextFree">Seviye {0} eşya istemiyor</sys:String>
+    <sys:String x:Key="h.done">✔ Tamamlandı</sys:String>
+    <sys:String x:Key="h.left">Kalan tüm eşyalar</sys:String>
+    <sys:String x:Key="h.level.tip">Bu seviyeye kadar kuruldu (tekrar tıkla: geri al)</sys:String>
     <sys:String x:Key="s.tab.active">Aktif Görevler</sys:String>
     <sys:String x:Key="s.tab.settings">Ayarlar</sys:String>
     <sys:String x:Key="s.set.tab.keys">Kısayollar</sys:String>
@@ -300,6 +310,8 @@
     <sys:String x:Key="ic.active">aktif</sys:String>
     <sys:String x:Key="ic.locked">kilitli</sys:String>
     <sys:String x:Key="ic.hideout">Hideout · tüm seviyeler için toplam {0} tane</sys:String>
+    <sys:String x:Key="ic.hideoutLeft">Hideout · {0} tane daha lazım</sys:String>
+    <sys:String x:Key="ic.hideoutDone">Hideout · gereken seviyeler kuruldu, artık gerekmiyor</sys:String>
     <sys:String x:Key="ic.noHideout">Hideout'ta gerekmiyor</sys:String>
     <sys:String x:Key="ic.sellFlea">En iyisi flea: {0}</sys:String>
     <sys:String x:Key="ic.sellTrader">En iyisi {0}: {1}</sys:String>
@@ -483,6 +495,8 @@
     <sys:String x:Key="s.map.card.wiki">Görevi wikide aç ↗</sys:String>
     <sys:String x:Key="s.map.card.others">Diğer hedefler</sys:String>
     <sys:String x:Key="t.map.pick">Konum okundu: harita penceresinden haritayı seç (ya da raidi başlat).</sys:String>
+    <sys:String x:Key="t.map.wrong">Konumun {0} haritasında değil: doğru haritayı seç (ya da raidi başlat), konumun orada görünür.</sys:String>
+    <sys:String x:Key="s.gps.noPosition">Son ekran görüntüsünün adında konum yok. Oyunun kendi ekran görüntüsü tuşuyla ve raid içindeyken al (menüde, hideout'ta ya da başka bir programla alınanlarda konum olmaz).</sys:String>
     <sys:String x:Key="t.map.noShot">{0} içinde konumlu ekran görüntüsü yok.</sys:String>
     <sys:String x:Key="t.map.noFolder">Ekran görüntüsü klasörü bulunamadı: {0}</sys:String>
     <sys:String x:Key="s.map.set.autoOpen">Ekran görüntüsü alınca haritayı aç (Esc seni oyuna geri döndürür)</sys:String>
@@ -624,7 +638,7 @@
     <sys:String x:Key="s.help.q5.q">Çift O raid'i başlatmıyor.</sys:String>
     <sys:String x:Key="s.help.q5.a">Otomatik algılamanın açık olduğunu ("Raid'e giriyorum" sayfası), oyunun İngilizce olduğunu ve sağ üstteki exfil listesinin üstünde bir şey olmadığını kontrol et. Sadece o haritada olan bir exfil gerekir; emin değilse bekler. Haritayı her zaman Ctrl+Shift+R ile seçebilirsin.</sys:String>
     <sys:String x:Key="s.help.q6.q">Harita nerede olduğumu göstermiyor.</sys:String>
-    <sys:String x:Key="s.help.q6.a">Oyunda atadığın tuşla ekran görüntüsü al: konumun dosya adındadır. Oyun İçi GPS sayfasında GPS'in açık olduğundan ve ekran görüntüsü klasörünün oyunun kaydettiği klasör olduğundan emin ol.</sys:String>
+    <sys:String x:Key="s.help.q6.a">Sırayla bak: 1) Ekran görüntüsünü oyunun kendi tuşuyla (oyunda Ayarlar → Kontroller) ve raid içindeyken al; Steam, NVIDIA ya da Windows'un aldığı görüntülerde konum yoktur. 2) Oyun İçi GPS açık mı, klasör oyunun kaydettiği klasör mü? 3) Doğru harita seçili mi? Raid algılanmadıysa haritayı kendin seç. 4) Oyun Tam ekran ise üstünde hiçbir şey görünmez: Çerçevesiz yap ya da haritayı "Uygulama içi" kullan. 5) Klasör hiç oluşmuyorsa Windows'un Denetimli klasör erişimi oyunun kaydetmesini engelliyor olabilir.</sys:String>
     <sys:String x:Key="s.help.q7.q">İlerlememi kaybetmeden nasıl güncellerim?</sys:String>
     <sys:String x:Key="s.help.q7.a">Yeni sürüm bulununca çıkan Güncelle düğmesini kullan: ilerleme korunur. Elle güncellerken exe'nin yanındaki data\profiles klasörünü yeni sürüme kopyala ya da Ayarlar'daki Dışa aktar / İçe aktar'ı kullan.</sys:String>
     <sys:String x:Key="s.help.q8.q">Verilerim nerede tutuluyor? Bir yere gönderiliyor mu?</sys:String>

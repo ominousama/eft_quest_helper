@@ -11,6 +11,10 @@ public enum SellPlace { None, Flea, Trader }
 public sealed record ItemAdvice(FleaItem Item, IReadOnlyList<ItemQuestUse> Quests, SellPlace Sell, int? SellPrice)
 {
     public bool Keep => Quests.Count > 0;
+    /// <summary>Hideout upgrades not built yet that take the item; null when the hideout data is missing.</summary>
+    public IReadOnlyList<HideoutUse>? HideoutLeft { get; init; }
+    /// <summary>The player marked hideout levels: <see cref="HideoutLeft"/> is what is left, not the whole hideout.</summary>
+    public bool HideoutMarked { get; init; }
 }
 
 public static class ItemAdvisor
@@ -23,7 +27,11 @@ public static class ItemAdvisor
     public static ItemAdvice Advise(FleaItem item, IEnumerable<Quest> quests, Progress progress)
     {
         var (sell, price) = BestSale(item);
-        return new ItemAdvice(item, QuestUses(item.Id, quests, progress), sell, price);
+        return new ItemAdvice(item, QuestUses(item.Id, quests, progress), sell, price)
+        {
+            HideoutLeft = item.Hideout == null ? null : HideoutNeeds.Left(item.Hideout, progress.Hideout),
+            HideoutMarked = progress.Hideout.Count > 0,
+        };
     }
 
     /// <summary>Quests not done yet that need the item: active ones first, then the ones open now, then by level.</summary>

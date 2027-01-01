@@ -78,7 +78,7 @@ public class FleaMarketTests
     public void Hideout_ListsUpgradesByLevelWithTranslatedStations()
     {
         var uses = ParseHideout(Hideout, """{"data":{"area_1":"Su toplayıcı"}}""")!["gpu"];
-        Assert.Equal([new("Su toplayıcı", 1, 2, false), new("Su toplayıcı", 2, 3, true)], uses);
+        Assert.Equal([new("s1", "Su toplayıcı", 1, 2, false), new("s1", "Su toplayıcı", 2, 3, true)], uses);
         Assert.Equal("water collector", ParseHideout(Hideout)!["gpu"][0].Station);
     }
 

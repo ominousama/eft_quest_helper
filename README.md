@@ -157,7 +157,7 @@ When you take a screenshot in raid, the game writes your position into the file 
 - **Three ways to show it** (In-Game GPS page): the **in-game overlay** map window above; a **round mini map** in a screen corner you pick, up for a few seconds after each screenshot (size, zoom, north up or turning with you; clicks go through to the game); or **in app**, a *Map* page under In-Game GPS that stays on, for a second monitor.
 - **What it shows:** a red arrow where you are and which way you face, a dashed path of this raid's screenshots, the exfils (PMC / Scav / shared, transits) and the spots of your **active** quests' objectives (hover for the quest; done objectives disappear).
 - **Floors.** The floor follows your height (e.g. the 2nd floor of the Customs dorms); pick one by hand from the list if you like.
-- **Follows the raid.** The map follows the raid's map (picked, or found by the double <kbd>O</kbd>); without a raid, pick the map in the window. Wheel zooms, dragging looks around, **◎** centres on you again, **⟳** reads the last screenshot again.
+- **Follows the raid.** The map follows the raid's map (picked, or found by the double <kbd>O</kbd>); without a raid (or when you are not on that map) the map is found from your position when that is clear, else pick it in the window. Wheel zooms, dragging looks around, **◎** centres on you again, **⟳** reads the last screenshot again.
 - **Map pictures** are tarkov.dev's maps (vector maps, satellite tiles where there is no vector map), downloaded the first time a map opens and kept on disk, so they work offline afterwards. Positions of exfils and quest spots come from tarkov.dev (`tools/scraper/fetch_maps.py` → `data/maps.json`).
 - The folder is `Documents\Escape from Tarkov\Screenshots`; another folder can be set under **Settings → Map and position**.
 
@@ -197,7 +197,7 @@ Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> in game to check what an ite
 Hover an item in your stash or a loot container and press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>: a small card opens next to the mouse.
 
 - **KEEP · needed for N quests**: the unfinished quests that ask for the item (hand over, plant, or bring into the raid), with the amount and *FiR*. Your active quests come first, then the ones you can start now, then the locked ones with their level.
-- **Hideout**: how many the hideout upgrades take in total, and which ones (station, level, amount, *FiR*). The app doesn't know what you have already built, so every level counts. The list is downloaded from tarkov.dev together with the prices.
+- **Hideout**: how many the hideout upgrades take in total, and which ones (station, level, amount, *FiR*). Levels you marked as built on the **Hideout** page are left out (nothing marked: every level counts). The list is downloaded from tarkov.dev together with the prices.
 - **No quest needs it**: where it sells best. That is the flea price, unless a trader pays at least 85 % of it (no fee, no waiting), and *Can't be sold on flea* for banned items.
 - The card closes when the mouse moves away (or after 12 s). It never takes focus or clicks.
 - **Settings → Item check → Open without the hotkey**: the card opens by itself when the mouse rests on an item while the game is in front.

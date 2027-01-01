@@ -42,6 +42,8 @@ public sealed partial class MainViewModel : ObservableObject
         ItemCheck = CreateItemChecker();
         Detector = CreateDetector();
         Screenshots.Captured += OnNewScreenshot;
+        Screenshots.WithoutPosition += () => ShotWithoutPosition = true;
+        Screenshots.FolderChanged += () => OnPropertyChanged(nameof(GpsStatus));
         Screenshots.CleanupBlocked += () => Toast = Loc.T("t.map.cleanupBlocked");
         _raidClock.Tick += OnRaidClockTick;
         _currentProfile = _store.Profile;
@@ -1107,6 +1109,7 @@ public sealed partial class MainViewModel : ObservableObject
         RefreshActive();
         RefreshTicket();
         RefreshStory();
+        RefreshHideout();
         NotifyDetail();
     }
 

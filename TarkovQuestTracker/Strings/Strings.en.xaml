@@ -21,6 +21,16 @@
     <sys:String x:Key="s.items.search">Search items (e.g. Salewa, GPU)</sys:String>
     <sys:String x:Key="s.items.hideDone">Hide completed</sys:String>
     <sys:String x:Key="s.items.firOnly">FIR only</sys:String>
+    <sys:String x:Key="s.tab.hideout">Hideout</sys:String>
+    <sys:String x:Key="h.desc">Click the level you have built; the ones below it count as built too. Clicking the highest marked level again takes it back. The item check card then shows only what is left. PvP and PvE are kept apart.</sys:String>
+    <sys:String x:Key="h.loading">Loading the hideout data (tarkov.dev)…</sys:String>
+    <sys:String x:Key="h.none">The hideout data could not be downloaded (tarkov.dev). Check your connection, then open this page again.</sys:String>
+    <sys:String x:Key="h.summary">{0} / {1} levels built · {2} different items left</sys:String>
+    <sys:String x:Key="h.next">Level {0} takes:</sys:String>
+    <sys:String x:Key="h.nextFree">Level {0} takes no items</sys:String>
+    <sys:String x:Key="h.done">✔ Complete</sys:String>
+    <sys:String x:Key="h.left">All items left</sys:String>
+    <sys:String x:Key="h.level.tip">Built up to this level (click again: take it back)</sys:String>
     <sys:String x:Key="s.tab.active">Active Quests</sys:String>
     <sys:String x:Key="s.tab.settings">Settings</sys:String>
     <sys:String x:Key="s.set.tab.keys">Shortcuts</sys:String>
@@ -300,6 +310,8 @@
     <sys:String x:Key="ic.active">active</sys:String>
     <sys:String x:Key="ic.locked">locked</sys:String>
     <sys:String x:Key="ic.hideout">Hideout · {0} in total for all levels</sys:String>
+    <sys:String x:Key="ic.hideoutLeft">Hideout · {0} more needed</sys:String>
+    <sys:String x:Key="ic.hideoutDone">Hideout · those levels are built, not needed any more</sys:String>
     <sys:String x:Key="ic.noHideout">The hideout doesn't need it</sys:String>
     <sys:String x:Key="ic.sellFlea">Best sold on flea: {0}</sys:String>
     <sys:String x:Key="ic.sellTrader">Best sold to {0}: {1}</sys:String>
@@ -483,6 +495,8 @@
     <sys:String x:Key="s.map.card.wiki">Open the quest on the wiki ↗</sys:String>
     <sys:String x:Key="s.map.card.others">Other objectives</sys:String>
     <sys:String x:Key="t.map.pick">Position read: pick the map on the map window (or start the raid).</sys:String>
+    <sys:String x:Key="t.map.wrong">Your position is not on {0}: pick the right map (or start the raid) and it shows there.</sys:String>
+    <sys:String x:Key="s.gps.noPosition">The last screenshot has no position in its name. Take it with the game's own screenshot key while in raid (menu and hideout screenshots, and other programs' ones, have none).</sys:String>
     <sys:String x:Key="t.map.noShot">No screenshot with a position in {0} yet.</sys:String>
     <sys:String x:Key="t.map.noFolder">Screenshot folder not found: {0}</sys:String>
     <sys:String x:Key="s.map.set.autoOpen">Open the map when I take a screenshot (Esc takes you back to the game)</sys:String>
@@ -624,7 +638,7 @@
     <sys:String x:Key="s.help.q5.q">The double O does not start the raid.</sys:String>
     <sys:String x:Key="s.help.q5.a">Check that auto detection is on (Entering a raid page), the game is in English, and nothing covers the exfil list in the top-right corner. It needs an exfil that only that map has, so it waits when it is not sure. You can always pick the map with Ctrl+Shift+R.</sys:String>
     <sys:String x:Key="s.help.q6.q">The map does not show where I am.</sys:String>
-    <sys:String x:Key="s.help.q6.a">Take a screenshot with the key you bound in the game: your position is in the file name. Make sure the GPS is on and the screenshot folder on the In-Game GPS page is the one the game saves to.</sys:String>
+    <sys:String x:Key="s.help.q6.a">Check in order: 1) Take the screenshot with the game's own key (in game Settings → Controls) while in raid; Steam, NVIDIA and Windows screenshots have no position. 2) Is In-Game GPS on, and is the folder the one the game saves to? 3) Is the right map picked? If the raid was not detected, pick it yourself. 4) In Fullscreen nothing can show over the game: use Borderless, or the "In app" map. 5) If the folder never appears, Windows' Controlled folder access may be stopping the game from saving.</sys:String>
     <sys:String x:Key="s.help.q7.q">How do I update without losing my progress?</sys:String>
     <sys:String x:Key="s.help.q7.a">Use the Update button when a new version is found: progress stays. For a manual update, copy the data\profiles folder next to the exe into the new version, or use Export / Import in Settings.</sys:String>
     <sys:String x:Key="s.help.q8.q">Where is my data stored? Is anything sent anywhere?</sys:String>

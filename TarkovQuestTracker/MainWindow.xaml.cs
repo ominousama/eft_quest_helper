@@ -51,11 +51,12 @@ public partial class MainWindow : Window
 
     GridLength _detailWidth;
 
-    /// <summary>The story, map and help pages are wide: the quest detail panel on the right steps aside for them.</summary>
+    /// <summary>The story, map, hideout and help pages are wide: the quest detail panel on the right steps aside for them.</summary>
     void Pages_SelectionChanged(object sender, SelectionChangedEventArgs e)
     {
         if (e.Source != Pages) return;  // lists inside the pages raise this too
-        var wide = StoryTab.IsSelected || MapTab.IsSelected || HelpTab.IsSelected;
+        if (HideoutTab.IsSelected) _ = _vm.LoadHideoutAsync();
+        var wide = StoryTab.IsSelected || MapTab.IsSelected || HideoutTab.IsSelected || HelpTab.IsSelected;
         if (wide == (DetailPanel.Visibility != Visibility.Visible)) return;
         DetailPanel.Visibility = DetailSplitter.Visibility = wide ? Visibility.Collapsed : Visibility.Visible;
         if (wide)

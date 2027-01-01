@@ -101,15 +101,19 @@ public sealed partial class MainViewModel
 
     bool _followingCapture;
 
-    partial void OnMapNameChanged(string? value)
+    partial void OnMapNameChanged(string? oldValue, string? newValue)
     {
         OnPropertyChanged(nameof(GpsStatus));
         if (_followingCapture) return;
-        // another map: the old position and path were on the old one
         PlayerTrail.Clear();
-        PlayerPosition = null;
+        // a position that waited for its map to be picked (none was set, or a wrong one) shows on it now;
+        // any other was on the old map
+        if (PlayerPosition is { } p && !IsOn(oldValue, p) && IsOn(newValue, p)) PlayerTrail.Add(p);
+        else PlayerPosition = null;
         MapChanged?.Invoke();
     }
+
+    bool IsOn(string? map, ScreenshotPosition p) => map != null && MapData.TryGetValue(map, out var m) && MapLocator.Holds(m, p);
 
     /// <summary>A raid started (picked or detected): the map window follows it with a fresh path.</summary>
     void FollowRaidMap(string? map)
@@ -128,10 +132,13 @@ public sealed partial class MainViewModel
 
     void OnScreenshot(ScreenshotPosition p)
     {
+        ShotWithoutPosition = false;
+        var raid = RaidMap is { } r && MapData.ContainsKey(r) ? r : null;
+        var found = MapLocator.Find(MapData, p, raid, MapName);
         _followingCapture = true;
         try
         {
-            var map = RaidMap is { } raid && MapData.ContainsKey(raid) ? raid : MapName ?? GuessMap(p);
+            var map = found ?? raid ?? MapName;
             if (map != MapName)
             {
                 PlayerTrail.Clear();
@@ -147,6 +154,7 @@ public sealed partial class MainViewModel
         PlayerPosition = p;
         MapChanged?.Invoke();
         if (MapName == null) Toast = Loc.T("t.map.pick");
+        else if (found == null) Toast = Loc.F("t.map.wrong", MapName);
     }
 
     /// <summary>A screenshot taken just now in game (the folder watcher, not the "read again" button).</summary>
@@ -156,18 +164,10 @@ public sealed partial class MainViewModel
         if (Settings.MapOpenOnScreenshot) MapShowRequested?.Invoke();
     }
 
-    /// <summary>With no raid and no map picked: the only map whose picture holds the point, if just one does.</summary>
-    string? GuessMap(ScreenshotPosition p)
-    {
-        var holding = MapData.Values.Where(m =>
-        {
-            var b = m.Bounds;
-            return b.Length == 2
-                   && p.X >= Math.Min(b[0][0], b[1][0]) && p.X <= Math.Max(b[0][0], b[1][0])
-                   && p.Z >= Math.Min(b[0][1], b[1][1]) && p.Z <= Math.Max(b[0][1], b[1][1]);
-        }).ToList();
-        return holding.Count == 1 ? holding[0].Name : null;
-    }
+    /// <summary>The newest picture in the folder came without a position (menu, hideout, another program): the status line says so.</summary>
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(GpsStatus))]
+    private bool _shotWithoutPosition;
 
     /// <summary>Reads the newest screenshot in the folder again (the window's "last position" button).</summary>
     [RelayCommand]
@@ -226,6 +226,7 @@ public sealed partial class MainViewModel
     public string GpsStatus =>
         !MapTracking ? Loc.T("s.map.off")
         : !Screenshots.FolderExists ? Loc.F("s.map.noFolder", Screenshots.Folder)
+        : ShotWithoutPosition ? Loc.T("s.gps.noPosition")
         : PlayerPosition is not { } p ? Loc.T("s.gps.waiting")
         : Loc.F("s.gps.pos", p.Taken.ToString("HH:mm"), MapName ?? Loc.T("s.gps.noMap"),
                 p.X.ToString("0", System.Globalization.CultureInfo.InvariantCulture),

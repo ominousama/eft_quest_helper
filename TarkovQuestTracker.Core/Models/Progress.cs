@@ -16,6 +16,8 @@ public sealed class Progress
     public TicketProgress Ticket { get; set; } = new();
     /// <summary>Choices made inside the story chapters (the story page); The Ticket's own choices stay in <see cref="Ticket"/>.</summary>
     public StoryProgress Story { get; set; } = new();
+    /// <summary>Hideout levels already built: tarkov.dev station id → level (stations not built yet are left out).</summary>
+    public Dictionary<string, int> Hideout { get; set; } = [];
     public DateTime UpdatedAt { get; set; } = DateTime.UtcNow;
 
     public static string ObjectiveKey(string questId, string objectiveId) => $"{questId}/{objectiveId}";

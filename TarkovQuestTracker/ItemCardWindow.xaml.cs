@@ -70,7 +70,7 @@ public partial class ItemCardWindow : Window
         More.Text = advice.Quests.Count > MaxQuests ? Loc.F("ic.more", advice.Quests.Count - MaxQuests) : "";
         More.Visibility = More.Text.Length > 0 ? Visibility.Visible : Visibility.Collapsed;
 
-        FillHideout(item.Hideout);
+        FillHideout(advice);
 
         Sell.Text = advice.Sell switch
         {
@@ -95,14 +95,17 @@ public partial class ItemCardWindow : Window
     }
 
     /// <summary>
-    /// How many the whole hideout takes and which upgrades take them. The app does not know what is already built, so
-    /// every level counts. Hidden while the hideout file is missing (offline): that is not "not needed".
+    /// How many the hideout upgrades still take and which ones: the levels marked as built on the Hideout page are left
+    /// out. Hidden while the hideout file is missing (offline): that is not "not needed".
     /// </summary>
-    void FillHideout(IReadOnlyList<HideoutUse>? uses)
+    void FillHideout(ItemAdvice advice)
     {
+        var uses = advice.HideoutLeft;
         Hideout.Visibility = uses == null ? Visibility.Collapsed : Visibility.Visible;
         if (uses == null) return;
-        HideoutTotal.Text = uses.Count > 0 ? Loc.F("ic.hideout", uses.Sum(u => u.Count).ToString("N0")) : Loc.T("ic.noHideout");
+        HideoutTotal.Text = uses.Count > 0
+            ? Loc.F(advice.HideoutMarked ? "ic.hideoutLeft" : "ic.hideout", uses.Sum(u => u.Count).ToString("N0"))
+            : Loc.T(advice.Item.Hideout is { Count: > 0 } ? "ic.hideoutDone" : "ic.noHideout");
         HideoutTotal.Foreground = Res(uses.Count > 0 ? "WarnBrush" : "MutedBrush");
         var levels = uses.Select(u => $"{u.Station} {u.Level}: ×{u.Count:N0}" + (u.Fir ? " FiR" : ""));
         HideoutLevels.Text = string.Join("  ·  ", levels);

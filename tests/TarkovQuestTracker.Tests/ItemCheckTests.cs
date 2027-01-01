@@ -106,6 +106,21 @@ public class ItemCheckTests
     }
 
     [Fact]
+    public void Advise_CountsOnlyHideoutLevelsNotBuilt()
+    {
+        var item = new FleaItem { Id = "x", Name = "x", Hideout = [new("a", "A", 1, 2, false), new("a", "A", 2, 5, true), new("b", "B", 1, 1, false)] };
+        int? Left(Progress p) => ItemAdvisor.Advise(item, [], p).HideoutLeft?.Sum(u => u.Count);
+
+        Assert.Equal(8, Left(new Progress()));
+        Assert.Equal(6, Left(new Progress { Hideout = { ["a"] = 1 } }));
+        Assert.Equal(0, Left(new Progress { Hideout = { ["a"] = 2, ["b"] = 1 } }));
+        Assert.Null(ItemAdvisor.Advise(Gpu, [], new Progress()).HideoutLeft);  // no hideout data
+
+        var station = HideoutNeeds.Stations([item])[0];
+        Assert.Equal(("a", 2, 2), (station.Id, station.MaxLevel, station.Parts.Count));
+    }
+
+    [Fact]
     public void Advise_FindsAlternativeItems()
     {
         var quests = new[] { Quest("any", Need("ledx", 1, false, "gpu")) };
