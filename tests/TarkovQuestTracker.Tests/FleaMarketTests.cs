@@ -58,6 +58,53 @@ public class FleaMarketTests
         Assert.True(items.Single(i => i.Id == "dog").FleaBanned);
     }
 
+    const string Hideout = """
+        {"data":{
+          "s1":{"name":"area_1","normalizedName":"water-collector","levels":[
+            {"level":2,"itemRequirements":[{"item":"gpu","count":3,"attributes":{"foundInRaid":true}}]},
+            {"level":1,"itemRequirements":[{"item":"gpu","count":2,"attributes":{"foundInRaid":false}}]}]},
+          "s2":{"name":"area_2","normalizedName":"stash","levels":[{"level":1,"itemRequirements":[]}]}
+        }}
+        """;
+
+    static IReadOnlyDictionary<string, IReadOnlyList<HideoutUse>>? ParseHideout(string json, string? names = null)
+    {
+        using var hideout = JsonDocument.Parse(json);
+        using var table = names == null ? null : JsonDocument.Parse(names);
+        return HideoutNeeds.Parse(hideout.RootElement, table?.RootElement);
+    }
+
+    [Fact]
+    public void Hideout_ListsUpgradesByLevelWithTranslatedStations()
+    {
+        var uses = ParseHideout(Hideout, """{"data":{"area_1":"Su toplayıcı"}}""")!["gpu"];
+        Assert.Equal([new("Su toplayıcı", 1, 2, false), new("Su toplayıcı", 2, 3, true)], uses);
+        Assert.Equal("water collector", ParseHideout(Hideout)!["gpu"][0].Station);
+    }
+
+    [Theory]
+    [InlineData("{}")]
+    [InlineData("""{"data":{}}""")]
+    public void Hideout_WithoutStationsIsUnknown(string json) => Assert.Null(ParseHideout(json));
+
+    [Fact]
+    public async Task Hideout_UnknownUntilItsFileIsThereThenEmptyForOtherItems()
+    {
+        var market = LocalMarket(DateTime.UtcNow, out var folder);
+        try
+        {
+            Assert.All((await market.LoadAsync(GameMode.Pve, "tr"))!, i => Assert.Null(i.Hideout));
+            File.WriteAllText(Path.Combine(folder, "pve", "hideout.json"), Hideout);
+            var items = (await new FleaMarket(folder).LoadAsync(GameMode.Pve, "tr"))!;
+            Assert.Equal(5, items.Single(i => i.Id == "gpu").Hideout!.Sum(u => u.Count));
+            Assert.Empty(items.Single(i => i.Id == "led").Hideout!);
+        }
+        finally
+        {
+            Directory.Delete(folder, true);
+        }
+    }
+
     [Fact]
     public void Search_NeedsThreeLetters()
     {

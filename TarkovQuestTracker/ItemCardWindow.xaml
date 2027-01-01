@@ -27,6 +27,11 @@
             </ItemsControl>
             <TextBlock x:Name="More" Style="{StaticResource Muted}" FontSize="11" />
 
+            <StackPanel x:Name="Hideout" Margin="0,6,0,0">
+                <TextBlock x:Name="HideoutTotal" FontSize="12" FontWeight="SemiBold" TextWrapping="Wrap" />
+                <TextBlock x:Name="HideoutLevels" Style="{StaticResource Muted}" FontSize="11" TextWrapping="Wrap" Margin="0,1,0,0" />
+            </StackPanel>
+
             <Border Height="1" Background="#33C2AE72" Margin="0,7,0,6" />
             <TextBlock x:Name="Sell" FontSize="12" FontWeight="SemiBold" TextWrapping="Wrap" />
             <TextBlock x:Name="Prices" Style="{StaticResource Muted}" FontSize="11" TextWrapping="Wrap" Margin="0,2,0,0" />

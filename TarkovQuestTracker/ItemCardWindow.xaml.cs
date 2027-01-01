@@ -70,6 +70,8 @@ public partial class ItemCardWindow : Window
         More.Text = advice.Quests.Count > MaxQuests ? Loc.F("ic.more", advice.Quests.Count - MaxQuests) : "";
         More.Visibility = More.Text.Length > 0 ? Visibility.Visible : Visibility.Collapsed;
 
+        FillHideout(item.Hideout);
+
         Sell.Text = advice.Sell switch
         {
             SellPlace.Flea => Loc.F("ic.sellFlea", FleaSearchWindow.Rub(advice.SellPrice)),
@@ -90,6 +92,21 @@ public partial class ItemCardWindow : Window
 
         var at = _vm.Flea.UpdatedAt(_vm.Settings.Mode);
         Footer.Text = Loc.F("flea.source", _vm.ModeText, at is { } t ? t.ToLocalTime().ToString("HH:mm") : "—");
+    }
+
+    /// <summary>
+    /// How many the whole hideout takes and which upgrades take them. The app does not know what is already built, so
+    /// every level counts. Hidden while the hideout file is missing (offline): that is not "not needed".
+    /// </summary>
+    void FillHideout(IReadOnlyList<HideoutUse>? uses)
+    {
+        Hideout.Visibility = uses == null ? Visibility.Collapsed : Visibility.Visible;
+        if (uses == null) return;
+        HideoutTotal.Text = uses.Count > 0 ? Loc.F("ic.hideout", uses.Sum(u => u.Count).ToString("N0")) : Loc.T("ic.noHideout");
+        HideoutTotal.Foreground = Res(uses.Count > 0 ? "WarnBrush" : "MutedBrush");
+        var levels = uses.Select(u => $"{u.Station} {u.Level}: ×{u.Count:N0}" + (u.Fir ? " FiR" : ""));
+        HideoutLevels.Text = string.Join("  ·  ", levels);
+        HideoutLevels.Visibility = uses.Count > 0 ? Visibility.Visible : Visibility.Collapsed;
     }
 
     /// <summary>

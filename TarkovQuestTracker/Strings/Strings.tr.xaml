@@ -284,7 +284,7 @@
     <sys:String x:Key="s.flea.title">FLEA MARKET</sys:String>
     <sys:String x:Key="s.flea.esc">Esc: oyuna dön</sys:String>
     <sys:String x:Key="s.flea.placeholder">Eşya adı yaz (en az 3 harf)…</sys:String>
-    <sys:String x:Key="s.keys.item">Eşya kontrolü: oyunda farenin altındaki eşyayı okur, yanında küçük bir kart açar. Kartta eşyanın hâlâ bir görevde lazım olup olmadığı ("SAKLA") ve en iyi nerede satılacağı yazar. Fareyi uzaklaştırınca kapanır.</sys:String>
+    <sys:String x:Key="s.keys.item">Eşya kontrolü: oyunda farenin altındaki eşyayı okur, yanında küçük bir kart açar. Kartta eşyanın hâlâ bir görevde lazım olup olmadığı ("SAKLA"), hideout için kaç tane gerektiği ve en iyi nerede satılacağı yazar. Fareyi uzaklaştırınca kapanır.</sys:String>
     <sys:String x:Key="s.keys.scan">Görevleri oku: oyunda Tasks ekranı açıkken basınca ekrandaki görev adlarını bir kez okur; listeyi sen onaylarsın (Görevleri Oku sayfası).</sys:String>
     <sys:String x:Key="s.keys.changeTip">Değiştirmek için tıkla, sonra yeni tuş kombinasyonuna bas. Esc vazgeçer.</sys:String>
     <sys:String x:Key="s.keys.press">Tuşa bas… (Esc: vazgeç)</sys:String>
@@ -299,6 +299,8 @@
     <sys:String x:Key="ic.anyOf">{0} eşyadan herhangi biri</sys:String>
     <sys:String x:Key="ic.active">aktif</sys:String>
     <sys:String x:Key="ic.locked">kilitli</sys:String>
+    <sys:String x:Key="ic.hideout">Hideout · tüm seviyeler için toplam {0} tane</sys:String>
+    <sys:String x:Key="ic.noHideout">Hideout'ta gerekmiyor</sys:String>
     <sys:String x:Key="ic.sellFlea">En iyisi flea: {0}</sys:String>
     <sys:String x:Key="ic.sellTrader">En iyisi {0}: {1}</sys:String>
     <sys:String x:Key="ic.sellNone">Flea'da da tüccarlarda da satılmıyor</sys:String>

@@ -284,7 +284,7 @@
     <sys:String x:Key="s.flea.title">FLEA MARKET</sys:String>
     <sys:String x:Key="s.flea.esc">Esc: back to game</sys:String>
     <sys:String x:Key="s.flea.placeholder">Type an item name (at least 3 letters)…</sys:String>
-    <sys:String x:Key="s.keys.item">Item check: reads the item under the mouse in game and opens a small card next to it. The card says whether a quest still needs the item ("KEEP") and where it sells best. It closes when the mouse moves away.</sys:String>
+    <sys:String x:Key="s.keys.item">Item check: reads the item under the mouse in game and opens a small card next to it. The card says whether a quest still needs the item ("KEEP"), how many the hideout takes and where it sells best. It closes when the mouse moves away.</sys:String>
     <sys:String x:Key="s.keys.scan">Read quests: press it with the in-game Tasks screen open and the quest names on screen are read once; you confirm the list (Read Quests page).</sys:String>
     <sys:String x:Key="s.keys.changeTip">Click to change, then press the new key combination. Esc cancels.</sys:String>
     <sys:String x:Key="s.keys.press">Press keys… (Esc: cancel)</sys:String>
@@ -299,6 +299,8 @@
     <sys:String x:Key="ic.anyOf">any of {0} items</sys:String>
     <sys:String x:Key="ic.active">active</sys:String>
     <sys:String x:Key="ic.locked">locked</sys:String>
+    <sys:String x:Key="ic.hideout">Hideout · {0} in total for all levels</sys:String>
+    <sys:String x:Key="ic.noHideout">The hideout doesn't need it</sys:String>
     <sys:String x:Key="ic.sellFlea">Best sold on flea: {0}</sys:String>
     <sys:String x:Key="ic.sellTrader">Best sold to {0}: {1}</sys:String>
     <sys:String x:Key="ic.sellNone">Neither the flea nor the traders buy it</sys:String>

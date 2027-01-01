@@ -197,6 +197,7 @@ Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> in game to check what an ite
 Hover an item in your stash or a loot container and press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>: a small card opens next to the mouse.
 
 - **KEEP · needed for N quests**: the unfinished quests that ask for the item (hand over, plant, or bring into the raid), with the amount and *FiR*. Your active quests come first, then the ones you can start now, then the locked ones with their level.
+- **Hideout**: how many the hideout upgrades take in total, and which ones (station, level, amount, *FiR*). The app doesn't know what you have already built, so every level counts. The list is downloaded from tarkov.dev together with the prices.
 - **No quest needs it**: where it sells best. That is the flea price, unless a trader pays at least 85 % of it (no fee, no waiting), and *Can't be sold on flea* for banned items.
 - The card closes when the mouse moves away (or after 12 s). It never takes focus or clicks.
 - **Settings → Item check → Open without the hotkey**: the card opens by itself when the mouse rests on an item while the game is in front.

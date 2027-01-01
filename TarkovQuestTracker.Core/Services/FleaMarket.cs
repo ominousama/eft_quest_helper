@@ -26,6 +26,8 @@ public sealed class FleaItem
     public bool FleaBanned { get; init; }
     public string? BestTrader { get; init; }
     public int? BestTraderPrice { get; init; }
+    /// <summary>Hideout upgrades that take the item, lowest level first; null when the hideout file was not downloaded.</summary>
+    public IReadOnlyList<HideoutUse>? Hideout { get; init; }
 
     public int Slots => Math.Max(1, Width * Height);
     /// <summary>Last flea price, or the 24 h average when nobody is selling right now.</summary>
@@ -148,6 +150,7 @@ public sealed class FleaMarket(string folder)
             catch (Exception e) when (IsDownloadError(e)) { }
         }
         await Task.WhenAll(Get("items"), Get("items_en"), Optional($"traders_{lang}"),
+                           Optional("hideout"), Optional($"hideout_{lang}"),
                            lang == "en" ? Task.CompletedTask : Optional($"items_{lang}"));
         // stamp last, so a half-finished download never looks fresh
         File.WriteAllText(MetaPath(mode), JsonSerializer.Serialize(new Meta { UpdatedAt = DateTime.UtcNow }));
@@ -195,7 +198,10 @@ public sealed class FleaMarket(string folder)
         // translations are optional: English names / trader ids when missing
         using var local = lang == "en" ? null : await ReadJsonAsync(Path.Combine(dir, $"items_{lang}.json"));
         using var traders = await ReadJsonAsync(Path.Combine(dir, $"traders_{lang}.json"));
-        return Parse(items.RootElement, en.RootElement, local?.RootElement, traders?.RootElement);
+        using var hideout = await ReadJsonAsync(Path.Combine(dir, "hideout.json"));
+        using var stations = await ReadJsonAsync(Path.Combine(dir, $"hideout_{lang}.json"));
+        return Parse(items.RootElement, en.RootElement, local?.RootElement, traders?.RootElement,
+                     hideout is null ? null : HideoutNeeds.Parse(hideout.RootElement, stations?.RootElement));
     }
 
     static async Task<JsonDocument?> ReadJsonAsync(string path)
@@ -214,7 +220,8 @@ public sealed class FleaMarket(string folder)
     /// Builds the list from the dumps: <c>{"data":{"items":{id:{...}}}}</c> plus the
     /// <c>{"data":{"&lt;id&gt; Name": "..."}}</c> translation tables.
     /// </summary>
-    public static IReadOnlyList<FleaItem> Parse(JsonElement items, JsonElement english, JsonElement? local, JsonElement? traders)
+    public static IReadOnlyList<FleaItem> Parse(JsonElement items, JsonElement english, JsonElement? local, JsonElement? traders,
+                                                IReadOnlyDictionary<string, IReadOnlyList<HideoutUse>>? hideout = null)
     {
         var en = english.GetProperty("data");
         var loc = local?.GetProperty("data");
@@ -249,9 +256,10 @@ public sealed class FleaMarket(string folder)
             var banned = i.TryGetProperty("types", out var types) && types.ValueKind == JsonValueKind.Array
                          && types.EnumerateArray().Any(x => x.ValueKind == JsonValueKind.String && x.GetString() == "noFlea");
 
+            var id = Str(i, "id") ?? p.Name;
             list.Add(new FleaItem
             {
-                Id = Str(i, "id") ?? p.Name,
+                Id = id,
                 Name = name,
                 ShortName = shortName,
                 EnglishName = enName,
@@ -267,6 +275,7 @@ public sealed class FleaMarket(string folder)
                 FleaBanned = banned,
                 BestTrader = bestTrader,
                 BestTraderPrice = bestPrice,
+                Hideout = hideout == null ? null : hideout.GetValueOrDefault(id) ?? [],
                 Words = new[] { name, enName, shortName, enShort }
                     .SelectMany(x => SearchService.Normalize(x).Split(' ', StringSplitOptions.RemoveEmptyEntries)).Distinct().ToArray(),
                 ShortKeys = new[] { shortName, enShort }.Select(x => SearchService.Normalize(x).Replace(" ", "")).Distinct().ToArray(),
