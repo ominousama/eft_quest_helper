@@ -1,0 +1,20 @@
+{
+ "id": "sunset-of-the-old-world-part-1",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "End of the Line'da laboratuvar toplantı odalarından birindeki sunucu kabinine güvenli flash belleği sakla",
+   "details": [
+    "(İsteğe bağlı) End of the Line'da sunucu odasının yanındaki çıkmazda bulunan TerraGroup toplantı odasını incele",
+    "(İsteğe bağlı) End of the Line'da TerraGroup açık ofisini incele",
+    "(İsteğe bağlı) End of the Line'da ofislerin yanındaki TerraGroup toplantı odasını incele"
+   ]
+  },
+  {
+   "id": "o2",
+   "text": "Haritadan sağ çık",
+   "details": []
+  }
+ ],
+ "guide": "Rehber henüz eklenmedi."
+}

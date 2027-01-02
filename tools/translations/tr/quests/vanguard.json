@@ -1,0 +1,20 @@
+{
+ "id": "vanguard",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Interchange ya da Streets of Tarkov'da 10 Scav öldür",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Customs'ta 7 Scav öldür",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "Shoreline'da 7 Scav öldür",
+   "details": []
+  }
+ ]
+}

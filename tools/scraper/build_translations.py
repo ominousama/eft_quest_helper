@@ -26,7 +26,7 @@ def main():
 
     problems, count = [], 0
     for f in sorted(src_dir.rglob("*.json")):
-        tr = json.loads(f.read_text(encoding="utf-8"))
+        tr = json.loads(f.read_text(encoding="utf-8-sig"))  # some editors save a BOM
         q = en.get(tr["id"])
         if q is None:
             problems.append(f"{f.name}: unknown quest id {tr['id']}")

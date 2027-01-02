@@ -1,0 +1,21 @@
+{
+ "id": "strategic-reserve-bunker",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "End of the Line'da RUAF kontrol noktasını incele",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "RSC-1'e götüren garnizon raporunu bul ve al",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "Bulunan eşyayı teslim et",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde End of the Line'da bir belge bulup Prapor'a teslim etmen gerekir."
+}

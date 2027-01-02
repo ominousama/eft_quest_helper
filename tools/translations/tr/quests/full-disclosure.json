@@ -1,40 +1,56 @@
-﻿{
+{
  "id": "full-disclosure",
  "objectives": [
   {
    "id": "o1",
    "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav silahı bul",
-   "details": [
-    "Silahları teslim et"
-   ]
+   "details": []
+  },
+  {
+   "id": "o6",
+   "text": "10 eşyayı teslim et",
+   "details": []
   },
   {
    "id": "o2",
    "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav vücut zırhı bul",
-   "details": [
-    "Vücut zırhlarını teslim et"
-   ]
+   "details": []
+  },
+  {
+   "id": "o7",
+   "text": "10 eşyayı teslim et",
+   "details": []
   },
   {
    "id": "o3",
    "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav sırt çantası bul",
-   "details": [
-    "Sırt çantalarını teslim et"
-   ]
+   "details": []
+  },
+  {
+   "id": "o8",
+   "text": "10 eşyayı teslim et",
+   "details": []
   },
   {
    "id": "o4",
    "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav chest rig ya da plate carrier bul",
-   "details": [
-    "Chest rig ya da plate carrier'ları teslim et"
-   ]
+   "details": []
   },
   {
-   "id": "o5",
-   "text": "Raidde 10 yüz maskesi bul",
-   "details": [
-    "Yüz maskelerini teslim et"
-   ]
+   "id": "o9",
+   "text": "10 eşyayı teslim et",
+   "details": []
+  },
+  {
+   "id": "o10",
+   "text": "Raidde herhangi 10 yüz maskesi bul",
+   "details": []
+  },
+  {
+   "id": "o11",
+   "text": "10 eşyayı teslim et",
+   "details": []
   }
- ]
+ ],
+ "guide": "Rehber henüz eklenmedi."
 }

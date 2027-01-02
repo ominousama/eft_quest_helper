@@ -45,10 +45,12 @@ jobs:
               out.write(f"changed={'true' if new != old else 'false'}\n")
           EOF
 
-      # the same checks the app's tests make on the map file: every map drawable, every layer readable
+      # the same checks the app's tests make on the map file: every map drawable, every layer readable.
+      # Not the container groups: the app shows a new container type under "other", so it must not hold the data back
+      # (the full test run at release still catches it).
       - name: Test
         if: steps.diff.outputs.changed == 'true'
-        run: dotnet test tests/TarkovQuestTracker.Tests --filter "FullyQualifiedName~MapProjectionTests|FullyQualifiedName~MapLayersTests|FullyQualifiedName~MapDataUpdaterTests"
+        run: dotnet test tests/TarkovQuestTracker.Tests --filter "(FullyQualifiedName~MapProjectionTests|FullyQualifiedName~MapLayersTests|FullyQualifiedName~MapDataUpdaterTests)&FullyQualifiedName!~Every_container_type_has_a_group"
 
       - name: Commit
         if: steps.diff.outputs.changed == 'true'

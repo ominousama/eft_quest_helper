@@ -1,4 +1,4 @@
-﻿{
+{
  "id": "decapitate-the-hydra",
  "objectives": [
   {
@@ -7,5 +7,5 @@
    "details": []
   }
  ],
- "guide": "Bu görevde herhangi 3 boss öldürmen gerekir; Santa Claus sayılmaz."
+ "guide": "Bu görevde herhangi 3 boss öldürmen gerekir; Santa Claus ve Zryachiy sayılmaz."
 }

@@ -1,0 +1,16 @@
+{
+ "id": "sunset-of-the-old-world-part-2",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "End of the Line'daki TerraGroup toplantı odasından sunucu verilerinin olduğu flash belleği al",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Alınan eşyayı teslim et",
+   "details": []
+  }
+ ],
+ "guide": "Rehber henüz eklenmedi."
+}

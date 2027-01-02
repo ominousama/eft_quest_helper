@@ -1,0 +1,21 @@
+{
+ "id": "strategic-reserve-comms-check",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "End of the Line'da kontrol odasına Radio repeater yerleştir",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "End of the Line'da laboratuvar kontrol noktasının yakınındaki depoya Radio repeater yerleştir",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "End of the Line'da sağlık birimi nöbet odasına Radio repeater yerleştir",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde End of the Line'da 3 farklı yere Radio repeater yerleştirmen gerekir."
+}

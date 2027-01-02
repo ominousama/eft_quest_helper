@@ -1,0 +1,11 @@
+{
+ "id": "strategic-reserve-securing-the-perimeter",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "End of the Line'da 10 PMC öldür",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde End of the Line'da 10 PMC öldürmen gerekir."
+}

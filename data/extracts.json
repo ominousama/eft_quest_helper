@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T11:45:07+00:00",
+ "fetchedAt": "2027-01-02T14:09:27+00:00",
  "source": "https://json.tarkov.dev",
  "maps": {
   "Customs": [
@@ -111,6 +111,7 @@
   ],
   "Lighthouse": [
    "Armored Train",
+   "Askeri Üs V-Ex Çıkışı'na Giden Yol",
    "Dağ Geçidi",
    "Endüstriyel bölge kapıları",
    "Güney yol heyelanı",
@@ -123,6 +124,7 @@
    "Passage by the Lake",
    "Passage to Shoreline",
    "Path to Shoreline",
+   "Road to Reserve V-Ex",
    "Sahil Yoluna giden yol",
    "Sahil Şeridi'ne giden yol",
    "Scav Hideout at the Grotto",

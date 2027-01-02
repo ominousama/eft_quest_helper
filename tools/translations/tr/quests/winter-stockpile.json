@@ -1,4 +1,4 @@
-﻿{
+{
  "id": "winter-stockpile",
  "objectives": [
   {
@@ -6,5 +6,6 @@
    "text": "Raidde bulunmuş herhangi 5 konserve yiyecek teslim et",
    "details": []
   }
- ]
+ ],
+ "guide": "Rehber henüz eklenmedi."
 }

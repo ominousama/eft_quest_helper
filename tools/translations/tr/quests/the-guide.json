@@ -3,32 +3,32 @@
  "objectives": [
   {
    "id": "o1",
-   "text": "Woods ya da Interchange'ten \"Survived\" çıkış durumuyla sağ çık",
-   "details": []
-  },
-  {
-   "id": "o2",
-   "text": "Factory ya da Customs'tan \"Survived\" çıkış durumuyla sağ çık",
+   "text": "Woods ya da Interchange'ten \"Survived\" çıkış durumuyla sağ çık (ölmeden)",
    "details": []
   },
   {
    "id": "o3",
-   "text": "Shoreline ya da Reserve'den \"Survived\" çıkış durumuyla sağ çık",
+   "text": "Shoreline ya da Reserve'den \"Survived\" çıkış durumuyla sağ çık (ölmeden)",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Factory ya da Customs'tan \"Survived\" çıkış durumuyla sağ çık (ölmeden)",
    "details": []
   },
   {
    "id": "o4",
-   "text": "The Lab ya da Lighthouse'tan \"Survived\" çıkış durumuyla sağ çık",
+   "text": "The Lab ya da Lighthouse'tan \"Survived\" çıkış durumuyla sağ çık (ölmeden)",
    "details": []
   },
   {
    "id": "o5",
-   "text": "Ground Zero ya da Streets of Tarkov'dan \"Survived\" çıkış durumuyla sağ çık",
+   "text": "Ground Zero ya da Streets of Tarkov'dan \"Survived\" çıkış durumuyla sağ çık (ölmeden)",
    "details": []
   },
   {
    "id": "o6",
-   "text": "Herhangi 15 hedefi öldür",
+   "text": "Herhangi 15 hedefi öldür (ölmeden)",
    "details": []
   }
  ],

@@ -1,0 +1,31 @@
+{
+ "id": "radio-silence",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Streets of Tarkov'da Cardinal kompleksinin yakınındaki GPS ile işaretli yere Signal jammer yerleştir",
+   "details": []
+  },
+  {
+   "id": "o2",
+   "text": "Streets of Tarkov'da Razvedchikov St. üzerindeki GPS ile işaretli yere Signal jammer yerleştir",
+   "details": []
+  },
+  {
+   "id": "o3",
+   "text": "Interchange'te ULTRA AVM'nin içindeki GPS ile işaretli yere Signal jammer yerleştir",
+   "details": []
+  },
+  {
+   "id": "o4",
+   "text": "Customs'ta yolun yakınındaki GPS ile işaretli yere Signal jammer yerleştir",
+   "details": []
+  },
+  {
+   "id": "o5",
+   "text": "Customs'ta tıbbi laboratuvarın yakınındaki GPS ile işaretli yere Signal jammer yerleştir",
+   "details": []
+  }
+ ],
+ "guide": "Rehber henüz eklenmedi."
+}

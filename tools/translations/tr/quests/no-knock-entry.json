@@ -1,0 +1,11 @@
+{
+ "id": "no-knock-entry",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "End of the Line'dan Povodyr's Path üzerinden sağ çık",
+   "details": []
+  }
+ ],
+ "guide": "Bu görevde End of the Line'da Povodyr's Path çıkışını kullanarak çıkman gerekir. Çıkış için Povodyr's map gerekir; bu eşya yalnızca Povodyr öldürülerek elde edilebilir."
+}

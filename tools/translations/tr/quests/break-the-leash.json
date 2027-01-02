@@ -1,0 +1,10 @@
+{
+ "id": "break-the-leash",
+ "objectives": [
+  {
+   "id": "o1",
+   "text": "Povodyr'ı bul ve etkisiz hale getir",
+   "details": []
+  }
+ ]
+}

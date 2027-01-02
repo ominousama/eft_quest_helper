@@ -5578,32 +5578,32 @@
   "objectives": [
    {
     "id": "o1",
-    "text": "Woods ya da Interchange'ten \"Survived\" çıkış durumuyla sağ çık",
-    "details": []
-   },
-   {
-    "id": "o2",
-    "text": "Factory ya da Customs'tan \"Survived\" çıkış durumuyla sağ çık",
+    "text": "Woods ya da Interchange'ten \"Survived\" çıkış durumuyla sağ çık (ölmeden)",
     "details": []
    },
    {
     "id": "o3",
-    "text": "Shoreline ya da Reserve'den \"Survived\" çıkış durumuyla sağ çık",
+    "text": "Shoreline ya da Reserve'den \"Survived\" çıkış durumuyla sağ çık (ölmeden)",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Factory ya da Customs'tan \"Survived\" çıkış durumuyla sağ çık (ölmeden)",
     "details": []
    },
    {
     "id": "o4",
-    "text": "The Lab ya da Lighthouse'tan \"Survived\" çıkış durumuyla sağ çık",
+    "text": "The Lab ya da Lighthouse'tan \"Survived\" çıkış durumuyla sağ çık (ölmeden)",
     "details": []
    },
    {
     "id": "o5",
-    "text": "Ground Zero ya da Streets of Tarkov'dan \"Survived\" çıkış durumuyla sağ çık",
+    "text": "Ground Zero ya da Streets of Tarkov'dan \"Survived\" çıkış durumuyla sağ çık (ölmeden)",
     "details": []
    },
    {
     "id": "o6",
-    "text": "Herhangi 15 hedefi öldür",
+    "text": "Herhangi 15 hedefi öldür (ölmeden)",
     "details": []
    }
   ],
@@ -7528,11 +7528,12 @@
     "details": []
    }
   ],
-  "notes": null,
+  "notes": "* Bu görev, To the Light - False Call tamamlanınca görev listesine otomatik eklenir.",
   "guide": "Raidden exfil yaparak ya da ölerek çık.",
   "sources": {
    "objectives": "manual",
-   "guide": "manual"
+   "guide": "manual",
+   "notes": "manual"
   }
  },
  {
@@ -7587,11 +7588,12 @@
     "details": []
    }
   ],
-  "notes": null,
+  "notes": "* Bu görev, To the Light - Clip Their Wings tamamlanınca görev listesine otomatik eklenir.",
   "guide": "Raidden exfil yaparak ya da ölerek çık.",
   "sources": {
    "objectives": "manual",
-   "guide": "manual"
+   "guide": "manual",
+   "notes": "manual"
   }
  },
  {
@@ -10804,10 +10806,11 @@
    }
   ],
   "notes": null,
-  "guide": null,
+  "guide": "Hata: Kaban, Reshala, Shadow of Tagilla ve The Wedge şu an bu görevde sayılmıyor.",
   "sources": {
    "name": "tarkov.dev",
-   "objectives": "tarkov.dev"
+   "objectives": "tarkov.dev",
+   "guide": "manual"
   }
  },
  {
@@ -11584,9 +11587,10 @@
    }
   ],
   "notes": null,
-  "guide": null,
+  "guide": "Bu görevde The Wedge'in ekibinden 4 kişiyi öldürmen ve The Wedge'in plate carrier'ını teslim etmen gerekir.",
   "sources": {
-   "objectives": "manual"
+   "objectives": "manual",
+   "guide": "manual"
   }
  },
  {
@@ -16129,6 +16133,22 @@
   "sources": {}
  },
  {
+  "id": "break-the-leash",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Povodyr'ı bul ve etkisiz hale getir",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
+ },
+ {
   "id": "break-through",
   "name": null,
   "objectives": [],
@@ -16370,6 +16390,23 @@
   "sources": {}
  },
  {
+  "id": "clear-your-head",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "End of the Line'da hafif makineli tüfekle (LMG) Povodyr'ın 10 takipçisini öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde hafif makineli tüfekle (LMG) Povodyr'ın 10 takipçisini öldürmen gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
   "id": "clearing-the-way",
   "name": null,
   "objectives": [],
@@ -16540,7 +16577,7 @@
    }
   ],
   "notes": null,
-  "guide": "Bu görevde herhangi 3 boss öldürmen gerekir; Santa Claus sayılmaz.",
+  "guide": "Bu görevde herhangi 3 boss öldürmen gerekir; Santa Claus ve Zryachiy sayılmaz.",
   "sources": {
    "objectives": "manual",
    "guide": "manual"
@@ -17050,43 +17087,59 @@
    {
     "id": "o1",
     "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav silahı bul",
-    "details": [
-     "Silahları teslim et"
-    ]
+    "details": []
+   },
+   {
+    "id": "o6",
+    "text": "10 eşyayı teslim et",
+    "details": []
    },
    {
     "id": "o2",
     "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav vücut zırhı bul",
-    "details": [
-     "Vücut zırhlarını teslim et"
-    ]
+    "details": []
+   },
+   {
+    "id": "o7",
+    "text": "10 eşyayı teslim et",
+    "details": []
    },
    {
     "id": "o3",
     "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav sırt çantası bul",
-    "details": [
-     "Sırt çantalarını teslim et"
-    ]
+    "details": []
+   },
+   {
+    "id": "o8",
+    "text": "10 eşyayı teslim et",
+    "details": []
    },
    {
     "id": "o4",
     "text": "Raidde UNTAR ile bağlantısı olmayan 10 Scav chest rig ya da plate carrier bul",
-    "details": [
-     "Chest rig ya da plate carrier'ları teslim et"
-    ]
+    "details": []
    },
    {
-    "id": "o5",
-    "text": "Raidde 10 yüz maskesi bul",
-    "details": [
-     "Yüz maskelerini teslim et"
-    ]
+    "id": "o9",
+    "text": "10 eşyayı teslim et",
+    "details": []
+   },
+   {
+    "id": "o10",
+    "text": "Raidde herhangi 10 yüz maskesi bul",
+    "details": []
+   },
+   {
+    "id": "o11",
+    "text": "10 eşyayı teslim et",
+    "details": []
    }
   ],
   "notes": null,
-  "guide": null,
+  "guide": "Rehber henüz eklenmedi.",
   "sources": {
-   "objectives": "manual"
+   "objectives": "manual",
+   "guide": "manual"
   }
  },
  {
@@ -18300,6 +18353,23 @@
   "sources": {}
  },
  {
+  "id": "no-knock-entry",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "End of the Line'dan Povodyr's Path üzerinden sağ çık",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde End of the Line'da Povodyr's Path çıkışını kullanarak çıkman gerekir. Çıkış için Povodyr's map gerekir; bu eşya yalnızca Povodyr öldürülerek elde edilebilir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
   "id": "no-man-is-an-island",
   "name": null,
   "objectives": [],
@@ -18586,6 +18656,43 @@
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "radio-silence",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Streets of Tarkov'da Cardinal kompleksinin yakınındaki GPS ile işaretli yere Signal jammer yerleştir",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Streets of Tarkov'da Razvedchikov St. üzerindeki GPS ile işaretli yere Signal jammer yerleştir",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Interchange'te ULTRA AVM'nin içindeki GPS ile işaretli yere Signal jammer yerleştir",
+    "details": []
+   },
+   {
+    "id": "o4",
+    "text": "Customs'ta yolun yakınındaki GPS ile işaretli yere Signal jammer yerleştir",
+    "details": []
+   },
+   {
+    "id": "o5",
+    "text": "Customs'ta tıbbi laboratuvarın yakınındaki GPS ile işaretli yere Signal jammer yerleştir",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Rehber henüz eklenmedi.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
  },
  {
   "id": "rat-hunter",
@@ -19033,6 +19140,60 @@
   "sources": {}
  },
  {
+  "id": "strategic-reserve-bunker",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "End of the Line'da RUAF kontrol noktasını incele",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "RSC-1'e götüren garnizon raporunu bul ve al",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Bulunan eşyayı teslim et",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde End of the Line'da bir belge bulup Prapor'a teslim etmen gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
+  "id": "strategic-reserve-comms-check",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "End of the Line'da kontrol odasına Radio repeater yerleştir",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "End of the Line'da laboratuvar kontrol noktasının yakınındaki depoya Radio repeater yerleştir",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "End of the Line'da sağlık birimi nöbet odasına Radio repeater yerleştir",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde End of the Line'da 3 farklı yere Radio repeater yerleştirmen gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
   "id": "strategic-reserve-reconnaissance",
   "name": null,
   "objectives": [
@@ -19055,12 +19216,77 @@
   }
  },
  {
+  "id": "strategic-reserve-securing-the-perimeter",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "End of the Line'da 10 PMC öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Bu görevde End of the Line'da 10 PMC öldürmen gerekir.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
   "id": "straw",
   "name": null,
   "objectives": [],
   "notes": null,
   "guide": null,
   "sources": {}
+ },
+ {
+  "id": "sunset-of-the-old-world-part-1",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "End of the Line'da laboratuvar toplantı odalarından birindeki sunucu kabinine güvenli flash belleği sakla",
+    "details": [
+     "(İsteğe bağlı) End of the Line'da sunucu odasının yanındaki çıkmazda bulunan TerraGroup toplantı odasını incele",
+     "(İsteğe bağlı) End of the Line'da TerraGroup açık ofisini incele",
+     "(İsteğe bağlı) End of the Line'da ofislerin yanındaki TerraGroup toplantı odasını incele"
+    ]
+   },
+   {
+    "id": "o2",
+    "text": "Haritadan sağ çık",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Rehber henüz eklenmedi.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
+ },
+ {
+  "id": "sunset-of-the-old-world-part-2",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "End of the Line'daki TerraGroup toplantı odasından sunucu verilerinin olduğu flash belleği al",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Alınan eşyayı teslim et",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": "Rehber henüz eklenmedi.",
+  "sources": {
+   "objectives": "manual",
+   "guide": "manual"
+  }
  },
  {
   "id": "supply-and-demand",
@@ -19778,6 +20004,32 @@
   }
  },
  {
+  "id": "vanguard",
+  "name": null,
+  "objectives": [
+   {
+    "id": "o1",
+    "text": "Interchange ya da Streets of Tarkov'da 10 Scav öldür",
+    "details": []
+   },
+   {
+    "id": "o2",
+    "text": "Customs'ta 7 Scav öldür",
+    "details": []
+   },
+   {
+    "id": "o3",
+    "text": "Shoreline'da 7 Scav öldür",
+    "details": []
+   }
+  ],
+  "notes": null,
+  "guide": null,
+  "sources": {
+   "objectives": "manual"
+  }
+ },
+ {
   "id": "virtue",
   "name": null,
   "objectives": [],
@@ -19956,9 +20208,10 @@
    }
   ],
   "notes": null,
-  "guide": null,
+  "guide": "Rehber henüz eklenmedi.",
   "sources": {
-   "objectives": "manual"
+   "objectives": "manual",
+   "guide": "manual"
   }
  },
  {

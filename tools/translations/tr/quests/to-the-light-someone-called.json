@@ -7,5 +7,6 @@
    "details": []
   }
  ],
- "guide": "Raidden exfil yaparak ya da ölerek çık."
+ "guide": "Raidden exfil yaparak ya da ölerek çık.",
+ "notes": "* Bu görev, To the Light - False Call tamamlanınca görev listesine otomatik eklenir."
 }

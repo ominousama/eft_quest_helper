@@ -1,11 +1,11 @@
 {
  "fandom": {
-  "scrapedAt": "2026-12-31T11:46:36+00:00",
+  "scrapedAt": "2027-01-02T14:09:15+00:00",
   "source": "https://escapefromtarkov.fandom.com/wiki/Quests",
-  "count": 940
+  "count": 950
  },
  "tarkovDev": {
-  "fetchedAt": "2026-12-31T11:44:57+00:00",
+  "fetchedAt": "2027-01-02T14:09:20+00:00",
   "source": "https://json.tarkov.dev"
  }
 }
