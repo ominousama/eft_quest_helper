@@ -1,7 +1,7 @@
 namespace TarkovQuestTracker.Core.Models;
 
 /// <summary>
-/// tarkov.dev's 27 container types in a few groups, for the GPS settings' container filter
+/// tarkov.dev's container types in a few groups, for the GPS settings' container filter
 /// (<see cref="AppSettings.MapContainerGroups"/>). A type not listed here falls in <see cref="Other"/>.
 /// </summary>
 public static class MapContainerGroups
@@ -11,15 +11,15 @@ public static class MapContainerGroups
     /// <summary>Group key → container types, in the settings' order.</summary>
     public static readonly IReadOnlyList<(string Group, string[] Types)> All =
     [
-        ("safe", ["safe", "bank-safe"]),
-        ("pc", ["pc-block"]),
-        ("weapon", ["weapon-box", "wooden-ammo-box", "grenade-box", "wooden-crate"]),
-        ("medical", ["medcase", "medbag", "medical-supply-crate"]),
-        ("bags", ["jacket", "duffle-bag", "plastic-suitcase", "drawer"]),
-        ("cash", ["cash-register", "bank-cash-register"]),
-        ("tools", ["toolbox", "technical-supply-crate", "ration-supply-crate"]),
+        ("safe", ["safe", "bank-safe", "safe-ammo-compartment"]),
+        ("pc", ["pc-block", "gaming-pc", "outdated-pc-block"]),
+        ("weapon", ["weapon-box", "wooden-ammo-box", "grenade-box", "wooden-crate", "unlocked-wooden-crate"]),
+        ("medical", ["medcase", "medbag", "medical-supply-crate", "unlocked-medical-supply-crate"]),
+        ("bags", ["jacket", "duffle-bag", "plastic-suitcase", "luggage-suitcase", "drawer"]),
+        ("cash", ["cash-register", "bank-cash-register", "cash-register-tar2-2"]),
+        ("tools", ["toolbox", "technical-supply-crate", "opened-technical-supply-crate", "ration-supply-crate", "unlocked-ration-supply-crate"]),
         ("caches", ["buried-barrel-cache", "ground-cache", "shturmans-stash"]),
-        ("bodies", ["civilian-body", "dead-scav", "scav-body", "pmc-body", "lab-technician-body"]),
+        ("bodies", ["civilian-body", "dead-scav", "scav-body", "pmc-body", "usec-body", "soldier-body", "corpse", "lab-technician-body"]),
         (Other, []),
     ];
 
